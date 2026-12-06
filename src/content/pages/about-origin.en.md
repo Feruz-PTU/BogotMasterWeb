@@ -36,16 +36,16 @@ At export, each load travels with a phytosanitary certificate and a certificate 
 
 ## What is not known {#not-known}
 
-- **Glycyrrhizin and place.** We know of no evidence that Khorezm's soil or climate raises the glycyrrhizic acid content of the root, and we do not claim it. The only chemical field survey of Uzbek licorice that we found studied one habitat, whose location the abstract does not give. It found 3.3–6.1 % glycyrrhizin in single samples, on both sides of the European Pharmacopoeia's 4.0 % minimum, which applies to a lot, not to a single root (Hayashi et al. 2003). No root assay from a named site in Khorezm was found. The figure for our root is on each load's certificate of analysis.
+- **Glycyrrhizin and place.** We know of no evidence that Khorezm's soil or climate raises the glycyrrhizic acid content of the root, and we do not claim it. The only chemical field survey of Uzbek licorice that we found studied one habitat, whose location the abstract does not give. It found 3.3–6.1 % glycyrrhizin in single samples, on both sides of the European Pharmacopoeia's 4.0 % minimum, which applies to a lot, not to a single root (Hayashi et al. 2003). No root assay from a named site in Khorezm was found. The figure for our root is on the certificate of analysis, which you can request for any load.
 - **The size of the stands.** No estimate of the licorice area or stock in Khorezm was found. Wild licorice has declined along the river: a 2025 study classed four of six *G. glabra* populations in the Amu Darya basin as old (Saribayeva et al. 2025), and in Karakalpakstan, downstream, natural licorice habitat is reported to have shrunk from 38,000 ha in the 1960s to 6,500 ha in 2020 (Khaitov et al. 2022).
-- **Species and hybrids in the stands.** No survey of the species make-up of the Khorezm stands, or of hybrids in them, was found. The identity of the root rests on specimen records and on testing each lot. In the 2003 survey, every underground sample contained glabridin, the marker compound of *G. glabra* (Hayashi et al. 2003).
+- **Species and hybrids in the stands.** No survey of the species make-up of the Khorezm stands, or of hybrids in them, was found. The identity of the root rests on specimen records and on laboratory testing of the lot. In the 2003 survey, every underground sample contained glabridin, the marker compound of *G. glabra* (Hayashi et al. 2003).
 
 ## Checking it yourself {#check}
 
 Because the research leaves these gaps, the check is on the root itself:
 
 - **Samples:** free for companies, 100–200 g of each grade.
-- **Each load:** a certificate of analysis from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose. It always covers glycyrrhizic acid, ash and moisture, and the laboratory adds an identity test or any other test you name.
+- **Certificate of analysis:** on request, for any load, from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose. It always covers glycyrrhizic acid, ash and moisture, and the laboratory adds an identity test or any other test you name.
 - **Visits and audits:** welcome. We help with the visa and the hotel, meet you at the airport and show you round our site.
 
 ## Sources {#sources}

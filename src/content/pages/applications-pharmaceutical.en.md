@@ -32,7 +32,7 @@ Glycyrrhizic acid content tends to follow root diameter and harvest season. If y
 
 If you buy to the United States Pharmacopeia, send its monograph with your enquiry; we do not quote it here.
 
-Pharmacopoeial root is also tested for contaminants: heavy metals, pesticide residues, radionuclides and microbial contamination. Both pharmacopoeias set these by their general monographs, not in the root's own text: the Russian one by its ОФС, the European one by its general monograph on herbal drugs. Our product pages give the moisture, ash and microbiology limits. Each load's certificate of analysis from the laboratory always covers glycyrrhizic acid, ash and moisture; heavy metals, pesticide residues and other tests are added when you name them in your enquiry.
+Pharmacopoeial root is also tested for contaminants: heavy metals, pesticide residues, radionuclides and microbial contamination. Both pharmacopoeias set these by their general monographs, not in the root's own text: the Russian one by its ОФС, the European one by its general monograph on herbal drugs. Our product pages give the moisture, ash and microbiology limits. The certificate of analysis, which you can request for any load, always covers glycyrrhizic acid, ash and moisture; heavy metals, pesticide residues and other tests are added when you name them in your enquiry.
 
 ## Regulatory status in the EU {#eu-status}
 
@@ -66,7 +66,7 @@ Each product page lists its own steps. In outline:
 ## What goes in a supplier file {#supplier-file}
 
 - **Specification:** for each grade, on its product page: identity, physical data, processing steps, quality and microbiology limits, storage and shelf life.
-- **Certificate of analysis:** for every export load, from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose: glycyrrhizic acid, ash and moisture always, and any other tests you ask for.
+- **Certificate of analysis:** on request, for any export load, from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose: glycyrrhizic acid, ash and moisture always, and any other tests you ask for.
 - **Free samples:** 100–200 g of each grade, for companies, with free EMS shipping (usually 1–2 weeks), or by DHL or FedEx on your own account.
 - **Origin and species:** wild *G. glabra*, harvested across Khorezm, Uzbekistan, all year round except a few days of extreme cold, under the national harvest permit.
 - **Processing:** the steps [above](#handling), and in full on each product page.

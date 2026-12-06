@@ -79,12 +79,12 @@ Food buyers often ask for a food-safety certificate, such as HACCP, ISO 22000 or
 
 - **Free samples:** 100–200 g of each grade, for companies, with free EMS shipping (usually 1–2 weeks), or by DHL or FedEx on your own account.
 - **Visits and audits:** your team is welcome to see the site and our records. We help with the visa and hotel and meet you at the airport.
-- **Certificate of analysis:** issued for every export load.
+- **Certificate of analysis:** on request, for any export load.
 - **Retained samples:** we keep a sample of every shipment for one year.
 - **Specification:** on each product page.
 - **Shipping documents:** the phytosanitary certificate, the certificate of origin, the fumigation certificate and the rest; see [shipping and documents](/logistics#documents).
 
-Each load has a certificate of analysis from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose. It always covers glycyrrhizic acid, ash and moisture; ochratoxin A, pesticide residues and other tests are added when you ask for them, so send your specification, with the tests it requires, with your enquiry. Every load is fumigated with phosphine (aluminium phosphide) before shipping; the root is never irradiated.
+A certificate of analysis for the load is available on request, from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose. It always covers glycyrrhizic acid, ash and moisture; ochratoxin A, pesticide residues and other tests are added when you ask for them, so send your specification, with the tests it requires, with your enquiry. Every load is fumigated with phosphine (aluminium phosphide) before shipping; the root is never irradiated.
 
 For a quote or a sample, use the button below.
 

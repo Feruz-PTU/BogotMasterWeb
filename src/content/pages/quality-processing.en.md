@@ -65,7 +65,7 @@ In summer the cut root dries in the open air, spread on tarps on our concrete ya
 
 On overcast summer days the root goes into air-circulation dryers, without heat. In winter, and in cold or rainy weather, it dries in a heated dryer. The thin extraction-grade root is dried in the open air.
 
-**Checked at this step:** moisture. We check it on site with a moisture analyser: a scale with a heating lamp, which weighs a sample, heats it to 105 °C until its weight stops changing, and gives the moisture from the weight lost. The specification allows at most 8 %, and the laboratory also measures the moisture of every load (see [testing each load](#testing)).
+**Checked at this step:** moisture. We check it on site with a moisture analyser: a scale with a heating lamp, which weighs a sample, heats it to 105 °C until its weight stops changing, and gives the moisture from the weight lost. The specification allows at most 8 %, and the certificate of analysis, on request, gives the moisture of the load (see [laboratory testing](#testing)).
 
 {{photos-processing-drying}}
 
@@ -84,7 +84,7 @@ On overcast summer days the root goes into air-circulation dryers, without heat.
 
 Our standard packing is polypropylene (PP) bags of 20, 21, 25 or 30 kg. Packing is also made to order, at your cost: paper bags, inner liners, pallets, bags printed with your logo or any other packing you specify. Sticks, about 50 cm long, can be pressed into bales of about 120 kg; fingers always travel in bags. Extraction-grade root can be pressed uncut into cubes of about 110 kg, so a truck carries more of it.
 
-Each bag is filled and weighed on a scale. A load has one lot number, the same on the bags, the invoice, the packing list and the certificate of analysis. We keep a sample of each shipment for one year, so a question about a load can be checked against it.
+Each bag is filled and weighed on a scale. A load has one lot number, the same on the bags, the invoice, the packing list and, when you request one, the certificate of analysis. We keep a sample of each shipment for one year, so a question about a load can be checked against it.
 
 **Checked at this step:** the weight of each bag, and the lot number.
 
@@ -98,16 +98,16 @@ Every load is fumigated with phosphine (aluminium phosphide) once it is loaded, 
 
 Loads leave by truck from our site, or by rail from Urgench railway station: 11 t in a 20 ft container, or 22 t in a 40 ft container or a tent truck. Routes, Incoterms and documents are on the [shipping page](/logistics).
 
-## Testing each load {#testing}
+## Laboratory testing {#testing}
 
-We have no laboratory of our own. Every export load has a certificate of analysis from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture. The laboratory adds microbiology, heavy metals, pesticide residues or any other test you name in your enquiry.
+We have no laboratory of our own. For any export load, a certificate of analysis is available on request from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture. The laboratory adds microbiology, heavy metals, pesticide residues or any other test you name in your enquiry.
 
 Buyers also test loads against their own specifications. Before you order, you can test a free sample of 100–200 g per grade, and you are welcome to visit or audit our site.
 
 ## What the process does not include {#not-included}
 
 - **No step to reduce microbes.** Steaming is for the cut and the colour, and the root is neither sterilised nor irradiated. If your specification sets microbiology limits, name them, and the laboratory tests the load.
-- **No claim about glycyrrhizic acid.** We do not claim that any step raises or preserves it. The figure for each load is on its certificate of analysis; content tends to follow root diameter and harvest season, so lots richer in glycyrrhizic acid can be selected on request.
+- **No claim about glycyrrhizic acid.** We do not claim that any step raises or preserves it. The figure for a load is on its certificate of analysis, which you can request; content tends to follow root diameter and harvest season, so lots richer in glycyrrhizic acid can be selected on request.
 - **No food-safety certificate.** We hold no HACCP, ISO 22000 or FSSC 22000 certificate. The check is on the root itself: the certificate of analysis, your own tests, samples and visits.
 
 ## Which steps each product goes through {#by-product}

@@ -47,7 +47,7 @@ Every load is fumigated with phosphine (aluminium phosphide) before it leaves, a
 
 ## Certificate of analysis {#certificate-of-analysis}
 
-Every export load has a certificate of analysis (COA) from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture; name the laboratory, and any other tests your specification requires, in your enquiry. We keep a sample of each shipment for one year. For what each line of a COA means, see [Reading a specification](/buyers-guide/reading-a-specification#coa).
+For any export load, a certificate of analysis (COA) is available on request from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture; name the laboratory, and any other tests your specification requires, in your enquiry. We keep a sample of each shipment for one year. For what each line of a COA means, see [Reading a specification](/buyers-guide/reading-a-specification#coa).
 
 **Check:** the lot number and the product are the ones on the invoice and the packing list, and the laboratory and the tests are the ones agreed.
 
@@ -65,7 +65,7 @@ Each order is made under a written sales contract. It sets the product and its s
 
 Under a letter of credit, banks pay against documents that match the credit's terms; a discrepancy, even a spelling, can hold up payment. Under documents against payment, your bank releases the documents when you pay. Either way, check the set before you pay or accept it:
 
-- The lot number is the same on the invoice, the packing list, the bags and the COA.
+- The lot number is the same on the invoice, the packing list, the bags and, when you request one, the COA.
 - The product, the grade and the quantity match the contract.
 - The net and gross weights agree between the invoice and the packing list.
 - The HS code is the one your broker expects.

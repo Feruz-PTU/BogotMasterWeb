@@ -59,7 +59,7 @@ The method, the currency and when payment falls due are set in the sales contrac
 1. **You accept the quotation** within its 7 days.
 2. **We sign a sales contract** that sets the product and specification, the quantity, the price, the Incoterm, the payment, the delivery time and the documents.
 3. **Payment** follows the contract: a transfer, a letter of credit opened by your bank, or a collection through the banks.
-4. **We prepare the load.** About 30 days for a standard 22 t load: the root is cut, sorted, dried and packed, and the load gets one lot number, which appears on the invoice, the packing list, the bags and the certificate of analysis.
+4. **We prepare the load.** About 30 days for a standard 22 t load: the root is cut, sorted, dried and packed, and the load gets one lot number, which appears on the invoice, the packing list, the bags and, if you request one, the certificate of analysis.
 5. **Fumigation and documents.** Every load is fumigated with phosphine before it leaves. The phytosanitary certificate and the certificate of origin take a few days and are ready before the load is. [Documents for each shipment](/buyers-guide/shipping-documents) explains each of them.
 6. **Hand-over.** By truck, at our site in Bogot district (EXW or FCA); by rail, at Urgench railway station (FCA). Under C and D rules we arrange the main carriage.
 7. **Transit.** Most shipments take about 20 days or more: routes from a doubly landlocked country are long and seldom direct. Ask us about the route to your destination when you request a quote.
