@@ -20,7 +20,7 @@ export const SEED_PRODUCTS = [
             processing: 'Washed only on request (before cutting); Hand-cut into 5–8 cm lengths; Dried in the open air (in a dryer in cold or wet weather); Cleaned in a rotating drum sieve: the pieces rub each other free of dust and dirt',
             packaging: 'PP bags 20/21/25/30 kg',
             moq: '',
-            moisture: '≤ 8%',
+            moisture: '≤ 10%',
             ash: '≤ 10% (≤ 7% if washed)',
             glycyrrhizin: '≥ 4%',
             foreign_matter: '≤ 1%',

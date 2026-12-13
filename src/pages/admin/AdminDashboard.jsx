@@ -437,7 +437,7 @@ const TRANSLATION_GROUPS = [
  * every licorice root product shares. "Add product" and a direct visit to
  * /admin/products/new both use it; the second used to carry its own, older
  * list ("Wild + artificial", "Within WHO/EU limits").
- * Moisture ≤ 8 % is what every root product states. Ash: ≤ 7 % washed (the
+ * Moisture ≤ 10 % is what every root product states. Ash: ≤ 7 % washed (the
  * default), ≤ 6 % peeled, ≤ 10 % unwashed (new tests, sales rep, 30 Oct 2026);
  * set it by hand for peeled or unwashed root. Both are on every load's
  * certificate of analysis; heavy metals and pesticides are tested on request.
@@ -454,7 +454,7 @@ function newProductSpecs(langs) {
         processing: '',
         packaging: 'PP bags 20/21/25/30 kg',
         moq: '',
-        moisture: '≤ 8%',
+        moisture: '≤ 10%',
         ash: '≤ 7%',
         glycyrrhizin: '',
         foreign_matter: '≤ 1%',
@@ -2225,7 +2225,7 @@ const AdminDashboard = () => {
                                             </button>
                                             {openSpecSections.quality && (<>
                                                 <div className="admin-fields-row">
-                                                    <div className="admin-field"><label>Moisture</label><input value={productForm.specs?.[prodLangTab]?.moisture || ''} onChange={e => handleSpecChange('moisture', e.target.value)} placeholder="≤ 8%" /></div>
+                                                    <div className="admin-field"><label>Moisture</label><input value={productForm.specs?.[prodLangTab]?.moisture || ''} onChange={e => handleSpecChange('moisture', e.target.value)} placeholder="≤ 10%" /></div>
                                                     <div className="admin-field"><label>Ash</label><input value={productForm.specs?.[prodLangTab]?.ash || ''} onChange={e => handleSpecChange('ash', e.target.value)} placeholder="≤ 7% washed, ≤ 6% peeled, ≤ 10% unwashed" /></div>
                                                 </div>
                                                 <div className="admin-fields-row">

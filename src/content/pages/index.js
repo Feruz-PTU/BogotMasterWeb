@@ -128,7 +128,7 @@ export const PAGES = [
             en: 'Which licorice root form suits your process, slice and tablet grades by root diameter in mm, peeled or unpeeled, and when to order a custom cut.',
             ru: 'Какая форма корня солодки подойдёт вашему производству: фракции слайсов и таблеток по диаметру, очищенный корень и нарезка под заказ.',
         },
-        updated: '2026-10-30',
+        updated: '2026-12-13',
         priority: 0.6,
     },
     {
@@ -155,7 +155,7 @@ export const PAGES = [
             en: 'What each line of a licorice root specification means: glycyrrhizic acid, moisture, ash, foreign matter, microbiology, contaminants and the COA.',
             ru: 'Что означает каждая строка спецификации на корень солодки: глицирризиновая кислота, влажность, зола, примеси, микробиология, загрязнители и COA.',
         },
-        updated: '2026-10-30',
+        updated: '2026-12-13',
         priority: 0.6,
     },
     {
@@ -362,7 +362,7 @@ export const PAGES = [
             en: "Licorice root as feedstock for extract makers: industrial and extraction grades, cut root, what to specify, yearly supply and our partner's extract.",
             ru: 'Корень солодки как сырьё для производителей экстрактов: промышленный и экстракционный сорта, резаный корень, спецификация, годовые поставки.',
         },
-        updated: '2026-11-05',
+        updated: '2026-12-13',
         priority: 0.6,
     },
     {
@@ -389,7 +389,7 @@ export const PAGES = [
             en: 'Licorice root for cosmetics makers: INCI names checked in CosIng, the EU Cosmetics Regulation, and the specification and test data we can supply.',
             ru: 'Корень солодки для производителей косметики: названия INCI по базе CosIng, Регламент ЕС о косметике, спецификация и данные испытаний, которые мы передаём.',
         },
-        updated: '2026-10-30',
+        updated: '2026-12-13',
         priority: 0.6,
     },
     {
@@ -472,7 +472,7 @@ export const PAGES = [
             en: 'Each step from dug root to packed bag: washing, peeling, steaming, cutting, drying, sorting and packing, and the checks we make along the way.',
             ru: 'Все этапы от выкопанного корня до упакованного мешка: мойка, очистка, пропаривание, нарезка, сушка, сортировка, упаковка и проверки по ходу.',
         },
-        updated: '2026-10-30',
+        updated: '2026-12-13',
         priority: 0.6,
     },
     {

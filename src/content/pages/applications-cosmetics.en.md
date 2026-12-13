@@ -42,7 +42,7 @@ The safety report needs the microbiological specification of each substance and 
 | Total plate count | Not more than 100,000 CFU/g |
 | Yeast and mould | Not more than 1,000 CFU/g |
 | *E. coli* and *Salmonella* | Absent |
-| Moisture | Not more than 8 % |
+| Moisture | Not more than 10 % |
 | Ash | Not more than 7 % for washed root, 6 % for peeled root, 10 % for unwashed root |
 | Foreign matter | Not more than 1 % |
 | Heavy metals and pesticide residues | Tested per load when you ask |
