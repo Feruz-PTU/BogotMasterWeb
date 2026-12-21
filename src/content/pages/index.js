@@ -220,19 +220,19 @@ export const PAGES = [
         schemaType: 'TechArticle',
         languages: ['en', 'ru'],
         title: {
-            en: 'Licorice Root HS Codes and Import Rules | Bogot Master',
-            ru: 'Коды ТН ВЭД и правила импорта корня солодки | Bogot Master',
+            en: 'Licorice Root HS Code 1211.90 and Import Duty | Bogot Master',
+            ru: 'Код ТН ВЭД корня солодки: 1211 90 860 1 | Bogot Master',
         },
         h1: {
-            en: 'Import rules and HS codes for licorice root',
-            ru: 'Коды ТН ВЭД и правила импорта корня солодки',
+            en: 'HS code and import duty for licorice root',
+            ru: 'Код ТН ВЭД корня солодки и правила импорта',
         },
         navTitle: { en: 'Import rules and HS codes', ru: 'Коды ТН ВЭД и импорт' },
         meta: {
-            en: 'HS codes for licorice root and extract (1211.90, 1302.12), the EAEU and Uzbek national lines, and the EU, US and UK import rules buyers ask about.',
-            ru: 'Коды ТН ВЭД и ГС для корня и экстракта солодки (1211 90 860 1, 1211.90, 1302.12) и правила импорта в ЕС, США и Великобританию.',
+            en: 'Licorice root is HS 1211.90, extract is 1302.12. National codes and import duty for the EU, UK, US, China, Korea, Japan, India, Turkey and EAEU.',
+            ru: 'Код ТН ВЭД корня солодки 1211 90 860 1, экстракта 1302 12 000 0. Пошлина и НДС, ввоз из Узбекистана по ставке 0 %, коды в узбекских документах.',
         },
-        updated: '2026-10-24',
+        updated: '2026-12-21',
         priority: 0.6,
     },
     {
