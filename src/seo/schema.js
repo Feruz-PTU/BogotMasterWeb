@@ -242,7 +242,7 @@ function productNode({ product, canonical, t }) {
         url: canonical,
         name: product.title,
         description: product.description || undefined,
-        image: abs(product.image),
+        image: product.image_scale ? [abs(product.image), abs(product.image_scale)] : abs(product.image),
         category: 'Licorice root',
         brand: { '@type': 'Brand', '@id': ID.brand, name: COMPANY_INFO.name },
         manufacturer: { '@id': ID.org },

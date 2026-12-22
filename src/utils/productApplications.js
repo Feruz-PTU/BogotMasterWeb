@@ -19,6 +19,8 @@ export const APPLICATION_LINKS = [
             'fingers-peeled-mix',
             'tablet-a',
             'tablet-1.2',
+            'tablet-1.2-1.6',
+            'tablets-l',
             'tablet-mix',
             'granules',
             'peeled-granules',
@@ -60,7 +62,10 @@ export const APPLICATION_LINKS = [
             'extraction-grade',
             'tablet-a',
             'tablet-1.2',
+            'tablet-1.2-1.6',
+            'tablets-l',
             'tablet-mix',
+            'slice-f',
             'crushed',
             'extract',
         ],
@@ -71,7 +76,7 @@ export const APPLICATION_LINKS = [
         // Root powder and the cut root cosmetic extract makers take: the same
         // list as "Forms we supply" on that page, without the partner's
         // extract (its cosmetic use is not known).
-        slugs: ['powder', 'granules', 'crushed', 'tablet-a', 'tablet-1.2', 'tablet-mix'],
+        slugs: ['powder', 'granules', 'crushed', 'tablet-a', 'tablet-1.2', 'tablet-1.2-1.6', 'tablets-l', 'tablet-mix'],
     },
 ];
 

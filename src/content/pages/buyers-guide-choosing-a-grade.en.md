@@ -14,8 +14,8 @@ These are the usual choices, not rules: any form can be ordered for any use. The
 
 | Form | How it is cut | Size |
 |---|---|---|
-| [Slices](/products#slices) | At a shallow angle, by machine | 5–7 mm thick |
-| [Tablets](/products#tablets) | Straight across the root, by machine | 3–4 mm thick |
+| [Slices](/products#slices) | At a shallow angle, by machine | 3–5 mm thick |
+| [Tablets](/products#tablets) | Straight across the root, by machine | 3–5 mm thick |
 | [Granules](/products/granules) | Cut small by machine, then sieved | 3–4 mm |
 | [Crushed root](/products/crushed) | Crushed by machine | 2–3 mm |
 | [Root fibre](/products/chips) | Short strands from crushing tablet-cut root | 2–4 mm |
@@ -29,15 +29,15 @@ Each product page gives the full specification, including moisture (not more tha
 
 ## Slice grades by root diameter {#slice-grades}
 
-A slice's grade is the diameter of the root it is cut from, so it sets the size of each piece. Grades A to C1 are sorted by hand, so their ranges are approximate. L and S are cut from the large and the small sticks that the raw root is first sorted into, and are only sieved after cutting. D is the irregular pieces left over from sorting A to C1: the same root, cut less evenly. Mix is the full range, unsorted. Tablets come in grade A too, and in sizes such as 1.2.
+A slice's grade is the diameter of the root it is cut from, so it sets the size of each piece. Grades A to C1 are sorted by hand, so their ranges are approximate. L and S are cut from the large and the small sticks that the raw root is first sorted into, and are only sieved after cutting. D is the irregular pieces left over from sorting A to C1: the same root, cut less evenly. F is slices of 10 mm and over, mixed diameters, set apart in sorting for uneven colour or insect marks. Mix is the full range, unsorted. Tablets have their own sizes, so the same letter can mean another diameter: check the product beside it in the table.
 
 {{grade-table}}
 
-Every slice is cut 5–7 mm thick and dried in the shade in the open air, because the sun slowly fades its colour. Glycyrrhizic acid tends to follow root diameter and harvest season: if your specification sets a minimum above 4 %, say so in your enquiry, and lots richer in it can be selected.
+Every slice is cut 3–5 mm thick and dried in the shade in the open air, because the sun slowly fades its colour. Glycyrrhizic acid tends to follow root diameter and harvest season: if your specification sets a minimum above 4 %, say so in your enquiry, and lots richer in it can be selected.
 
 ## Tablets, granules, crushed root and powder {#tablets}
 
-**Tablets** are cut straight across the root, at 90°, into round discs 3–4 mm thick. That is the cheaper cut, and the usual one for extraction; but in boiling water a tablet can fall apart into fibres, where a slice holds together. Grade A and size 1.2 (12 mm) are sorted on sieves with round holes; Tablet Mix is not sorted.
+**Tablets** are cut straight across the root, at 90°, into round discs 3–5 mm thick. That is the cheaper cut, and the usual one for extraction; but in boiling water a tablet can fall apart into fibres, where a slice holds together. Grades A and L and sizes 1.2 (12 mm) and 1.2–1.6 (12–16 mm) are sorted on sieves with round holes; Tablet Mix is not sorted.
 
 **Granules, crushed root, root fibre and powder** are made from washed, dried root pieces, mostly the offcuts and tablets, and sieved to remove the dust. They are not made from the thin extraction-grade root unless your specification allows it. Choose by particle size: granules 3–4 mm, root fibre 2–4 mm, crushed root 2–3 mm, powder 1 mm or less.
 

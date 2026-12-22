@@ -6,9 +6,10 @@
  * grade does.
  *
  * A slice or tablet keeps its grade in specs.<lang>.diameter_grade as
- * "CODE (range)": "A (about 30 mm and over)", "1.2 (12 mm)", "D (offcuts of
- * A–C1)", or just "Mix". The ranges are the owner's (22–23 Oct 2026); slices
- * are sorted by hand, so their ranges say "about".
+ * "CODE (range)": "B (about 16–20 mm)", "1.2 (12 mm)", "D (offcuts of
+ * A–C1)", or just "Mix". The slice ranges A–C1 and F are measured on the
+ * ruler photos of 22 Dec 2026; slices are sorted by hand, so they are
+ * approximate.
  */
 import { groupOf } from './productGroups.js';
 
@@ -17,10 +18,10 @@ export const GRADE_FORMS = ['slices', 'tablets'];
 
 // Letter grades from the largest root to the offcuts; sizes such as "1.2"
 // follow in size order, then anything else, then Mix.
-const LETTERS = ['A', 'B', 'C', 'C1', 'L', 'S', 'D'];
+const LETTERS = ['A', 'B', 'C', 'C1', 'L', 'S', 'D', 'F'];
 const VALUE = /^\s*([^()]+?)\s*\((.+)\)\s*$/;
 
-/** "A (about 30 mm and over)" → { code: 'A', range: 'about 30 mm and over' }; "Mix" → { code: 'Mix', range: null }. */
+/** "B (about 16–20 mm)" → { code: 'B', range: 'about 16–20 mm' }; "Mix" → { code: 'Mix', range: null }. */
 export function parseGrade(value) {
     const text = String(value ?? '').trim();
     if (!text || text === '-') return null;
@@ -40,7 +41,9 @@ function rank(code) {
 /**
  * The rows of the table for `forms` (catalogue group ids), from `products`
  * (the visible products, in one language, as ContentContext gives them):
- * [{ code, range, products: { slices: [product], tablets: [product] } }].
+ * [{ key, code, range, products: { slices: [product], tablets: [product] } }].
+ * A letter can mean another diameter for tablets than for slices (A, L): each
+ * range is then its own row, so no product is shown under the other's range.
  */
 export function gradeRows(products, forms = GRADE_FORMS) {
     const rows = new Map();
@@ -49,9 +52,9 @@ export function gradeRows(products, forms = GRADE_FORMS) {
         if (!forms.includes(form)) continue;
         const grade = parseGrade(product.activeSpecs?.diameter_grade);
         if (!grade) continue;
-        if (!rows.has(grade.code)) rows.set(grade.code, { code: grade.code, range: grade.range, products: {} });
-        const row = rows.get(grade.code);
-        if (!row.range && grade.range) row.range = grade.range;
+        const key = `${grade.code}|${grade.range ?? ''}`;
+        if (!rows.has(key)) rows.set(key, { key, code: grade.code, range: grade.range, products: {} });
+        const row = rows.get(key);
         (row.products[form] ||= []).push(product);
     }
     return [...rows.values()].sort((a, b) => {

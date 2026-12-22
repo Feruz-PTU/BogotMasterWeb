@@ -508,6 +508,9 @@ const AdminDashboard = () => {
     const [productForm, setProductForm] = useState({});
     const [imageFile, setImageFile] = useState(null);
     const [imagePreview, setImagePreview] = useState('');
+    // The optional ruler photo ("Actual size" on the product page), picked but not saved yet.
+    const [scaleFile, setScaleFile] = useState(null);
+    useEffect(() => { setScaleFile(null); }, [editingProduct, isAdding]);
     const [productSaving, setProductSaving] = useState(false);
 
     // Settings state
@@ -908,6 +911,10 @@ const AdminDashboard = () => {
                 imageUrl = '/images/placeholder.png';
             }
 
+            const scaleUrl = scaleFile
+                ? await uploadProductImage(productForm.slug, scaleFile)
+                : productForm.image_scale || undefined;
+
             // The family as edited, with this product's slug in its place and
             // only products that still exist. Fewer than two members is no family.
             const slug = productForm.slug;
@@ -920,7 +927,7 @@ const AdminDashboard = () => {
             // family changes are saved in the same request. `related` is the
             // one-way list used before families; it is replaced, not kept.
             // The catalogue group is stored on every save (utils/productGroups.js).
-            const updated = { ...productForm, group: groupOf(productForm), image: imageUrl, family, related: undefined };
+            const updated = { ...productForm, group: groupOf(productForm), image: imageUrl, image_scale: scaleUrl, family, related: undefined };
             const others = [...familyChanges(products, slug, family)].map(([s, fam]) => ({
                 ...products.find(p => p.slug === s),
                 family: fam,
@@ -2079,6 +2086,24 @@ const AdminDashboard = () => {
                                                 </div>
                                             </div>
                                             {imageFile && <p className="admin-filename">{imageFile.name}</p>}
+                                            <div className="admin-field">
+                                                <label htmlFor="product-scale-photo">Ruler photo <span className="admin-field-hint">optional, square; “Actual size” on the page</span></label>
+                                                {productForm.image_scale && !scaleFile && (
+                                                    <img src={productForm.image_scale} alt="Ruler photo now on the page" style={{ width: '100%', borderRadius: '8px' }} />
+                                                )}
+                                                <input
+                                                    id="product-scale-photo"
+                                                    key={editingProduct || 'new'}
+                                                    type="file"
+                                                    accept="image/*"
+                                                    onChange={e => setScaleFile(e.target.files[0] || null)}
+                                                />
+                                                {productForm.image_scale && !scaleFile && (
+                                                    <button type="button" onClick={() => setProductForm(p => ({ ...p, image_scale: '' }))}>
+                                                        Remove ruler photo
+                                                    </button>
+                                                )}
+                                            </div>
 
                                             <div className="admin-form-meta">
                                                 <div className="admin-fields-row">
@@ -2206,10 +2231,10 @@ const AdminDashboard = () => {
                                             {openSpecSections.physical && (<>
                                                 <div className="admin-fields-row">
                                                     <div className="admin-field"><label>Form / cut type</label><input value={productForm.specs?.[prodLangTab]?.form_cut_type || ''} onChange={e => handleSpecChange('form_cut_type', e.target.value)} placeholder="e.g. Fingers, Sticks, Powder" /></div>
-                                                    <div className="admin-field"><label>Cut size / length</label><input value={productForm.specs?.[prodLangTab]?.cut_size || ''} onChange={e => handleSpecChange('cut_size', e.target.value)} placeholder="e.g. 5–7 mm (thickness) or 45–55 cm (length)" /></div>
+                                                    <div className="admin-field"><label>Cut size / length</label><input value={productForm.specs?.[prodLangTab]?.cut_size || ''} onChange={e => handleSpecChange('cut_size', e.target.value)} placeholder="e.g. 3–5 mm (thickness) or 45–55 cm (length)" /></div>
                                                 </div>
                                                 <div className="admin-fields-row">
-                                                    <div className="admin-field"><label>Diameter grade</label><input value={productForm.specs?.[prodLangTab]?.diameter_grade || ''} onChange={e => handleSpecChange('diameter_grade', e.target.value)} placeholder="Grade (range), e.g. B (about 20–30 mm), or Mix: the grade table reads it" /></div>
+                                                    <div className="admin-field"><label>Diameter grade</label><input value={productForm.specs?.[prodLangTab]?.diameter_grade || ''} onChange={e => handleSpecChange('diameter_grade', e.target.value)} placeholder="Grade (range), e.g. B (about 16–20 mm), or Mix: the grade table reads it" /></div>
                                                     <div className="admin-field"><label>Processing</label><input value={productForm.specs?.[prodLangTab]?.processing || ''} onChange={e => handleSpecChange('processing', e.target.value)} placeholder="Steps, separated by ; e.g. Machine-washed; Steamed so the root cuts cleanly and keeps its colour; Machine-cut at 90°" /></div>
                                                 </div>
                                                 <div className="admin-fields-row">

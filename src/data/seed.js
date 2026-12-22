@@ -87,8 +87,8 @@ export const SEED_PRODUCTS = [
         id: 9, slug: 'slice-a', order: 9, featured: false, group: 'slices',
         image: '/images-new/product-9.jpg',
         title_ru: 'Слайс A', title_en: 'Slice A',
-        desc_ru: 'Слайсы крупного диаметра, около 30 мм и более, отсортированы вручную.',
-        desc_en: 'Large-diameter slices, about 30 mm and over, hand-sorted by diameter.',
+        desc_ru: 'Слайсы крупного диаметра, более 20 мм, отсортированы вручную.',
+        desc_en: 'Large-diameter slices, over 20 mm, hand-sorted by diameter.',
     },
     {
         id: 10, slug: 'slice-mix', order: 10, featured: false, group: 'slices',

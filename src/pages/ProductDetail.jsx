@@ -174,6 +174,33 @@ const ProductDetail = () => {
                     </div>
                 </div>
 
+                {/* Actual size: the pieces photographed on a ruled sheet, with the
+                    two figures the photo shows. */}
+                {product.image_scale && (
+                    <section className="pd-scale reveal" aria-labelledby="pd-scale-title">
+                        <div className="pd-scale-image">
+                            <MediaImage
+                                src={product.image_scale}
+                                alt={t('scale_alt').replace('{title}', product.title)}
+                                sizes="(max-width: 900px) 92vw, 600px"
+                                width="1200"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                        <div className="pd-scale-info">
+                            <h2 id="pd-scale-title">{t('scale_title')}</h2>
+                            <p>{t('scale_text')}</p>
+                            <dl className="pd-spec-list">
+                                {specs.diameter_grade && <><dt>{t('spec_diameter_grade')}</dt><dd>{specs.diameter_grade}</dd></>}
+                                {specs.cut_size && <><dt>{t(GRADE_FORMS.includes(groupOf(product)) ? 'scale_thickness' : 'spec_cut_size')}</dt><dd>{specs.cut_size}</dd></>}
+                            </dl>
+                            <p className="pd-scale-note">{t('scale_note')}</p>
+                        </div>
+                    </section>
+                )}
+
                 {/* Technical Specifications */}
                 {Object.entries(specs).some(
                     ([k, v]) => k !== 'documents' && v != null && String(v).trim() !== ''

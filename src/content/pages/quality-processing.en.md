@@ -41,8 +41,8 @@ The sizes below are those in each product's specification:
 
 | Product | How it is cut | Size |
 |---|---|---|
-| [Slices](/products/slice-a), every grade | Machine, at a shallow angle | 5–7 mm thick |
-| [Tablets](/products/tablet-a) | Machine, at 90° | 3–4 mm thick |
+| [Slices](/products/slice-a), every grade | Machine, at a shallow angle | 3–5 mm thick |
+| [Tablets](/products/tablet-a) | Machine, at 90° | 3–5 mm thick |
 | [Granules](/products/granules) | Machine | 3–4 mm |
 | [Crushed](/products/crushed) | Machine | 2–3 mm |
 | [Root fibre](/products/chips) | Machine | 2–4 mm |
@@ -71,7 +71,7 @@ On overcast summer days the root goes into air-circulation dryers, without heat.
 
 ## 7. Sorting and cleaning {#sorting}
 
-- **Slices A, B, C and C1** are sorted by diameter and picked over by hand. Because the sorting is by hand, the ranges are approximate: B is about 20–30 mm, C about 10–20 mm. Slices L and S are cut from separate sticks and never mix, so they are only sieved.
+- **Slices A, B, C and C1** are sorted by diameter and picked over by hand. Because the sorting is by hand, the ranges are approximate: B is about 16–20 mm, C about 13–16 mm. Slices with uneven colour or insect marks are set apart as [grade F](/products/slice-f). Slices L and S are cut from separate sticks and never mix, so they are only sieved.
 - **Tablets and the other graded products** are sorted by size over sieves with round holes, of 12 mm, 16 mm and so on.
 - **Sticks and fingers** are cleaned in a rotating drum sieve, whose round holes are a little smaller than the pieces. The pieces rub against each other, and the dust and dirt fall out through the holes.
 - **Almost every other product** goes over a sieving machine, which removes the dust left by cutting. A magnet at the machine's bag collector catches iron particles.

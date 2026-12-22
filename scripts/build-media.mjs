@@ -65,7 +65,7 @@ const snapshot = JSON.parse(readFileSync(CONTENT_FILE, 'utf8'));
 // Every photo address the public pages show: products and the gallery.
 const isRemote = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
 const urls = [...new Set([
-    ...(snapshot.products || []).map((p) => p.image),
+    ...(snapshot.products || []).flatMap((p) => [p.image, p.image_scale]),
     ...(snapshot.settings?.gallery || []),
 ].filter(isRemote))];
 

@@ -218,6 +218,61 @@
     font-weight: 500;
 }
 
+/* Actual size: the ruler photo beside its two figures. */
+.pd-scale {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    border-top: 1px solid #e5e2db;
+    padding-top: 60px;
+    margin-bottom: 64px;
+}
+
+.pd-scale-image {
+    aspect-ratio: 1;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.pd-scale-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pd-scale-info h2 {
+    font-family: var(--font-family-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 16px;
+}
+
+.pd-scale-info p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.pd-scale-info .pd-scale-note {
+    font-size: 0.875rem;
+    margin: 16px 0 0;
+}
+
+@media (max-width: 900px) {
+    .pd-scale {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding-top: 40px;
+        margin-bottom: 48px;
+    }
+
+    .pd-scale-info h2 { font-size: 1.5rem; }
+}
+
 /* Technical Specifications */
 .pd-specs {
     border-top: 1px solid #e5e2db;
@@ -752,6 +807,8 @@
     .pd-sample-faq { font-size: 14px; }
     .pd-badges span { font-size: 14px; }
 
+    .pd-scale-info p { font-size: 16px; }
+    .pd-scale-info .pd-scale-note { font-size: 14px; }
     .pd-specs-guide { font-size: 15px; }
     .pd-spec-card { padding: 20px 18px; }
     .pd-spec-card-title { font-size: 14px; letter-spacing: 0.06em; }

@@ -43,7 +43,7 @@ const GradeTable = ({ form, forms = [form], current, title = true, guideLink = t
                         const list = forms.flatMap((f) => row.products[f] || []);
                         const here = list.some((p) => p.slug === current);
                         return (
-                            <tr key={row.code} className={here ? 'is-current' : undefined}>
+                            <tr key={row.key} className={here ? 'is-current' : undefined}>
                                 <th scope="row">{row.code}</th>
                                 <td>{rangeText(row, t)}</td>
                                 <td>
