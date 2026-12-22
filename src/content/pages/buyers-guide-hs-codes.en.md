@@ -31,11 +31,17 @@ Uzbekistan has its own 10-digit list, and it splits licorice root by how it was 
 | 1211 90 860 3 | Root sliced up to 5 mm thick |
 | 1211 90 860 5 | Crushed or ground root |
 | 1211 90 860 7 | Bark of licorice root |
-| 1211 90 860 8 | Other licorice root, such as whole root and sticks |
+| 1211 90 860 8* | Other licorice root, such as whole root and sticks |
 
 You may see one of these on the Uzbek export declaration. Do not copy it into your import declaration: only the first six digits, 1211.90, have to match, and the rest come from your own country's tariff. Tell us before shipment which code your broker expects and we will put it on the invoice.
 
 The last digits are easiest to mix up in Russia and its customs union. There, 1211 90 860 1 means any licorice root. In Uzbekistan the same number means peeled root only.
+
+## *Export permit fee on 1211 90 860 8 {#export-fee}
+
+Licorice root exported under 1211 90 860 8 needs an export permit, and Uzbekistan charges USD 225 per tonne for it. The fee is paid in Uzbekistan before export. It is separate from the import duty in your country.
+
+The fee table names only this code. It lists no such fee for peeled (860 1), sliced (860 3) or crushed (860 5) root.
 
 ## Why 1211.90 and not a code of its own {#why-1211-90}
 
@@ -90,6 +96,7 @@ The customs authority of the importing country has the last word on the code, an
 - World Customs Organization, Harmonized System, heading 12.11: the [2002 edition](https://www.wcotradetools.org/en/harmonized-system/2002/en/021211) (with 1211.10) and the [2007 edition](https://www.wcotradetools.org/en/harmonized-system/2007/en/021211) (without it).
 - UK Trade Tariff, [Chapter 12 notes](https://www.trade-tariff.service.gov.uk/chapters/12) (Note 4) and [heading 1302](https://www.trade-tariff.service.gov.uk/headings/1302) (1302.12, "Of liquorice"), read on 24 October 2026.
 - Cabinet of Ministers of the Republic of Uzbekistan, [Resolution No. 138 of 15 February 2019](https://lex.uz/docs/4204237): the code 1211 90 860 8.
+- Cabinet of Ministers of the Republic of Uzbekistan, [Resolution No. 86 of 22 February 2022](https://lex.uz/docs/-5871129), Annex 68: the export permit and its fee, edition of 1 July 2026.
 - EU and UK rates for 1211 90 86 90: the [EU tariff](https://www.trade-tariff.service.gov.uk/xi/commodities/1211908690), as published for Northern Ireland, and the [UK tariff](https://www.trade-tariff.service.gov.uk/commodities/1211908690), read on 21 December 2026.
 - EAEU line 1211 90 860 1, "корни солодки", 5 % duty and 22 % Russian VAT: the [IFCG](https://www.ifcg.ru/kb/tnved/1211908601/) and [Alta-Soft](https://www.alta.ru/tnved/code/1211908601/) tariff databases; extract at [IFCG, 1302 12 000 0](https://www.ifcg.ru/kb/tnved/1302120000/). Read on 21 December 2026, in Russian.
 - [Protocol of 31 May 2013](https://www.alta.ru/tamdoc/13bn0062/) applying the CIS Free Trade Area Treaty between its parties and Uzbekistan, Annex 1, in Russian.

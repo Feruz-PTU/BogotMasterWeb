@@ -499,6 +499,18 @@
     text-decoration: underline;
 }
 
+.pd-terms-code {
+    white-space: nowrap;
+}
+
+/* The * after a code: padded so it can be tapped on a phone. */
+.pd-terms-fee {
+    padding: 6px 8px 6px 2px;
+    margin-right: -6px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
 .pd-terms-link {
     display: inline-block;
     margin-top: 14px;

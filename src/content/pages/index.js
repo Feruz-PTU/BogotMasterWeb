@@ -232,7 +232,7 @@ export const PAGES = [
             en: 'Licorice root is HS 1211.90, extract is 1302.12. National codes and import duty for the EU, UK, US, China, Korea, Japan, India, Turkey and EAEU.',
             ru: 'Код ТН ВЭД корня солодки 1211 90 860 1, экстракта 1302 12 000 0. Пошлина и НДС, ввоз из Узбекистана по ставке 0 %, коды в узбекских документах.',
         },
-        updated: '2026-12-21',
+        updated: '2026-12-22',
         priority: 0.6,
     },
     {

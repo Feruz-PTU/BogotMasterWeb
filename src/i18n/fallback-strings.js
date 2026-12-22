@@ -121,6 +121,10 @@ export const FALLBACK_STRINGS = {
         terms_lead_time: 'About 30 days for a 22 t load',
         terms_hs_label: 'HS code',
         terms_hs: '1211.90',
+        // The product's own code in Uzbekistan (utils/exportCode.js); the * after
+        // 860 8 links to the guide's section on the export permit fee.
+        terms_hs_export: 'on the Uzbek export declaration',
+        terms_hs_fee: 'Export permit fee applies: see the explanation',
         // Link to /logistics: the trade-terms card and the footer.
         logistics_link: 'Shipping and Incoterms',
         // After the HS code in the trade-terms card: the guide's codes chapter.
@@ -513,6 +517,8 @@ export const FALLBACK_STRINGS = {
         terms_lead_time: 'Около 30 дней для партии 22 т',
         terms_hs_label: 'Код ТН ВЭД',
         terms_hs: '1211 90 860 1 (ТН ВЭД ЕАЭС); 1211.90 (HS)',
+        terms_hs_export: 'в узбекской экспортной декларации',
+        terms_hs_fee: 'Взимается сбор за разрешение на вывоз: пояснение',
         logistics_link: 'Доставка и Incoterms',
         terms_hs_link: 'коды и правила импорта',
         app_pharma_link: 'Для фармацевтического производства',

@@ -19,6 +19,7 @@ import {
     productBreadcrumb,
 } from '../seo/productMeta';
 import { isLicoriceRoot } from '../utils/productKind';
+import { exportCode } from '../utils/exportCode';
 import { applicationLinks } from '../utils/productApplications';
 import './ProductDetail.css';
 
@@ -69,6 +70,7 @@ const ProductDetail = () => {
     // Free samples and trade terms: licorice root only, not the partner's
     // extract and not the dried fruit.
     const licorice = isLicoriceRoot(product);
+    const uzCode = licorice ? exportCode(product) : null;
     const applications = applicationLinks(product);
     // Processing is stored as steps separated by ";" and shown as a numbered list.
     const processingSteps = String(specs.processing || '')
@@ -328,6 +330,27 @@ const ProductDetail = () => {
                                                 <dt>{t(`terms_${key}_label`)}</dt>
                                                 <dd>
                                                     {t(`terms_${key}`)}
+                                                    {/* This product's code in Uzbekistan; the * marks the
+                                                        one code with an export permit fee. */}
+                                                    {key === 'hs' && uzCode && (
+                                                        <>
+                                                            {'; '}
+                                                            <span className="pd-terms-code">
+                                                                {uzCode.code}
+                                                                {uzCode.fee && (
+                                                                    <LocalLink
+                                                                        to="/buyers-guide/import-and-hs-codes#export-fee"
+                                                                        className="pd-terms-fee"
+                                                                        aria-label={t('terms_hs_fee')}
+                                                                        title={t('terms_hs_fee')}
+                                                                    >
+                                                                        *
+                                                                    </LocalLink>
+                                                                )}
+                                                            </span>
+                                                            {` (${t('terms_hs_export')})`}
+                                                        </>
+                                                    )}
                                                     {/* The HS line leads to the guide's codes chapter. */}
                                                     {key === 'hs' && (
                                                         <>
