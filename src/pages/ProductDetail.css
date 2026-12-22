@@ -503,12 +503,35 @@
     white-space: nowrap;
 }
 
-/* The * after a code: padded so it can be tapped on a phone. */
+/* The * after a code: a solid badge, so it is not missed. The ::after widens
+   the tap area on a phone. */
 .pd-terms-fee {
-    padding: 6px 8px 6px 2px;
-    margin-right: -6px;
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    margin-left: 6px;
+    border-radius: 50%;
+    background: #B8400E;
+    color: #fff;
+    font-size: 22px;
     font-weight: 700;
-    color: var(--color-primary);
+    line-height: 30px;
+    text-decoration: none;
+    vertical-align: middle;
+    transition: background 0.2s;
+}
+
+.pd-terms-fee::after {
+    content: '';
+    position: absolute;
+    inset: -8px;
+}
+
+.pd-terms-fee:hover,
+.pd-terms-fee:focus-visible {
+    background: #8F2F08;
 }
 
 .pd-terms-link {
