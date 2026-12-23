@@ -5,7 +5,17 @@
     flex-direction: column;
     gap: 2px;
     /* On a card: at the bottom with the button, so a row of prices lines up. */
-    margin: auto 0 14px;
+    margin: auto 0 12px;
+    padding-top: 12px;
+}
+
+/* As tall as a price with its note, so a row of cards keeps one line. */
+.price-tag-ask {
+    min-height: 37px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--color-primary);
 }
 
 .price-tag + .btn-price,
@@ -19,6 +29,7 @@
     color: var(--color-primary);
 }
 
+strong.price-tag-value,
 .price-tag-value strong {
     font-weight: 700;
 }
@@ -32,6 +43,7 @@
 .price-tag-detailed {
     gap: 4px;
     margin: 0 0 28px;
+    padding-top: 0;
 }
 
 .price-tag-detailed .price-tag-value {
@@ -56,7 +68,8 @@
 
 @media (max-width: 480px) {
     .price-tag { margin-bottom: 10px; }
-    .price-tag-value { font-size: 13px; }
+    .price-tag-value { font-size: 14px; }
+    .price-tag-ask { font-size: 13px; }
     .price-tag-basis { font-size: 11px; }
     .price-tag-detailed { margin-bottom: 24px; }
     .price-tag-detailed .price-tag-value { font-size: 22px; }

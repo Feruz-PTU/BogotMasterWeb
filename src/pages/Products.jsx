@@ -5,6 +5,7 @@ import LocalLink from '../components/LocalLink';
 import MediaImage from '../components/MediaImage';
 import GradeTable from '../components/GradeTable';
 import PriceTag from '../components/PriceTag';
+import ProductFacts from '../components/ProductFacts';
 import { GRADE_FORMS } from '../utils/productGrades';
 import { useLanguage } from '../context/LanguageContext';
 import { useContent } from '../context/ContentContext';
@@ -93,13 +94,13 @@ const Products = () => {
                                                         {product.title}
                                                     </LocalLink>
                                                 </h3>
-                                                <p>{product.description}</p>
+                                                <ProductFacts product={product} />
                                                 <PriceTag product={product} />
                                                 <button
                                                     className="btn-price"
                                                     onClick={() => openModal(product)}
                                                 >
-                                                    {t('get_price')}
+                                                    {t('card_quote')}
                                                 </button>
                                                 <QuoteButton product={product} variant="compact" />
                                             </div>

@@ -12,6 +12,7 @@
  */
 
 import { validPrice, priceText } from '../utils/productPrice.js';
+import { cutSizeLabel } from '../utils/productFacts.js';
 
 const MAX_DESCRIPTION = 155;
 
@@ -85,7 +86,7 @@ export function productDescription(product, t, language) {
     // Ordered by buyer relevance. A size the description already states
     // (granules "3–4 mm") is not repeated.
     const cutSize = String(specs.cut_size ?? '').trim();
-    if (!cutSize || !base.includes(cutSize)) add('spec_cut_size', cutSize);
+    if (!cutSize || !base.includes(cutSize)) add(cutSizeLabel(product), cutSize);
     add('spec_glycyrrhizin', specs.glycyrrhizin);
     if (!/glabridin|глабридин/i.test(base)) add('spec_glabridin', specs.glabridin);
     add('spec_moisture', specs.moisture);

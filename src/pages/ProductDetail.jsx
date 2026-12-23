@@ -22,6 +22,7 @@ import {
 import { isLicoriceRoot } from '../utils/productKind';
 import { exportCode } from '../utils/exportCode';
 import { applicationLinks } from '../utils/productApplications';
+import { cutSizeLabel } from '../utils/productFacts';
 import './ProductDetail.css';
 
 // The trade-terms card, in order: each key has a `terms_<key>_label` and a
@@ -180,7 +181,7 @@ const ProductDetail = () => {
                                 className="btn-primary pd-cta"
                                 onClick={() => openModal('price')}
                             >
-                                {t('get_price')}
+                                {t('card_quote')}
                             </button>
                             <LocalLink to="/contact" className="pd-contact-link">
                                 {t('contactBtn')}
@@ -252,7 +253,7 @@ const ProductDetail = () => {
                                     <h3 className="pd-spec-card-title">{t('spec_physical')}</h3>
                                     <dl className="pd-spec-list">
                                         {specs.form_cut_type && <><dt>{t('spec_form_cut_type')}</dt><dd>{specs.form_cut_type}</dd></>}
-                                        {specs.cut_size && <><dt>{t('spec_cut_size')}</dt><dd>{specs.cut_size}</dd></>}
+                                        {specs.cut_size && <><dt>{t(cutSizeLabel(product))}</dt><dd>{specs.cut_size}</dd></>}
                                         {specs.diameter_grade && <><dt>{t('spec_diameter_grade')}</dt><dd>{specs.diameter_grade}</dd></>}
                                         {specs.packaging && <><dt>{t('spec_packaging')}</dt><dd>{specs.packaging}</dd></>}
                                         {/* On licorice root pages the trade-terms card gives the

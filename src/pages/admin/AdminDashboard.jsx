@@ -180,6 +180,12 @@ const TRANSLATION_GROUPS = [
             { key: 'view_all_products', label: 'View all button' },
             { key: 'related_products', label: 'Related heading' },
             { key: 'get_price', label: 'Get price button' },
+            { key: 'card_quote', label: 'Card: main button' },
+            { key: 'list_add', label: 'Card: add to list' },
+            { key: 'list_added', label: 'Card: already in the list' },
+            { key: 'price_on_request', label: 'Card: no price set' },
+            { key: 'price_indicative', label: 'Card: short price note (after FCA)' },
+            { key: 'spec_thickness', label: 'Label: Thickness (slices and tablets)' },
             { key: 'price_label', label: 'Indicative price: name (search results)' },
             { key: 'price_note', label: 'Indicative price: note under the price', multiline: true },
             { key: 'price_updated', label: 'Indicative price: "Updated" (before the date)' },
@@ -651,7 +657,7 @@ const AdminDashboard = () => {
                 setNewDocInput('');
                 const langs = adminTranslations.languages || [{ code: 'ru' }, { code: 'en' }];
                 const s = newProductSpecs(langs);
-                const langFields = {}; langs.forEach(l => { langFields[`title_${l.code}`] = ''; langFields[`desc_${l.code}`] = ''; });
+                const langFields = {}; langs.forEach(l => { langFields[`title_${l.code}`] = ''; langFields[`desc_${l.code}`] = ''; langFields[`card_note_${l.code}`] = ''; });
                 setProductForm({ slug: '', ...langFields, featured: false, hidden: false, order: products.length > 0 ? Math.max(...products.map(p => p.order || 0)) + 1 : 1, image: '', specs: s, family: [] });
                 setImageFile(null); setImagePreview('');
             }
@@ -2231,6 +2237,15 @@ const AdminDashboard = () => {
                                                                 value={productForm[`desc_${code}`] || ''}
                                                                 onChange={e => setProductForm(p => ({ ...p, [`desc_${code}`]: e.target.value }))}
                                                                 placeholder={`Description in ${activeLang.name}`}
+                                                            />
+                                                        </div>
+                                                        <div className="admin-field">
+                                                            <label htmlFor="product-card-note">Card note <span className="admin-field-lang">{activeLang.name}</span> <span className="admin-field-hint">optional, one short line under the figures on the card</span></label>
+                                                            <input
+                                                                id="product-card-note"
+                                                                maxLength={40}
+                                                                value={productForm[`card_note_${code}`] || ''}
+                                                                onChange={e => setProductForm(p => ({ ...p, [`card_note_${code}`]: e.target.value }))}
                                                             />
                                                         </div>
                                                     </>

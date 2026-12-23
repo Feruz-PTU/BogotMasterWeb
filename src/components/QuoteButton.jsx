@@ -36,7 +36,7 @@ const QuoteButton = ({ product, variant = '' }) => {
                     </>
                 )}
             </svg>
-            <span>{active ? t('quote_added') : t('quote_add')}</span>
+            <span>{active ? t('list_added') : t('list_add')}</span>
         </button>
     );
 };

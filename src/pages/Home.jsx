@@ -12,6 +12,7 @@ import FeaturedGallery from '../components/FeaturedGallery';
 import LicoriceIntro from '../components/LicoriceIntro';
 import MediaImage from '../components/MediaImage';
 import PriceTag from '../components/PriceTag';
+import ProductFacts from '../components/ProductFacts';
 import { HERO_DESKTOP, HERO_MOBILE, HERO_MOBILE_MEDIA, LOGO } from '../utils/siteImages';
 import { useLanguage } from '../context/LanguageContext';
 import { useContent } from '../context/ContentContext';
@@ -110,13 +111,13 @@ const Home = () => {
                                             {product.title}
                                         </LocalLink>
                                     </h3>
-                                    <p>{product.description}</p>
+                                    <ProductFacts product={product} />
                                     <PriceTag product={product} />
                                     <button
                                         className="btn-price"
                                         onClick={() => openProductModal(product)}
                                     >
-                                        {t('get_price')}
+                                        {t('card_quote')}
                                     </button>
                                 </div>
                             </div>

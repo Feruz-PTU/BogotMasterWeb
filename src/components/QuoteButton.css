@@ -36,9 +36,4 @@
     border-color: var(--color-primary-dark, #3D472C);
 }
 
-/* Compact variant for tight card layouts */
-.quote-btn.compact {
-    padding: 10px 14px;
-    font-size: 0.82rem;
-    margin-top: 8px;
-}
+/* The compact variant (product cards) is in ProductFacts.css. */
