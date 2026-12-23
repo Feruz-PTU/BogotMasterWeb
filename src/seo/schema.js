@@ -213,21 +213,20 @@ const UNIT_CODES = { kg: 'KGM', t: 'TNE' };
 
 /**
  * The indicative price (Admin → Prices) as an offer, so search engines can
- * show it in the result: an Offer for one price, an AggregateOffer for a range.
+ * show it in the result.
  * `priceSpecification` says what the price is for (a kilogram or a tonne).
  * No availability or priceValidUntil: the price is indicative and nobody has
  * stated either.
  */
 function offerNode({ price, canonical }) {
-    const { from, to, currency, unit } = price;
+    const { value, currency, unit } = price;
     return {
-        ...(to
-            ? { '@type': 'AggregateOffer', lowPrice: from, highPrice: to }
-            : { '@type': 'Offer', price: from }),
+        '@type': 'Offer',
+        price: value,
         priceCurrency: currency,
         priceSpecification: {
             '@type': 'UnitPriceSpecification',
-            ...(to ? { minPrice: from, maxPrice: to } : { price: from }),
+            price: value,
             priceCurrency: currency,
             unitCode: UNIT_CODES[unit],
             referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: UNIT_CODES[unit] },

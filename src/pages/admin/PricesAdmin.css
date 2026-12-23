@@ -1,17 +1,13 @@
 /* Admin → Prices, and the price row of the product form (PriceFields.jsx). */
 .price-fields {
     display: grid;
-    grid-template-columns: 80px 80px 78px 104px 76px;
+    grid-template-columns: 110px 78px 96px 76px;
     gap: 6px;
 }
 
-/* The product form's side panel is narrow: two a row, the Incoterm below. */
+/* The product form's side panel is narrow: two a row. */
 .admin-form-aside .price-fields {
     grid-template-columns: 1fr 1fr;
-}
-
-.admin-form-aside .price-fields > :last-child {
-    grid-column: 1 / -1;
 }
 
 .price-fields input,
@@ -131,6 +127,6 @@
     }
 
     .price-fields {
-        grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+        grid-template-columns: repeat(4, 1fr);
     }
 }

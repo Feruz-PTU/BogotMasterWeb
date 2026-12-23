@@ -1,8 +1,8 @@
 /**
  * A product's indicative price, as stored in `product.price`:
- *   { from: 1.2, to: 1.35, currency: 'USD', unit: 'kg', basis: 'EXW', updated: '2026-12-23' }
- * `to` is left out for a single price; no `price` means "on request" and the
- * site shows nothing. One set of numbers serves every language.
+ *   { value: 1350, currency: 'USD', unit: 't', basis: 'FCA', updated: '2026-12-23' }
+ * No `price` means "on request" and the site shows nothing. One number serves
+ * every language. The first entry of each list below is the default.
  *
  * Used by the admin (reading what was typed), the pages, the meta
  * descriptions, the structured data and the prerender, so it stays free of
@@ -10,9 +10,9 @@
  */
 
 export const PRICE_CURRENCIES = ['USD', 'EUR'];
-export const PRICE_UNITS = ['kg', 't'];
+export const PRICE_UNITS = ['t', 'kg'];
 /** Terms that need no destination: a CIF or DAP price means nothing without one. */
-export const PRICE_BASES = ['EXW', 'FCA'];
+export const PRICE_BASES = ['FCA', 'EXW'];
 
 /** Prices outside these bounds are a unit mix-up (1350 per kg, 1.35 per tonne). */
 const LIMITS = { kg: [0.05, 100], t: [50, 100000] };
@@ -29,8 +29,7 @@ function toNumber(value) {
 /** The form's fields (all text) for a stored price, or for none. */
 export function priceDraft(price) {
     return {
-        from: String(price?.from ?? ''),
-        to: String(price?.to ?? ''),
+        value: String(price?.value ?? ''),
         currency: oneOf(PRICE_CURRENCIES, price?.currency),
         unit: oneOf(PRICE_UNITS, price?.unit),
         basis: oneOf(PRICE_BASES, price?.basis),
@@ -40,30 +39,25 @@ export function priceDraft(price) {
 /** Reads the form's fields: { price } (null when empty) or { error }. */
 export function readPrice(input) {
     const d = priceDraft(input);
-    if (!d.from.trim() && !d.to.trim()) return { price: null };
-    if (!d.from.trim()) return { error: 'Fill in "From" (use it alone for a single price).' };
+    if (!d.value.trim()) return { price: null };
 
-    const from = toNumber(d.from);
-    const to = d.to.trim() ? toNumber(d.to) : from;
-    if (Number.isNaN(from) || Number.isNaN(to)) {
-        return { error: 'Use a number with up to two decimals, e.g. 1.35 or 1350.' };
+    const value = toNumber(d.value);
+    if (Number.isNaN(value)) {
+        return { error: 'Use a number with up to two decimals, e.g. 1350 or 1.35.' };
     }
-    if (to < from) return { error: '"To" is lower than "From".' };
     const [min, max] = LIMITS[d.unit];
-    if (from < min || to > max) {
+    if (value < min || value > max) {
         return { error: `Check the unit: this is a price per ${d.unit === 'kg' ? 'kilogram' : 'tonne'}.` };
     }
 
-    const price = { from, currency: d.currency, unit: d.unit, basis: d.basis };
-    if (to > from) price.to = to;
-    return { price };
+    return { price: { value, currency: d.currency, unit: d.unit, basis: d.basis } };
 }
 
 /** True when two prices show the same thing (the date does not count). */
 export function samePrice(a, b) {
     const x = priceDraft(a);
     const y = priceDraft(b);
-    if (!x.from && !y.from) return true;
+    if (!x.value && !y.value) return true;
     return Object.keys(x).every((key) => x[key] === y[key]);
 }
 
@@ -88,13 +82,12 @@ function amount(value, decimals, language) {
     return fraction ? `${grouped}${ru ? ',' : '.'}${fraction}` : grouped;
 }
 
-/** "USD 1.20–1.35/kg", in Russian "1,20–1,35 USD/кг". */
+/** "USD 1,350/MT", in Russian "1 350 USD/т". */
 export function priceText(price, t, language) {
-    const values = price.to ? [price.from, price.to] : [price.from];
-    const decimals = price.unit === 't' && values.every(Number.isInteger) ? 0 : 2;
-    const range = values.map((v) => amount(v, decimals, language)).join('–');
+    const decimals = price.unit === 't' && Number.isInteger(price.value) ? 0 : 2;
+    const figure = amount(price.value, decimals, language);
     const unit = t(`price_unit_${price.unit}`);
     return language === 'ru'
-        ? `${range}\u00a0${price.currency}/${unit}`
-        : `${price.currency}\u00a0${range}/${unit}`;
+        ? `${figure}\u00a0${price.currency}/${unit}`
+        : `${price.currency}\u00a0${figure}/${unit}`;
 }

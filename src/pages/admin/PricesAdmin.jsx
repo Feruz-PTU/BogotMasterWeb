@@ -62,8 +62,8 @@ const PricesAdmin = ({ products, onSaved, showToast }) => {
                 <div>
                     <h2>Prices <span className="admin-count">({priced} of {products.length} set)</span></h2>
                     <p className="admin-section-sublabel">
-                        Indicative prices, public on the site and in search results. Fill in only
-                        &ldquo;From&rdquo; for a single price. Leave both empty to show no price.
+                        Indicative prices, public on the site and in search results. Leave a
+                        price empty to show none.
                     </p>
                 </div>
                 <div className="admin-save-group">

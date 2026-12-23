@@ -13,12 +13,6 @@
     margin-top: 0;
 }
 
-.price-tag-label {
-    font-size: 11px;
-    line-height: 1.4;
-    color: #6B6B6B;
-}
-
 .price-tag-value {
     font-size: 15px;
     line-height: 1.35;
@@ -40,10 +34,6 @@
     margin: 0 0 28px;
 }
 
-.price-tag-detailed .price-tag-label {
-    font-size: 13px;
-}
-
 .price-tag-detailed .price-tag-value {
     font-size: 26px;
 }
@@ -53,8 +43,13 @@
 }
 
 .price-tag-note {
-    max-width: 52ch;
-    font-size: 13px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: #6B6B6B;
+}
+
+.price-tag-detailed .price-tag-note {
+    font-size: 14px;
     line-height: 1.6;
     color: #5A5A5A;
 }
