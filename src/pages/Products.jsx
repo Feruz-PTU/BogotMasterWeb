@@ -4,6 +4,7 @@ import QuoteButton from '../components/QuoteButton';
 import LocalLink from '../components/LocalLink';
 import MediaImage from '../components/MediaImage';
 import GradeTable from '../components/GradeTable';
+import PriceTag from '../components/PriceTag';
 import { GRADE_FORMS } from '../utils/productGrades';
 import { useLanguage } from '../context/LanguageContext';
 import { useContent } from '../context/ContentContext';
@@ -93,6 +94,7 @@ const Products = () => {
                                                     </LocalLink>
                                                 </h3>
                                                 <p>{product.description}</p>
+                                                <PriceTag product={product} />
                                                 <button
                                                     className="btn-price"
                                                     onClick={() => openModal(product)}

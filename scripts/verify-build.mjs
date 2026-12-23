@@ -181,6 +181,13 @@ for (const p of pages) {
     }
     if (!hasOrg) { fail(`${p} graph has no Organization`); ldBad++; }
 }
+// An offer may only state a price the page shows, and a shown price needs its offer.
+for (const p of pages.filter((x) => /\/products\/[^/]+$/.test(x))) {
+    const html = htmlFor(p);
+    const shown = html.includes('price-tag-detailed');
+    const offered = /"offers":\{/.test(html);
+    if (shown !== offered) { fail(`${p}: price on the page: ${shown}, offer in the structured data: ${offered}`); ldBad++; }
+}
 if (!ldBad) ok('all JSON-LD parses, is one linked @graph, and contains no invented facts');
 
 // ── 8. Internal links resolve ────────────────────────────────────────────────

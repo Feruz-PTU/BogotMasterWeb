@@ -19,11 +19,15 @@ import { FALLBACK_STRINGS } from '../../i18n/fallback-strings';
 import SEO from '../../components/SEO';
 import RelatedProductsPicker from './RelatedProductsPicker';
 import FaqAdmin from './FaqAdmin';
+import PricesAdmin from './PricesAdmin';
+import PriceFields from './PriceFields';
 import LeadStatusPanel, { StatusPill, LeadFlag } from './LeadStatusPanel';
 import LeadStats from './LeadStats';
 import { LEAD_STATUSES, statusOf, leadFlag, needsAction } from '../../utils/leadStatus';
 import { resolveFamilies, familyChanges } from '../../utils/productFamily';
 import { PRODUCT_GROUPS, groupOf } from '../../utils/productGroups';
+import { readPrice, datedPrice } from '../../utils/productPrice';
+import { localToday } from '../../utils/dates';
 import './Admin.css';
 
 // Visitor actions recorded in the `events` table (src/analytics.js), in the
@@ -176,6 +180,11 @@ const TRANSLATION_GROUPS = [
             { key: 'view_all_products', label: 'View all button' },
             { key: 'related_products', label: 'Related heading' },
             { key: 'get_price', label: 'Get price button' },
+            { key: 'price_label', label: 'Indicative price: label' },
+            { key: 'price_note', label: 'Indicative price: note on the product page', multiline: true },
+            { key: 'price_updated', label: 'Indicative price: "Updated" (before the date)' },
+            { key: 'price_unit_kg', label: 'Indicative price: kilogram' },
+            { key: 'price_unit_t', label: 'Indicative price: tonne' },
             { key: 'specifications', label: 'Specifications heading' },
             { key: 'spec_identity', label: 'Spec: Identity' },
             { key: 'spec_physical', label: 'Spec: Physical' },
@@ -900,6 +909,13 @@ const AdminDashboard = () => {
             return;
         }
 
+        const { price: typedPrice, error: priceError } = readPrice(productForm.price);
+        if (priceError) {
+            showToast(`Price: ${priceError}`);
+            return;
+        }
+        const price = datedPrice(typedPrice, products.find(p => p.slug === productForm.slug)?.price, localToday()) || undefined;
+
         setProductSaving(true);
         try {
             let imageUrl = productForm.image;
@@ -927,7 +943,7 @@ const AdminDashboard = () => {
             // family changes are saved in the same request. `related` is the
             // one-way list used before families; it is replaced, not kept.
             // The catalogue group is stored on every save (utils/productGroups.js).
-            const updated = { ...productForm, group: groupOf(productForm), image: imageUrl, image_scale: scaleUrl, family, related: undefined };
+            const updated = { ...productForm, price, group: groupOf(productForm), image: imageUrl, image_scale: scaleUrl, family, related: undefined };
             const others = [...familyChanges(products, slug, family)].map(([s, fam]) => ({
                 ...products.find(p => p.slug === s),
                 family: fam,
@@ -1561,6 +1577,13 @@ const AdminDashboard = () => {
                             <span>Products</span>
                         </button>
                         <button
+                            className={`admin-tab-btn ${tab === 'prices' ? 'active' : ''}`}
+                            onClick={() => setTabPersist('prices')}
+                        >
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                            <span>Prices</span>
+                        </button>
+                        <button
                             className={`admin-tab-btn ${tab === 'faq' ? 'active' : ''}`}
                             onClick={() => setTabPersist('faq')}
                         >
@@ -2138,6 +2161,18 @@ const AdminDashboard = () => {
                                                     </select>
                                                 </div>
 
+                                                <div className="admin-field">
+                                                    <label>Indicative price <span className="admin-field-hint">public; leave empty to show none</span></label>
+                                                    <PriceFields
+                                                        name="Indicative price"
+                                                        value={productForm.price}
+                                                        onChange={price => setProductForm(p => ({ ...p, price }))}
+                                                    />
+                                                    {readPrice(productForm.price).error && (
+                                                        <span className="price-error" role="alert">{readPrice(productForm.price).error}</span>
+                                                    )}
+                                                </div>
+
                                                 <label className="admin-toggle-row">
                                                     <div className="admin-toggle-switch">
                                                         <input
@@ -2523,6 +2558,11 @@ const AdminDashboard = () => {
                                 </>
                             )}
                         </div>
+                    )}
+
+                    {/* ── Prices tab ────────────────────────────────────────────── */}
+                    {!dataLoading && tab === 'prices' && (
+                        <PricesAdmin products={products} onSaved={setProducts} showToast={showToast} />
                     )}
 
                     {/* ── FAQ tab (loads its own data; see FaqAdmin.jsx) ───────── */}

@@ -26,6 +26,7 @@ import { ARTICLES, articleLanguages } from '../src/content/articles/index.js';
 import { PAGES, pageProblems } from '../src/content/pages/index.js';
 import { faqLanguages, sortFaq } from '../src/utils/faq.js';
 import { groupProducts } from '../src/utils/productGroups.js';
+import { validPrice, priceText } from '../src/utils/productPrice.js';
 import { FALLBACK_STRINGS } from '../src/i18n/fallback-strings.js';
 import { render } from '../dist-ssr/entry-server.js';
 import { checkSources, report } from './content-guard.mjs';
@@ -249,12 +250,22 @@ const t = content.translations[DEFAULT_LANGUAGE] || {};
 // Under the catalogue's groups by form, in the same language as the titles.
 const groupName = (id) =>
     t[`products_group_${id}`] || FALLBACK_STRINGS[DEFAULT_LANGUAGE]?.[`products_group_${id}`] || id;
+const priceString = (key) => t[key] || FALLBACK_STRINGS[DEFAULT_LANGUAGE]?.[key] || key;
+const pricingLine = content.products.some(validPrice)
+    ? 'Prices listed below are indicative, not offers; the final price is given by quotation.'
+    : 'Pricing is by quotation only; there are no public prices on this site.';
 const productLines = groupProducts(content.products)
     .map(
         (g) =>
             `### ${groupName(g.id)}\n\n` +
             g.products
-                .map((p) => `- [${p[`title_${DEFAULT_LANGUAGE}`] || p.slug}](${SITE_URL}/products/${p.slug})`)
+                .map((p) => {
+                    const price = validPrice(p);
+                    return (
+                        `- [${p[`title_${DEFAULT_LANGUAGE}`] || p.slug}](${SITE_URL}/products/${p.slug})` +
+                        (price ? `: indicative price ${priceText(price, priceString, DEFAULT_LANGUAGE)} ${price.basis}` : '')
+                    );
+                })
                 .join('\n')
     )
     .join('\n\n');
@@ -283,7 +294,7 @@ writeFileSync(
         `> ${t.meta_description || 'Wild licorice root (Glycyrrhiza glabra) harvester, processor and exporter based in Khorezm region, Uzbekistan. Bulk B2B supply.'}\n\n` +
         `Bogot Master is a family-owned company established in ${content.settings?.founded || 2014}, ` +
         `producing and exporting licorice root from Khorezm region, Uzbekistan. ` +
-        `Pricing is by quotation only; there are no public prices on this site.\n\n` +
+        `${pricingLine}\n\n` +
         `## Main pages (English)\n\n` +
         `- [Home](${SITE_URL}/)\n` +
         `- [Products](${SITE_URL}/products)\n` +

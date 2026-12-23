@@ -73,6 +73,12 @@ export const FALLBACK_STRINGS = {
         grades_guide_link: 'How to choose a form and grade →',
         // On slice and tablet pages (ProductDetail.jsx): how the two cuts differ.
         // The ruler photo on a product page (product.image_scale).
+        // The indicative price (Admin → Prices; components/PriceTag.jsx).
+        price_label: 'Indicative price',
+        price_unit_kg: 'kg',
+        price_unit_t: 't',
+        price_note: 'For guidance only, not an offer. The final price depends on the quantity, packing and delivery terms.',
+        price_updated: 'Updated',
         scale_title: 'Actual size',
         scale_thickness: 'Thickness',
         scale_text: 'Pieces from this grade on a ruled sheet. The numbers are centimetres; each small division is 1 mm.',
@@ -474,6 +480,11 @@ export const FALLBACK_STRINGS = {
         grades_note_tablets: 'Диапазоны приблизительные: таблетки сортируют на ситах с круглыми отверстиями.',
         grades_note_all: 'Диапазоны приблизительные: слайсы сортируют вручную, таблетки — на ситах с круглыми отверстиями.',
         grades_guide_link: 'Как выбрать форму и фракцию →',
+        price_label: 'Ориентировочная цена',
+        price_unit_kg: 'кг',
+        price_unit_t: 'т',
+        price_note: 'Для ориентира, не является офертой. Окончательная цена зависит от количества, упаковки и условий поставки.',
+        price_updated: 'Обновлено',
         scale_title: 'Реальный размер',
         scale_thickness: 'Толщина',
         scale_text: 'Куски этой фракции на листе с линейкой. Цифры — сантиметры, мелкое деление — 1 мм.',

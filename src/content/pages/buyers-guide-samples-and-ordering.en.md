@@ -31,7 +31,7 @@ Our sales representative replies within 24 hours, every day from 07:00 to 24:00 
 
 ## How we quote {#quotation}
 
-We publish no prices: each quotation is worked out for the grade, the quantity, the packing and the delivery terms. A quotation from us states:
+A price shown on a product page is indicative. The price you pay is the one in our quotation, worked out for the grade, the quantity, the packing and the delivery terms. A quotation from us states:
 
 - the product and grade, and the quantity;
 - the price, with the Incoterm and its named place, for example "FCA Urgench railway station", or DAP with your warehouse as the place;

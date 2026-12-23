@@ -32,7 +32,7 @@ Steaming is not a sterilisation step. Hand-cut sticks and fingers are not steame
 
 Sticks and fingers are cut by hand. Everything else is cut by machine:
 
-- **Slices** are cut at a shallow angle. The long cut leaves long fibres, so a slice holds together when it is boiled, as traditional Korean dishes need. [Slices L](/products/slice-l) are cut from large sticks and [slices S](/products/slice-s) from small ones.
+- **Slices** are cut at a shallow angle. The long cut leaves long fibres, so a slice holds together when it is boiled, as traditional Korean dishes need.
 - **Tablets** are cut at 90°.
 - **The industrial grade** is cut into pieces under 5 cm, and **the extraction grade** roughly into pieces of 2–5 cm.
 - **Granules, crushed root, root fibre and powder** are cut, crushed or milled from dried pieces, mostly offcuts and tablets.
@@ -42,7 +42,7 @@ The sizes below are those in each product's specification:
 | Product | How it is cut | Size |
 |---|---|---|
 | [Slices](/products/slice-a), every grade | Machine, at a shallow angle | 3–5 mm thick |
-| [Tablets](/products/tablet-a) | Machine, at 90° | 3–5 mm thick |
+| [Tablets](/products#tablets) | Machine, at 90° | 3–5 mm thick |
 | [Granules](/products/granules) | Machine | 3–4 mm |
 | [Crushed](/products/crushed) | Machine | 2–3 mm |
 | [Root fibre](/products/chips) | Machine | 2–4 mm |

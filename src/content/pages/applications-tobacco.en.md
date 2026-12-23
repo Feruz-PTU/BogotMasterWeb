@@ -36,7 +36,7 @@ Ingredient reporting needs consistent, documented material. For each load:
 
 We supply the root itself, in the form your process or your extract supplier takes:
 
-- **Feedstock for extraction:** the [industrial grade](/products/industrial-grade) and the [extraction grade](/products/extraction-grade), [tablets](/products/tablet-a) and [crushed root](/products/crushed). See [licorice root for extraction](/applications/extraction).
+- **Feedstock for extraction:** the [industrial grade](/products/industrial-grade) and the [extraction grade](/products/extraction-grade), [tablets](/products#tablets) and [crushed root](/products/crushed). See [licorice root for extraction](/applications/extraction).
 - **Dried root, cut or milled:** [granules](/products/granules), [root fibre](/products/chips) and [powder](/products/powder); the full range is in the [catalogue](/products).
 
 Our extraction partner's licorice extract is a raw material for further purification, not an extract for direct use, so we do not offer it for tobacco manufacture.

@@ -13,7 +13,7 @@ CosIng is the European Commission's database of cosmetic ingredients. Its entrie
 | Our form | INCI name (EU) | INCI name (US) | CAS / EC number |
 |---|---|---|---|
 | [Root powder](/products/powder) | GLYCYRRHIZA GLABRA ROOT POWDER | GLYCYRRHIZA GLABRA (LICORICE) ROOT POWDER | 84775-66-6 / 283-895-2 |
-| Dried cut root: [granules](/products/granules), [crushed root](/products/crushed), [tablets](/products/tablet-a) | GLYCYRRHIZA GLABRA ROOT | GLYCYRRHIZA GLABRA (LICORICE) ROOT | 84775-66-6 / 283-895-2 |
+| Dried cut root: [granules](/products/granules), [crushed root](/products/crushed), [tablets](/products#tablets) | GLYCYRRHIZA GLABRA ROOT | GLYCYRRHIZA GLABRA (LICORICE) ROOT | 84775-66-6 / 283-895-2 |
 | An extract made from our root | GLYCYRRHIZA GLABRA ROOT EXTRACT | GLYCYRRHIZA GLABRA (LICORICE) ROOT EXTRACT | 84775-66-6 / 283-895-2 |
 
 CosIng describes them as "the powder obtained from the roots", "the roots" and "an extract of the roots" of the licorice, *Glycyrrhiza glabra* L. It also lists:
@@ -69,7 +69,7 @@ If you make glycyrrhizic acid, glycyrrhetinic acid or their salts from our root,
 ## Forms we supply {#forms}
 
 - **[Powder](/products/powder):** milled from washed, dried root, 1 mm or less.
-- **Cut root for extraction:** [granules](/products/granules) (3–4 mm), [crushed root](/products/crushed) (2–3 mm) and tablets ([A](/products/tablet-a), [L](/products/tablets-l), [1.2](/products/tablet-1.2), [1.2–1.6](/products/tablet-1.2-1.6) and [mixed sizes](/products/tablet-mix)). The feedstock grades are on the [extraction page](/applications/extraction).
+- **Cut root for extraction:** [granules](/products/granules) (3–4 mm), [crushed root](/products/crushed) (2–3 mm) and tablets ([L](/products/tablets-l) and [1.2–1.6](/products/tablet-1.2-1.6)). The feedstock grades are on the [extraction page](/applications/extraction).
 - **[Licorice extract](/products/extract):** made by our extraction partner, "Licorice Extract" LLC, not by us. It is a raw material for further purification, into glycyrrhizic acid and the root's other components, not an extract for direct use in a cosmetic formula. Ask us for its specification.
 
 Packing is PP bags of 20, 21, 25 or 30 kg, or the packing you specify. For a quote or a sample, use the button below.

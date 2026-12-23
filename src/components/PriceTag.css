@@ -1,0 +1,68 @@
+/* The indicative price on the product cards and the product page. Sizes are in
+   px: the root font size shrinks on phones (index.css). */
+.price-tag {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    /* On a card: at the bottom with the button, so a row of prices lines up. */
+    margin: auto 0 14px;
+}
+
+.price-tag + .btn-price,
+.price-tag + .pd-related-link {
+    margin-top: 0;
+}
+
+.price-tag-label {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #6B6B6B;
+}
+
+.price-tag-value {
+    font-size: 15px;
+    line-height: 1.35;
+    color: var(--color-primary);
+}
+
+.price-tag-value strong {
+    font-weight: 700;
+}
+
+.price-tag-basis {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6B6B6B;
+}
+
+.price-tag-detailed {
+    gap: 4px;
+    margin: 0 0 28px;
+}
+
+.price-tag-detailed .price-tag-label {
+    font-size: 13px;
+}
+
+.price-tag-detailed .price-tag-value {
+    font-size: 26px;
+}
+
+.price-tag-detailed .price-tag-basis {
+    font-size: 15px;
+}
+
+.price-tag-note {
+    max-width: 52ch;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #5A5A5A;
+}
+
+@media (max-width: 480px) {
+    .price-tag { margin-bottom: 10px; }
+    .price-tag-value { font-size: 13px; }
+    .price-tag-basis { font-size: 11px; }
+    .price-tag-detailed { margin-bottom: 24px; }
+    .price-tag-detailed .price-tag-value { font-size: 22px; }
+}

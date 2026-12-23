@@ -11,6 +11,7 @@ import Partners from '../components/Partners';
 import FeaturedGallery from '../components/FeaturedGallery';
 import LicoriceIntro from '../components/LicoriceIntro';
 import MediaImage from '../components/MediaImage';
+import PriceTag from '../components/PriceTag';
 import { HERO_DESKTOP, HERO_MOBILE, HERO_MOBILE_MEDIA, LOGO } from '../utils/siteImages';
 import { useLanguage } from '../context/LanguageContext';
 import { useContent } from '../context/ContentContext';
@@ -110,6 +111,7 @@ const Home = () => {
                                         </LocalLink>
                                     </h3>
                                     <p>{product.description}</p>
+                                    <PriceTag product={product} />
                                     <button
                                         className="btn-price"
                                         onClick={() => openProductModal(product)}

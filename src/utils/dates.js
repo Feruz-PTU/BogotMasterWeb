@@ -18,3 +18,9 @@ export function formatDate(isoDate, language) {
     const names = MONTHS[language] || MONTHS.en;
     return `${day} ${names[month - 1]} ${year}`;
 }
+
+/** Today in the browser's own time zone, as YYYY-MM-DD. */
+export function localToday() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}

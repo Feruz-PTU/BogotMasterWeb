@@ -208,7 +208,7 @@ export const PAGES = [
             en: 'How to buy licorice root from us: free samples, what to put in an enquiry, what a quotation contains, payment terms and the steps from order to dispatch.',
             ru: 'Как купить у нас корень солодки: бесплатные образцы, что указать в запросе, что в коммерческом предложении, оплата и путь от заказа до отгрузки.',
         },
-        updated: '2026-11-05',
+        updated: '2026-12-23',
         priority: 0.6,
     },
     {
@@ -257,7 +257,7 @@ export const PAGES = [
             en: 'Short definitions of 60 terms in licorice root trade: the plant and its chemistry, quality tests, Incoterms, payment, documents and product forms.',
             ru: 'Краткие определения 60 терминов торговли корнем солодки: растение и химия, анализы качества, Incoterms, оплата, документы и формы продукции.',
         },
-        updated: '2026-12-22',
+        updated: '2026-12-23',
         priority: 0.5,
     },
     {
@@ -308,7 +308,7 @@ export const PAGES = [
             en: 'Liquorice root as a herbal substance: Ph. Eur. 0277, the EMA monograph, the Russian pharmacopoeia and the documents pharma buyers ask for.',
             ru: 'Корень солодки как лекарственное растительное сырьё: Ph. Eur. 0277, монография EMA, ФС.2.5.0040.15 и документы для фармацевтических закупок.',
         },
-        updated: '2026-12-22',
+        updated: '2026-12-23',
         priority: 0.6,
     },
     {
@@ -336,7 +336,7 @@ export const PAGES = [
             en: 'Licorice root for sweets, drinks and tea: the forms, EU labelling and ochratoxin A limits, US limits and the documents food buyers ask for.',
             ru: 'Корень солодки для кондитерских изделий, напитков и чая: формы поставки, маркировка и охратоксин A в ЕС, нормы США, документы.',
         },
-        updated: '2026-11-05',
+        updated: '2026-12-23',
         priority: 0.6,
     },
     {
@@ -362,7 +362,7 @@ export const PAGES = [
             en: "Licorice root as feedstock for extract makers: industrial and extraction grades, cut root, what to specify, yearly supply and our partner's extract.",
             ru: 'Корень солодки как сырьё для производителей экстрактов: промышленный и экстракционный сорта, резаный корень, спецификация, годовые поставки.',
         },
-        updated: '2026-12-22',
+        updated: '2026-12-23',
         priority: 0.6,
     },
     {
@@ -389,7 +389,7 @@ export const PAGES = [
             en: 'Licorice root for cosmetics makers: INCI names checked in CosIng, the EU Cosmetics Regulation, and the specification and test data we can supply.',
             ru: 'Корень солодки для производителей косметики: названия INCI по базе CosIng, Регламент ЕС о косметике, спецификация и данные испытаний, которые мы передаём.',
         },
-        updated: '2026-12-22',
+        updated: '2026-12-23',
         priority: 0.6,
     },
     {
@@ -418,7 +418,7 @@ export const PAGES = [
             en: 'Licorice root for tobacco manufacturers: the US and EU rules on characterising flavours and ingredient reporting, our documents and the forms we supply.',
             ru: 'Корень солодки для табачной отрасли: правила США и ЕС о характерных ароматах и отчётности по ингредиентам, наши документы и формы поставки.',
         },
-        updated: '2026-10-26',
+        updated: '2026-12-23',
         priority: 0.5,
     },
     {
@@ -472,7 +472,7 @@ export const PAGES = [
             en: 'Each step from dug root to packed bag: washing, peeling, steaming, cutting, drying, sorting and packing, and the checks we make along the way.',
             ru: 'Все этапы от выкопанного корня до упакованного мешка: мойка, очистка, пропаривание, нарезка, сушка, сортировка, упаковка и проверки по ходу.',
         },
-        updated: '2026-12-22',
+        updated: '2026-12-23',
         priority: 0.6,
     },
     {

@@ -5,13 +5,15 @@
  * two different names, plus an unlinked Brand. Search engines read that as
  * three separate companies. Everything below is linked by @id instead.
  *
- * Rules kept deliberately: no price, no offers, no sku, no rating, no review,
- * no certification, no street address and no country list. Those facts do not
- * exist in this project, and inventing them would be lying to Google.
+ * Rules kept deliberately: no sku, no rating, no review, no certification, no
+ * street address and no country list. Those facts do not exist in this
+ * project, and inventing them would be lying to Google. A product has an
+ * offer only when the admin has set its indicative price, which its page shows.
  */
 
 import { CONTACT_INFO, COMPANY_INFO } from '../config';
 import { LIVE_LANGUAGES, localizedPath } from '../i18n/languages';
+import { validPrice } from '../utils/productPrice';
 
 export const SITE_URL = 'https://bogotmaster.org';
 
@@ -206,10 +208,38 @@ function breadcrumbNode(canonical, trail) {
     };
 }
 
+/** UN/CEFACT codes of the price units: kilogram and tonne. */
+const UNIT_CODES = { kg: 'KGM', t: 'TNE' };
+
 /**
- * Product. Intentionally has no `offers`: there is no price anywhere in this
- * project and the whole site is request-a-quote. Google will note "missing
- * offers" in Search Console — that is expected and correct, not a bug. A fake
+ * The indicative price (Admin → Prices) as an offer, so search engines can
+ * show it in the result: an Offer for one price, an AggregateOffer for a range.
+ * `priceSpecification` says what the price is for (a kilogram or a tonne).
+ * No availability or priceValidUntil: the price is indicative and nobody has
+ * stated either.
+ */
+function offerNode({ price, canonical }) {
+    const { from, to, currency, unit } = price;
+    return {
+        ...(to
+            ? { '@type': 'AggregateOffer', lowPrice: from, highPrice: to }
+            : { '@type': 'Offer', price: from }),
+        priceCurrency: currency,
+        priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            ...(to ? { minPrice: from, maxPrice: to } : { price: from }),
+            priceCurrency: currency,
+            unitCode: UNIT_CODES[unit],
+            referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: UNIT_CODES[unit] },
+        },
+        url: canonical,
+        seller: { '@id': ID.org },
+    };
+}
+
+/**
+ * Product. With no price set it has no `offers`; Google then notes "missing
+ * offers" in Search Console. That is expected and correct, not a bug: a fake
  * price would be worse than no rich result.
  */
 function productNode({ product, canonical, t }) {
@@ -252,6 +282,8 @@ function productNode({ product, canonical, t }) {
     if (additionalProperty.length) node.additionalProperty = additionalProperty;
     if (specs.botanical_name) node.alternateName = specs.botanical_name;
     if (specs.origin) node.countryOfOrigin = specs.origin;
+    const price = validPrice(product);
+    if (price) node.offers = offerNode({ price, canonical });
     return node;
 }
 

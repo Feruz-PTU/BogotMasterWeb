@@ -5,6 +5,7 @@ import SEO from '../components/SEO';
 import QuoteButton from '../components/QuoteButton';
 import MediaImage from '../components/MediaImage';
 import GradeTable from '../components/GradeTable';
+import PriceTag from '../components/PriceTag';
 import { GRADE_FORMS, parseGrade } from '../utils/productGrades';
 import { groupOf } from '../utils/productGroups';
 import LocalLink, { useLocalPath } from '../components/LocalLink';
@@ -30,7 +31,7 @@ const TRADE_TERMS = ['moq', 'loads', 'incoterms', 'payment', 'lead_time', 'hs'];
 const ProductDetail = () => {
     useReveal();
     const { slug } = useParams();
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const { products } = useContent();
     const { openRequest } = useRequest();
     const localPath = useLocalPath();
@@ -84,7 +85,7 @@ const ProductDetail = () => {
                 kind="product"
                 routePath={`/products/${product.slug}`}
                 title={productTitle(product, t)}
-                description={productDescription(product, t)}
+                description={productDescription(product, t, language)}
                 image={product.image}
                 product={product}
                 breadcrumb={productBreadcrumb(product, t, localPath)}
@@ -129,6 +130,8 @@ const ProductDetail = () => {
                                 ))}
                             </p>
                         )}
+
+                        <PriceTag product={product} detailed />
 
                         <div className="pd-actions">
                             <button
@@ -398,6 +401,7 @@ const ProductDetail = () => {
                                     <div className="pd-related-info">
                                         <h3>{p.title}</h3>
                                         <p>{p.description}</p>
+                                        <PriceTag product={p} />
                                         <span className="pd-related-link">
                                             {t('read_more')} →
                                         </span>

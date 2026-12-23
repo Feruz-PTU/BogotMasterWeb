@@ -11,6 +11,8 @@
  * specifications in makes each one distinct and genuinely informative.
  */
 
+import { validPrice, priceText } from '../utils/productPrice.js';
+
 const MAX_DESCRIPTION = 155;
 
 const isLicorice = (specs) =>
@@ -61,7 +63,7 @@ function openingSentence(base, specs, t) {
  * specs in order of how much a buyer cares about them, and stopping cleanly
  * rather than mid-word.
  */
-export function productDescription(product, t) {
+export function productDescription(product, t, language) {
     const specs = product.activeSpecs || {};
 
     // The first sentence only: the slices and tablets add a second one on how
@@ -74,6 +76,11 @@ export function productDescription(product, t) {
         if (value == null || String(value).trim() === '') return;
         parts.push(`${t(labelKey)}: ${String(value).trim()}`);
     };
+
+    // The indicative price comes first: it is what a buyer looks for in a
+    // search result.
+    const price = validPrice(product);
+    if (price) add('price_label', `${priceText(price, t, language)} ${price.basis}`);
 
     // Ordered by buyer relevance. A size the description already states
     // (granules "3–4 mm") is not repeated.
