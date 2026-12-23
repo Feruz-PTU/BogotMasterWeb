@@ -34,7 +34,7 @@ Moisture matters twice: you pay for the water in the load, and the drier the roo
 | Russian State Pharmacopoeia, ФС.2.5.0040.15 | Not more than 8 % | Not more than 2.5 %; whole peeled root, not more than 1 % |
 | US 21 CFR 184.1408 (food use) | Not more than 9.5 %, anhydrous | Not more than 2.5 %, anhydrous |
 
-The European figures are from a printed edition of the monograph; check the edition your specification cites. Washing removes soil from the surface, and peeling removes it with the bark, so both lower acid-insoluble ash. Our specifications set ash at not more than 7 % for washed root, 6 % for peeled root and 10 % for unwashed root, and the certificate of analysis, on request, gives it for the load. Sticks and fingers are unwashed unless you ask for washing. Name the limit your specification sets in your enquiry.
+The European figures are from a printed edition of the monograph; check the edition your specification cites. Washing removes soil from the surface, and peeling removes it with the bark, so both lower acid-insoluble ash. Our specifications set ash at not more than 7 % for washed root, 6 % for peeled root and 10 % for unwashed root ([glabridin root](/products/glabridin-root), which is mostly the dark outer layer, has its own limit of 12 %), and the certificate of analysis, on request, gives it for the load. Sticks and fingers are unwashed unless you ask for washing. Name the limit your specification sets in your enquiry.
 
 ## Foreign matter {#foreign-matter}
 

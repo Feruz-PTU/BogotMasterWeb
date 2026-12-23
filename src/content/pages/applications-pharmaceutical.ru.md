@@ -79,7 +79,7 @@ Bogot Master поставляет корень дикорастущей соло
 ## Формы поставки {#forms}
 
 - **Цельный корень:** [палочки отборные](/ru/products/selected-sticks), [палочки стандартного калибра](/ru/products/standard-sticks), [палочки очищенные](/ru/products/peeled-sticks), [бочонок](/ru/products/fingers) и [бочонок очищенный](/ru/products/fingers-peeled-mix).
-- **Измельчённый корень:** таблетки ([L (более 20 мм)](/ru/products/tablets-l) и [1.2–1.6 (12–16 мм)](/ru/products/tablet-1.2-1.6)), [гранулы](/ru/products/granules), [гранулы очищенные](/ru/products/peeled-granules) и [дроблёный корень](/ru/products/crushed). Для экстракции таблетки — более дешёвый вариант нарезки.
+- **Измельчённый корень:** таблетки ([L (более 20 мм)](/ru/products/tablets-l) и [1.2–1.6 (12–16 мм)](/ru/products/tablet-1.2-1.6)), [гранулы очищенные](/ru/products/peeled-granules) и [дроблёный корень](/ru/products/crushed). Для экстракции таблетки — более дешёвый вариант нарезки.
 - **Порошок:** [порошок корня солодки](/ru/products/powder).
 
 Чтобы запросить предложение, образец или аудит, воспользуйтесь кнопкой ниже.

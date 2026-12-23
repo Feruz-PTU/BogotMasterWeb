@@ -170,7 +170,7 @@ Root cut at a shallow angle, which gives long oval pieces whose fibres hold toge
 Root cut at 90°, which gives round discs; the cheaper cut for extraction. See [our tablets](/products#tablets).
 
 ### Granules {#granules}
-Root cut by machine into small pieces, then sieved to remove the dust. See [granules](/products/granules).
+Root cut by machine into small pieces, then sieved to remove the dust. See [peeled granules](/products/peeled-granules).
 
 ### Crushed root {#crushed}
 Root broken by machine into irregular pieces. See [crushed root](/products/crushed).

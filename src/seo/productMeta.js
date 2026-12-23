@@ -87,6 +87,7 @@ export function productDescription(product, t, language) {
     const cutSize = String(specs.cut_size ?? '').trim();
     if (!cutSize || !base.includes(cutSize)) add('spec_cut_size', cutSize);
     add('spec_glycyrrhizin', specs.glycyrrhizin);
+    if (!/glabridin|глабридин/i.test(base)) add('spec_glabridin', specs.glabridin);
     add('spec_moisture', specs.moisture);
     add('spec_packaging', specs.packaging);
     add('spec_moq', specs.moq);

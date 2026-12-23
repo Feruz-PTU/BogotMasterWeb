@@ -204,6 +204,7 @@ const TRANSLATION_GROUPS = [
             { key: 'spec_moisture', label: 'Label: Moisture' },
             { key: 'spec_ash', label: 'Label: Ash' },
             { key: 'spec_glycyrrhizin', label: 'Label: Glycyrrhizic acid' },
+            { key: 'spec_glabridin', label: 'Label: Glabridin' },
             { key: 'spec_foreign_matter', label: 'Label: Foreign matter' },
             { key: 'spec_heavy_metals', label: 'Label: Heavy metals' },
             { key: 'spec_pesticide_residues', label: 'Label: Pesticide residues' },
@@ -466,6 +467,7 @@ function newProductSpecs(langs) {
         moisture: '≤ 10%',
         ash: '≤ 7%',
         glycyrrhizin: '',
+        glabridin: '',
         foreign_matter: '≤ 1%',
         tpc: '≤ 100,000 CFU/g',
         yeast_mould: '≤ 1,000 CFU/g',
@@ -2290,6 +2292,7 @@ const AdminDashboard = () => {
                                                 </div>
                                                 <div className="admin-fields-row">
                                                     <div className="admin-field"><label>Glycyrrhizic acid</label><input value={productForm.specs?.[prodLangTab]?.glycyrrhizin || ''} onChange={e => handleSpecChange('glycyrrhizin', e.target.value)} placeholder="≥ 4% (root) / 8–12% (extract)" /></div>
+                                                <div className="admin-field"><label>Glabridin</label><input value={productForm.specs?.[prodLangTab]?.glabridin || ''} onChange={e => handleSpecChange('glabridin', e.target.value)} placeholder="≥ 0.3% (glabridin root only)" /></div>
                                                     <div className="admin-field"><label>Foreign matter</label><input value={productForm.specs?.[prodLangTab]?.foreign_matter || ''} onChange={e => handleSpecChange('foreign_matter', e.target.value)} placeholder="≤ 1%" /></div>
                                                 </div>
                                                 <div className="admin-fields-row">

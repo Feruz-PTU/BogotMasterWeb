@@ -13,7 +13,7 @@ CosIng — база данных косметических ингредиент
 | Наша форма | Название INCI (ЕС) | Название INCI (США) | Номер CAS / EC |
 |---|---|---|---|
 | [Порошок корня](/ru/products/powder) | GLYCYRRHIZA GLABRA ROOT POWDER | GLYCYRRHIZA GLABRA (LICORICE) ROOT POWDER | 84775-66-6 / 283-895-2 |
-| Сушёный резаный корень: [гранулы](/ru/products/granules), [измельчённый корень](/ru/products/crushed), [таблетки](/ru/products#tablets) | GLYCYRRHIZA GLABRA ROOT | GLYCYRRHIZA GLABRA (LICORICE) ROOT | 84775-66-6 / 283-895-2 |
+| Сушёный резаный корень: [гранулы очищенные](/ru/products/peeled-granules), [измельчённый корень](/ru/products/crushed), [таблетки](/ru/products#tablets) | GLYCYRRHIZA GLABRA ROOT | GLYCYRRHIZA GLABRA (LICORICE) ROOT | 84775-66-6 / 283-895-2 |
 | Экстракт, полученный из нашего корня | GLYCYRRHIZA GLABRA ROOT EXTRACT | GLYCYRRHIZA GLABRA (LICORICE) ROOT EXTRACT | 84775-66-6 / 283-895-2 |
 
 CosIng описывает их как порошок, полученный из корней, сами корни и экстракт корней солодки, *Glycyrrhiza glabra* L. В базе также есть:
@@ -69,7 +69,7 @@ CosIng описывает их как порошок, полученный из 
 ## Формы поставки {#forms}
 
 - **[Порошок](/ru/products/powder):** из мытого сушёного корня, помол 1 мм и менее.
-- **Резаный корень для экстракции:** [гранулы](/ru/products/granules) (3–4 мм), [измельчённый корень](/ru/products/crushed) (2–3 мм) и таблетки ([L](/ru/products/tablets-l) и [1.2–1.6](/ru/products/tablet-1.2-1.6)). Сорта сырья для экстракции — на [странице об экстракции](/ru/applications/extraction).
+- **Резаный корень для экстракции:** [гранулы очищенные](/ru/products/peeled-granules), [измельчённый корень](/ru/products/crushed) (2–3 мм) и таблетки ([L](/ru/products/tablets-l) и [1.2–1.6](/ru/products/tablet-1.2-1.6)). Сорта сырья для экстракции — на [странице об экстракции](/ru/applications/extraction).
 - **[Экстракт солодки](/ru/products/extract):** его производит наш партнёр по экстракции, ООО «Licorice Extract», а не мы. Это сырьё для дальнейшей очистки — до глицирризиновой кислоты и других компонентов корня, — а не экстракт для прямого введения в косметическую рецептуру. Запросите у нас его спецификацию.
 
 Упаковка — ПП мешки по 20, 21, 25 или 30 кг или упаковка по вашей спецификации. Чтобы запросить предложение или образец, нажмите кнопку ниже.

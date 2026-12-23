@@ -16,7 +16,7 @@ These are the usual choices, not rules: any form can be ordered for any use. The
 |---|---|---|
 | [Slices](/products#slices) | At a shallow angle, by machine | 3–5 mm thick |
 | [Tablets](/products#tablets) | Straight across the root, by machine | 3–5 mm thick |
-| [Granules](/products/granules) | Cut small by machine, then sieved | 3–4 mm |
+| [Peeled granules](/products/peeled-granules) | Cut small by machine, then sieved | On request |
 | [Crushed root](/products/crushed) | Crushed by machine | 2–3 mm |
 | [Root fibre](/products/chips) | Short strands from crushing tablet-cut root | 2–4 mm |
 | [Powder](/products/powder) | Milled | 1 mm or less |

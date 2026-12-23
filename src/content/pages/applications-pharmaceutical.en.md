@@ -79,7 +79,7 @@ The EMA's guideline on Good Agricultural and Collection Practice (GACP) says tha
 ## Forms we supply {#forms}
 
 - **Whole root:** [sticks](/products/selected-sticks), [standard caliber sticks](/products/standard-sticks), [peeled sticks](/products/peeled-sticks), [fingers](/products/fingers) and [peeled fingers](/products/fingers-peeled-mix).
-- **Cut root:** tablets ([L, over 20 mm](/products/tablets-l), and [1.2–1.6, 12–16 mm](/products/tablet-1.2-1.6)), [granules](/products/granules), [peeled granules](/products/peeled-granules) and [crushed root](/products/crushed). For extraction, tablets are the cheaper cut.
+- **Cut root:** tablets ([L, over 20 mm](/products/tablets-l), and [1.2–1.6, 12–16 mm](/products/tablet-1.2-1.6)), [peeled granules](/products/peeled-granules) and [crushed root](/products/crushed). For extraction, tablets are the cheaper cut.
 - **Powder:** [licorice root powder](/products/powder).
 
 For a quote, a sample or an audit visit, use the button below.

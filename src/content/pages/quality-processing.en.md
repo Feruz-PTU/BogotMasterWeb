@@ -43,7 +43,7 @@ The sizes below are those in each product's specification:
 |---|---|---|
 | [Slices](/products/slice-a), every grade | Machine, at a shallow angle | 3–5 mm thick |
 | [Tablets](/products#tablets) | Machine, at 90° | 3–5 mm thick |
-| [Granules](/products/granules) | Machine | 3–4 mm |
+| [Peeled granules](/products/peeled-granules) | Machine | On request |
 | [Crushed](/products/crushed) | Machine | 2–3 mm |
 | [Root fibre](/products/chips) | Machine | 2–4 mm |
 | [Powder](/products/powder) | Mill | 1 mm or less |

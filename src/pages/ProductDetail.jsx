@@ -281,13 +281,14 @@ const ProductDetail = () => {
                                     )}
                                 </div>
                             )}
-                            {(specs.moisture || specs.ash || specs.glycyrrhizin || specs.foreign_matter || specs.heavy_metals || specs.pesticide_residues) && (
+                            {(specs.moisture || specs.ash || specs.glycyrrhizin || specs.glabridin || specs.foreign_matter || specs.heavy_metals || specs.pesticide_residues) && (
                                 <div className="pd-spec-card">
                                     <h3 className="pd-spec-card-title">{t('spec_quality')}</h3>
                                     <dl className="pd-spec-list">
                                         {specs.moisture && <><dt>{t('spec_moisture')}</dt><dd>{specs.moisture}</dd></>}
                                         {specs.ash && <><dt>{t('spec_ash')}</dt><dd>{specs.ash}</dd></>}
                                         {specs.glycyrrhizin && <><dt>{t('spec_glycyrrhizin')}</dt><dd>{specs.glycyrrhizin}</dd></>}
+                                        {specs.glabridin && <><dt>{t('spec_glabridin')}</dt><dd>{specs.glabridin}</dd></>}
                                         {specs.foreign_matter && <><dt>{t('spec_foreign_matter')}</dt><dd>{specs.foreign_matter}</dd></>}
                                         {specs.heavy_metals && <><dt>{t('spec_heavy_metals')}</dt><dd>{specs.heavy_metals}</dd></>}
                                         {specs.pesticide_residues && <><dt>{t('spec_pesticide_residues')}</dt><dd>{specs.pesticide_residues}</dd></>}
