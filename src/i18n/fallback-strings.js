@@ -120,14 +120,16 @@ export const FALLBACK_STRINGS = {
         // terms, 22–23 Oct 2026). The same for every product, so they live here
         // and not in each product's data.
         sample_title: 'Free samples',
-        sample_text:
-            '100–200 g of each grade, free of charge for companies, shipping included. We send samples by EMS (Uzbekistan Post) after 3 business days; delivery usually takes 1–2 weeks. For faster delivery, we ship by DHL or FedEx on your own account. We may decline a free sample or free shipping if we cannot confirm a business need. You are welcome to visit our facility before ordering: we help with the visa and hotel and meet you at the airport.',
+        // The product page's line; the guide chapter it links to has the full terms.
+        sample_short: '100–200 g of each grade for companies with a confirmed business need, shipping included.',
+        sample_terms_link: 'Sample terms',
         sample_btn: 'Request a free sample',
         sample_modal_title: 'Free sample request',
         sample_message: 'Free sample, 100–200 g',
         terms_title: 'Trade terms',
         terms_moq_label: 'Minimum order',
         terms_moq: '1 t under FCA; a full load under other terms',
+        moq_short: '1 MT (FCA)',
         terms_loads_label: 'Loads',
         terms_loads: '11 t per 20 ft container; 22 t per 40 ft container or tent truck',
         terms_incoterms_label: 'Incoterms® 2020',
@@ -316,8 +318,6 @@ export const FALLBACK_STRINGS = {
         faq_cta_title: 'Did not find your question?',
         contact_faq_link: 'Common questions →',
         // Under the free-sample box: "More about samples: FAQ · How ordering works".
-        sample_more: 'More about samples:',
-        sample_guide_link: 'How ordering works',
         // Beside the specification heading on licorice root product pages.
         spec_guide_link: 'How to read this specification →',
 
@@ -532,14 +532,15 @@ export const FALLBACK_STRINGS = {
             'Минимальный заказ: 1 т на условиях FCA; на других условиях — полная загрузка (11 т — 20-футовый контейнер, 22 т — 40-футовый контейнер или фура).',
 
         sample_title: 'Бесплатные образцы',
-        sample_text:
-            '100–200 г каждой позиции бесплатно для компаний, включая доставку. Отправляем образцы почтой EMS (Почта Узбекистана) через 3 рабочих дня; доставка обычно занимает 1–2 недели. Если нужно быстрее, отправим DHL или FedEx через ваш аккаунт. Мы можем отказать в бесплатном образце или бесплатной доставке, если не удастся подтвердить деловой интерес. Приглашаем посетить производство до заказа: поможем с визой и гостиницей, встретим в аэропорту.',
+        sample_short: '100–200 г каждой позиции для компаний с подтверждённым деловым интересом, включая доставку.',
+        sample_terms_link: 'Условия',
         sample_btn: 'Запросить образец',
         sample_modal_title: 'Запрос образца',
         sample_message: 'Бесплатный образец, 100–200 г',
         terms_title: 'Условия поставки',
         terms_moq_label: 'Минимальный заказ',
         terms_moq: '1 т на условиях FCA; на других условиях — полная загрузка',
+        moq_short: '1 т (FCA)',
         terms_loads_label: 'Загрузка',
         terms_loads: '11 т — 20-футовый контейнер; 22 т — 40-футовый контейнер или тентованная фура',
         terms_incoterms_label: 'Incoterms® 2020',
@@ -713,8 +714,6 @@ export const FALLBACK_STRINGS = {
         faq_none: 'Ответы готовятся. А пока задайте нам любой вопрос.',
         faq_cta_title: 'Не нашли свой вопрос?',
         contact_faq_link: 'Частые вопросы →',
-        sample_more: 'Подробнее об образцах:',
-        sample_guide_link: 'Как устроен заказ',
         spec_guide_link: 'Как читать эту спецификацию →',
 
         sales_contact_title: 'Ваш контакт',

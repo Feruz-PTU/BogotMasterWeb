@@ -1,0 +1,59 @@
+/* The card itself is styled in ProductDetail.css; here, only its folding. */
+.pd-fold-btn {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .pd-fold {
+        position: relative;
+    }
+
+    .pd-fold .pd-spec-card-title {
+        padding-right: 28px;
+    }
+
+    .pd-fold:not(.is-open) .pd-spec-card-title {
+        margin: 0;
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+
+    .pd-fold:not(.is-open) .pd-spec-card-body {
+        display: none;
+    }
+
+    .pd-fold-btn {
+        display: block;
+        position: absolute;
+        inset: 0;
+        border: 0;
+        border-radius: 16px;
+        background: none;
+        cursor: pointer;
+    }
+
+    .pd-fold.is-open .pd-fold-btn {
+        bottom: auto;
+        height: 60px;
+    }
+
+    /* The plus; without its upright bar, a minus. */
+    .pd-fold-btn::before,
+    .pd-fold-btn::after {
+        content: '';
+        position: absolute;
+        top: 29px;
+        right: 18px;
+        width: 14px;
+        height: 2px;
+        background: var(--color-primary);
+    }
+
+    .pd-fold-btn::after {
+        transform: rotate(90deg);
+    }
+
+    .pd-fold.is-open .pd-fold-btn::after {
+        display: none;
+    }
+}

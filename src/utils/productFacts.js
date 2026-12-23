@@ -45,3 +45,23 @@ export function productFacts(product, t) {
 
     return rows.filter(([, value]) => value).map(([label, value]) => ({ label, value }));
 }
+
+/**
+ * The figures at the top of a product page: the card's rows, then ash,
+ * moisture and, on licorice root, the minimum order. [] for a product without
+ * specifications.
+ */
+export function pageFacts(product, t, licorice) {
+    const specs = product?.activeSpecs || {};
+    const facts = productFacts(product, t);
+    const add = (label, value) => {
+        // A no-break space keeps "≤ 10%" on one line.
+        const text = String(value ?? '').trim().replace(/([≤≥]) /g, '$1\u00a0');
+        if (text && text !== '-' && !facts.some((f) => f.label === label)) facts.push({ label, value: text });
+    };
+    add('spec_glycyrrhizin', specs.glycyrrhizin);
+    add('spec_ash', specs.ash);
+    add('spec_moisture', specs.moisture);
+    if (facts.length > 0 && licorice) add('terms_moq_label', t('moq_short'));
+    return facts;
+}

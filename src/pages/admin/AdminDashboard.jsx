@@ -281,7 +281,9 @@ const TRANSLATION_GROUPS = [
         id: 'product_terms', label: 'Samples & Trade Terms',
         keys: [
             { key: 'sample_title', label: 'Free samples: title' },
-            { key: 'sample_text', label: 'Free samples: text', multiline: true },
+            { key: 'sample_short', label: 'Free samples: line on the product page', multiline: true },
+            { key: 'sample_terms_link', label: 'Free samples: link to the full terms' },
+            { key: 'moq_short', label: 'Minimum order, short (top of the product page)' },
             { key: 'sample_btn', label: 'Free samples: button' },
             { key: 'terms_title', label: 'Trade terms: card title' },
             { key: 'terms_moq_label', label: 'Minimum order: label' },
@@ -420,8 +422,6 @@ const TRANSLATION_GROUPS = [
         keys: [
             { key: 'faq_link', label: 'Link name (footer)' },
             { key: 'contact_faq_link', label: 'Link on the contact banner' },
-            { key: 'sample_more', label: 'Under the free-sample box: "More about samples:"' },
-            { key: 'sample_guide_link', label: 'Under the free-sample box: link to the ordering chapter' },
             { key: 'spec_guide_link', label: 'Beside the specification heading: link to the reading-a-specification chapter' },
             { key: 'faq_search_label', label: 'Search: label' },
             { key: 'faq_search_placeholder', label: 'Search: example text' },

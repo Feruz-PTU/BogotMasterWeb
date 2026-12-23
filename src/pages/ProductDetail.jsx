@@ -6,6 +6,7 @@ import QuoteButton from '../components/QuoteButton';
 import MediaImage from '../components/MediaImage';
 import GradeTable from '../components/GradeTable';
 import PriceTag from '../components/PriceTag';
+import SpecCard from '../components/SpecCard';
 import { GRADE_FORMS, parseGrade } from '../utils/productGrades';
 import { groupOf } from '../utils/productGroups';
 import LocalLink, { useLocalPath } from '../components/LocalLink';
@@ -22,7 +23,7 @@ import {
 import { isLicoriceRoot } from '../utils/productKind';
 import { exportCode } from '../utils/exportCode';
 import { applicationLinks } from '../utils/productApplications';
-import { cutSizeLabel } from '../utils/productFacts';
+import { cutSizeLabel, pageFacts } from '../utils/productFacts';
 import './ProductDetail.css';
 
 // The trade-terms card, in order: each key has a `terms_<key>_label` and a
@@ -77,6 +78,7 @@ const ProductDetail = () => {
     // extract and not the dried fruit.
     const licorice = isLicoriceRoot(product);
     const uzCode = licorice ? exportCode(product) : null;
+    const facts = pageFacts(product, t, licorice);
     const applications = applicationLinks(product);
     // Processing is stored as steps separated by ";" and shown as a numbered list.
     const processingSteps = String(specs.processing || '')
@@ -174,6 +176,17 @@ const ProductDetail = () => {
                             </p>
                         )}
 
+                        {facts.length > 0 && (
+                            <dl className={`pd-facts pd-facts-${facts.length}`}>
+                                {facts.map(({ label, value }) => (
+                                    <div key={label}>
+                                        <dt>{t(label)}</dt>
+                                        <dd>{value}</dd>
+                                    </div>
+                                ))}
+                            </dl>
+                        )}
+
                         <PriceTag product={product} detailed />
 
                         <div className="pd-actions">
@@ -183,9 +196,20 @@ const ProductDetail = () => {
                             >
                                 {t('card_quote')}
                             </button>
-                            <LocalLink to="/contact" className="pd-contact-link">
-                                {t('contactBtn')}
-                            </LocalLink>
+                            {/* Free samples are of licorice root only. */}
+                            {licorice ? (
+                                <button
+                                    type="button"
+                                    className="pd-contact-link"
+                                    onClick={() => openModal('sample')}
+                                >
+                                    {t('sample_btn')}
+                                </button>
+                            ) : (
+                                <LocalLink to="/contact" className="pd-contact-link">
+                                    {t('contactBtn')}
+                                </LocalLink>
+                            )}
                         </div>
 
                         <div className="pd-quote">
@@ -193,32 +217,15 @@ const ProductDetail = () => {
                         </div>
 
                         {licorice && (
-                            <div className="pd-sample">
-                                <h2 className="pd-sample-title">{t('sample_title')}</h2>
-                                <p className="pd-sample-text">{t('sample_text')}</p>
-                                <button
-                                    type="button"
-                                    className="pd-sample-btn"
-                                    onClick={() => openModal('sample')}
-                                >
-                                    {t('sample_btn')}
-                                </button>
-                                <p className="pd-sample-faq">
-                                    {t('sample_more')}{' '}
-                                    <LocalLink to="/faq#samples">{t('faq_link')}</LocalLink>
-                                    {' · '}
-                                    <LocalLink to="/buyers-guide/samples-and-ordering#samples">{t('sample_guide_link')}</LocalLink>
-                                </p>
-                            </div>
+                            <ul className="pd-terms-short">
+                                <li>
+                                    <strong>{t('sample_title')}:</strong> {t('sample_short')}{' '}
+                                    <LocalLink to="/buyers-guide/samples-and-ordering#samples">{t('sample_terms_link')}</LocalLink>
+                                </li>
+                                {specs.packaging && <li><strong>{t('spec_packaging')}:</strong> {specs.packaging}</li>}
+                                <li><strong>{t('terms_lead_time_label')}:</strong> {t('terms_lead_time')}</li>
+                            </ul>
                         )}
-
-                        <div className="pd-badges">
-                            <span>{t('about_benefit_1')}</span>
-                            {/* No "Free samples and factory visits" badge: on licorice root
-                                pages the block above says it in full, and the owner's sample
-                                terms do not cover the partner's extract or the dried fruit. */}
-                            <span>{t('about_benefit_4')}</span>
-                        </div>
                     </div>
                 </div>
 
@@ -237,20 +244,21 @@ const ProductDetail = () => {
                             )}
                         </div>
                         <div className="pd-specs-grid">
-                            {(specs.botanical_name || specs.origin || specs.part_used || specs.cultivation) && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_identity')}</h3>
+                            {(specs.moisture || specs.ash || specs.glycyrrhizin || specs.glabridin || specs.foreign_matter || specs.heavy_metals || specs.pesticide_residues) && (
+                                <SpecCard title={t('spec_quality')}>
                                     <dl className="pd-spec-list">
-                                        {specs.botanical_name && <><dt>{t('spec_botanical_name')}</dt><dd><em>{specs.botanical_name}</em></dd></>}
-                                        {specs.origin && <><dt>{t('spec_origin')}</dt><dd>{specs.origin}</dd></>}
-                                        {specs.part_used && <><dt>{t('spec_part_used')}</dt><dd>{specs.part_used}</dd></>}
-                                        {specs.cultivation && <><dt>{t('spec_cultivation')}</dt><dd>{specs.cultivation}</dd></>}
+                                        {specs.moisture && <><dt>{t('spec_moisture')}</dt><dd>{specs.moisture}</dd></>}
+                                        {specs.ash && <><dt>{t('spec_ash')}</dt><dd>{specs.ash}</dd></>}
+                                        {specs.glycyrrhizin && <><dt>{t('spec_glycyrrhizin')}</dt><dd>{specs.glycyrrhizin}</dd></>}
+                                        {specs.glabridin && <><dt>{t('spec_glabridin')}</dt><dd>{specs.glabridin}</dd></>}
+                                        {specs.foreign_matter && <><dt>{t('spec_foreign_matter')}</dt><dd>{specs.foreign_matter}</dd></>}
+                                        {specs.heavy_metals && <><dt>{t('spec_heavy_metals')}</dt><dd>{specs.heavy_metals}</dd></>}
+                                        {specs.pesticide_residues && <><dt>{t('spec_pesticide_residues')}</dt><dd>{specs.pesticide_residues}</dd></>}
                                     </dl>
-                                </div>
+                                </SpecCard>
                             )}
                             {(specs.form_cut_type || specs.cut_size || specs.diameter_grade || specs.packaging || specs.moq) && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_physical')}</h3>
+                                <SpecCard title={t('spec_physical')}>
                                     <dl className="pd-spec-list">
                                         {specs.form_cut_type && <><dt>{t('spec_form_cut_type')}</dt><dd>{specs.form_cut_type}</dd></>}
                                         {specs.cut_size && <><dt>{t(cutSizeLabel(product))}</dt><dd>{specs.cut_size}</dd></>}
@@ -261,7 +269,7 @@ const ProductDetail = () => {
                                             a bare "MOQ: 1 MT" beside it would read as a second rule. */}
                                         {specs.moq && !licorice && <><dt>{t('spec_moq')}</dt><dd>{specs.moq}</dd></>}
                                     </dl>
-                                </div>
+                                </SpecCard>
                             )}
                             {/* Slices and tablets: the form's grades by root
                                 diameter, this product's row marked (folder 28). */}
@@ -270,80 +278,8 @@ const ProductDetail = () => {
                                     <GradeTable form={groupOf(product)} current={product.slug} className="pd-grades" />
                                 </div>
                             )}
-                            {/* How slices differ from tablets. It used to sit in every
-                                slice and tablet description, which the cards show. */}
-                            {GRADE_FORMS.includes(groupOf(product)) && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('cut_compare_title')}</h3>
-                                    <dl className="pd-spec-list">
-                                        <dt>{t('products_group_slices')}</dt>
-                                        <dd>{t('cut_compare_slices')}</dd>
-                                        <dt>{t('products_group_tablets')}</dt>
-                                        <dd>{t('cut_compare_tablets')}</dd>
-                                    </dl>
-                                </div>
-                            )}
-                            {processingSteps.length > 0 && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_processing')}</h3>
-                                    {processingSteps.length === 1 ? (
-                                        <p className="pd-process-single">{processingSteps[0]}</p>
-                                    ) : (
-                                        <ol className="pd-process-steps">
-                                            {processingSteps.map((step) => (
-                                                <li key={step}>{step}</li>
-                                            ))}
-                                        </ol>
-                                    )}
-                                </div>
-                            )}
-                            {(specs.moisture || specs.ash || specs.glycyrrhizin || specs.glabridin || specs.foreign_matter || specs.heavy_metals || specs.pesticide_residues) && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_quality')}</h3>
-                                    <dl className="pd-spec-list">
-                                        {specs.moisture && <><dt>{t('spec_moisture')}</dt><dd>{specs.moisture}</dd></>}
-                                        {specs.ash && <><dt>{t('spec_ash')}</dt><dd>{specs.ash}</dd></>}
-                                        {specs.glycyrrhizin && <><dt>{t('spec_glycyrrhizin')}</dt><dd>{specs.glycyrrhizin}</dd></>}
-                                        {specs.glabridin && <><dt>{t('spec_glabridin')}</dt><dd>{specs.glabridin}</dd></>}
-                                        {specs.foreign_matter && <><dt>{t('spec_foreign_matter')}</dt><dd>{specs.foreign_matter}</dd></>}
-                                        {specs.heavy_metals && <><dt>{t('spec_heavy_metals')}</dt><dd>{specs.heavy_metals}</dd></>}
-                                        {specs.pesticide_residues && <><dt>{t('spec_pesticide_residues')}</dt><dd>{specs.pesticide_residues}</dd></>}
-                                    </dl>
-                                </div>
-                            )}
-                            {(specs.tpc || specs.yeast_mould || specs.e_coli || specs.salmonella) && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_microbiology')}</h3>
-                                    <dl className="pd-spec-list">
-                                        {specs.tpc && <><dt>{t('spec_tpc')}</dt><dd>{specs.tpc}</dd></>}
-                                        {specs.yeast_mould && <><dt>{t('spec_yeast_mould')}</dt><dd>{specs.yeast_mould}</dd></>}
-                                        {specs.e_coli && <><dt>{t('spec_e_coli')}</dt><dd>{specs.e_coli}</dd></>}
-                                        {specs.salmonella && <><dt>{t('spec_salmonella')}</dt><dd>{specs.salmonella}</dd></>}
-                                    </dl>
-                                </div>
-                            )}
-                            {(specs.shelf_life || specs.storage) && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_storage_shelf')}</h3>
-                                    <dl className="pd-spec-list">
-                                        {specs.shelf_life && <><dt>{t('spec_shelf_life')}</dt><dd>{specs.shelf_life}</dd></>}
-                                        {specs.storage && <><dt>{t('spec_storage')}</dt><dd>{specs.storage}</dd></>}
-                                    </dl>
-                                </div>
-                            )}
-                            {specs.documents?.length > 0 && (
-                                <div className="pd-spec-card">
-                                    <h3 className="pd-spec-card-title">{t('spec_accompanying_docs')}</h3>
-                                    <ul className="pd-doc-list">
-                                        {specs.documents.map(doc => (
-                                            <li key={doc}>{doc}</li>
-                                        ))}
-                                    </ul>
-                                </div>
-                            )}
                             {licorice && (
-                                <div className="pd-spec-card pd-terms-card">
-                                    <h3 className="pd-spec-card-title">{t('terms_title')}</h3>
+                                <SpecCard title={t('terms_title')} className="pd-terms-card">
                                     <dl className="pd-spec-list pd-terms-list">
                                         {TRADE_TERMS.map((key) => (
                                             <Fragment key={key}>
@@ -387,7 +323,69 @@ const ProductDetail = () => {
                                     <LocalLink to="/logistics" className="pd-terms-link">
                                         {t('logistics_link')} →
                                     </LocalLink>
-                                </div>
+                                </SpecCard>
+                            )}
+                            {(specs.tpc || specs.yeast_mould || specs.e_coli || specs.salmonella) && (
+                                <SpecCard title={t('spec_microbiology')} fold>
+                                    <dl className="pd-spec-list">
+                                        {specs.tpc && <><dt>{t('spec_tpc')}</dt><dd>{specs.tpc}</dd></>}
+                                        {specs.yeast_mould && <><dt>{t('spec_yeast_mould')}</dt><dd>{specs.yeast_mould}</dd></>}
+                                        {specs.e_coli && <><dt>{t('spec_e_coli')}</dt><dd>{specs.e_coli}</dd></>}
+                                        {specs.salmonella && <><dt>{t('spec_salmonella')}</dt><dd>{specs.salmonella}</dd></>}
+                                    </dl>
+                                </SpecCard>
+                            )}
+                            {processingSteps.length > 0 && (
+                                <SpecCard title={t('spec_processing')} fold>
+                                    {processingSteps.length === 1 ? (
+                                        <p className="pd-process-single">{processingSteps[0]}</p>
+                                    ) : (
+                                        <ol className="pd-process-steps">
+                                            {processingSteps.map((step) => (
+                                                <li key={step}>{step}</li>
+                                            ))}
+                                        </ol>
+                                    )}
+                                </SpecCard>
+                            )}
+                            {(specs.shelf_life || specs.storage) && (
+                                <SpecCard title={t('spec_storage_shelf')} fold>
+                                    <dl className="pd-spec-list">
+                                        {specs.shelf_life && <><dt>{t('spec_shelf_life')}</dt><dd>{specs.shelf_life}</dd></>}
+                                        {specs.storage && <><dt>{t('spec_storage')}</dt><dd>{specs.storage}</dd></>}
+                                    </dl>
+                                </SpecCard>
+                            )}
+                            {specs.documents?.length > 0 && (
+                                <SpecCard title={t('spec_accompanying_docs')} fold>
+                                    <ul className="pd-doc-list">
+                                        {specs.documents.map(doc => (
+                                            <li key={doc}>{doc}</li>
+                                        ))}
+                                    </ul>
+                                </SpecCard>
+                            )}
+                            {(specs.botanical_name || specs.origin || specs.part_used || specs.cultivation) && (
+                                <SpecCard title={t('spec_identity')} fold>
+                                    <dl className="pd-spec-list">
+                                        {specs.botanical_name && <><dt>{t('spec_botanical_name')}</dt><dd><em>{specs.botanical_name}</em></dd></>}
+                                        {specs.origin && <><dt>{t('spec_origin')}</dt><dd>{specs.origin}</dd></>}
+                                        {specs.part_used && <><dt>{t('spec_part_used')}</dt><dd>{specs.part_used}</dd></>}
+                                        {specs.cultivation && <><dt>{t('spec_cultivation')}</dt><dd>{specs.cultivation}</dd></>}
+                                    </dl>
+                                </SpecCard>
+                            )}
+                            {/* How slices differ from tablets. It used to sit in every
+                                slice and tablet description, which the cards show. */}
+                            {GRADE_FORMS.includes(groupOf(product)) && (
+                                <SpecCard title={t('cut_compare_title')} fold>
+                                    <dl className="pd-spec-list">
+                                        <dt>{t('products_group_slices')}</dt>
+                                        <dd>{t('cut_compare_slices')}</dd>
+                                        <dt>{t('products_group_tablets')}</dt>
+                                        <dd>{t('cut_compare_tablets')}</dd>
+                                    </dl>
+                                </SpecCard>
                             )}
                         </div>
                     </div>
