@@ -41,6 +41,9 @@ const ProductDetail = () => {
         openRequest({ type: kind === 'sample' ? 'sample' : 'quote', products: [slug] });
     const [relatedProgress, setRelatedProgress] = useState(10);
     const relatedRef = useRef(null);
+    // The product whose ruler photo is open; another product's page starts on
+    // its main photo.
+    const [scaleOpenFor, setScaleOpenFor] = useState(null);
 
     const handleRelatedScroll = () => {
         const el = relatedRef.current;
@@ -68,6 +71,7 @@ const ProductDetail = () => {
         ? picked
         : products.filter((p) => p.slug !== slug).slice(0, 3);
     const specs = product.activeSpecs || {};
+    const showScale = Boolean(product.image_scale) && scaleOpenFor === product.slug;
     // Free samples and trade terms: licorice root only, not the partner's
     // extract and not the dried fruit.
     const licorice = isLicoriceRoot(product);
@@ -103,7 +107,8 @@ const ProductDetail = () => {
 
                 {/* Main content */}
                 <div className="pd-main">
-                    <div className="pd-image-wrap reveal reveal-delay-1">
+                    <div className="pd-gallery reveal reveal-delay-1">
+                    <div className="pd-image-wrap">
                         {/* Above the fold and the LCP element on this page:
                             eager, high priority, and sized to stop layout shift.
                             The full width of the page up to 900 px, half above. */}
@@ -115,7 +120,44 @@ const ProductDetail = () => {
                             height="1024"
                             fetchPriority="high"
                             decoding="async"
+                            hidden={showScale}
                         />
+                        {/* The pieces on a ruled sheet, in the same frame. */}
+                        {product.image_scale && (
+                            <MediaImage
+                                src={product.image_scale}
+                                alt={t('scale_alt').replace('{title}', product.title)}
+                                sizes="(max-width: 900px) 92vw, 600px"
+                                width="1200"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async"
+                                hidden={!showScale}
+                            />
+                        )}
+                    </div>
+                    {product.image_scale && (
+                        <>
+                            <div className="pd-thumbs">
+                                {[
+                                    { src: product.image, label: t('photo_main'), scale: false },
+                                    { src: product.image_scale, label: t('scale_title'), scale: true },
+                                ].map(({ src, label, scale }) => (
+                                    <button
+                                        key={label}
+                                        type="button"
+                                        className="pd-thumb"
+                                        aria-pressed={showScale === scale}
+                                        onClick={() => setScaleOpenFor(scale ? product.slug : null)}
+                                    >
+                                        <MediaImage src={src} sizes="88px" width="88" height="88" loading="lazy" decoding="async" />
+                                        <span>{label}</span>
+                                    </button>
+                                ))}
+                            </div>
+                            {showScale && <p className="pd-scale-text">{t('scale_text')} {t('scale_note')}</p>}
+                        </>
+                    )}
                     </div>
 
                     <div className="pd-info reveal reveal-delay-2">
@@ -178,33 +220,6 @@ const ProductDetail = () => {
                         </div>
                     </div>
                 </div>
-
-                {/* Actual size: the pieces photographed on a ruled sheet, with the
-                    two figures the photo shows. */}
-                {product.image_scale && (
-                    <section className="pd-scale reveal" aria-labelledby="pd-scale-title">
-                        <div className="pd-scale-image">
-                            <MediaImage
-                                src={product.image_scale}
-                                alt={t('scale_alt').replace('{title}', product.title)}
-                                sizes="(max-width: 900px) 92vw, 600px"
-                                width="1200"
-                                height="1200"
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        </div>
-                        <div className="pd-scale-info">
-                            <h2 id="pd-scale-title">{t('scale_title')}</h2>
-                            <p>{t('scale_text')}</p>
-                            <dl className="pd-spec-list">
-                                {specs.diameter_grade && <><dt>{t('spec_diameter_grade')}</dt><dd>{specs.diameter_grade}</dd></>}
-                                {specs.cut_size && <><dt>{t(GRADE_FORMS.includes(groupOf(product)) ? 'scale_thickness' : 'spec_cut_size')}</dt><dd>{specs.cut_size}</dd></>}
-                            </dl>
-                            <p className="pd-scale-note">{t('scale_note')}</p>
-                        </div>
-                    </section>
-                )}
 
                 {/* Technical Specifications */}
                 {Object.entries(specs).some(

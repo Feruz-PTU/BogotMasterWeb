@@ -218,59 +218,60 @@
     font-weight: 500;
 }
 
-/* Actual size: the ruler photo beside its two figures. */
-.pd-scale {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 48px;
-    align-items: center;
-    border-top: 1px solid #e5e2db;
-    padding-top: 60px;
-    margin-bottom: 64px;
+/* The main photo and the ruler photo ("Actual size") share one frame; the two
+   small pictures under it switch between them. */
+.pd-image-wrap img[hidden] {
+    display: none;
 }
 
-.pd-scale-image {
-    aspect-ratio: 1;
-    border-radius: 20px;
-    overflow: hidden;
-    background: #fff;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+.pd-thumbs {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 16px;
 }
 
-.pd-scale-image img {
-    width: 100%;
-    height: 100%;
+.pd-thumb {
+    width: 88px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: inherit;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #5A5A5A;
+    cursor: pointer;
+}
+
+.pd-thumb img {
+    display: block;
+    width: 88px;
+    height: 88px;
     object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 6px;
+    box-shadow: 0 0 0 1px rgba(81, 94, 59, 0.2);
+    transition: box-shadow 0.2s ease;
 }
 
-.pd-scale-info h2 {
-    font-family: var(--font-family-heading);
-    font-size: 1.8rem;
-    font-weight: 700;
-    color: var(--color-text-dark);
-    margin-bottom: 16px;
+.pd-thumb:hover img {
+    box-shadow: 0 0 0 2px rgba(81, 94, 59, 0.5);
 }
 
-.pd-scale-info p {
-    color: #555;
-    line-height: 1.7;
-    margin-bottom: 20px;
+.pd-thumb[aria-pressed='true'] {
+    font-weight: 600;
+    color: var(--color-primary);
 }
 
-.pd-scale-info .pd-scale-note {
-    font-size: 0.875rem;
+.pd-thumb[aria-pressed='true'] img {
+    box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.pd-scale-text {
     margin: 16px 0 0;
-}
-
-@media (max-width: 900px) {
-    .pd-scale {
-        grid-template-columns: 1fr;
-        gap: 24px;
-        padding-top: 40px;
-        margin-bottom: 48px;
-    }
-
-    .pd-scale-info h2 { font-size: 1.5rem; }
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
 }
 
 /* Technical Specifications */
@@ -842,8 +843,6 @@
     .pd-sample-faq { font-size: 14px; }
     .pd-badges span { font-size: 14px; }
 
-    .pd-scale-info p { font-size: 16px; }
-    .pd-scale-info .pd-scale-note { font-size: 14px; }
     .pd-specs-guide { font-size: 15px; }
     .pd-spec-card { padding: 20px 18px; }
     .pd-spec-card-title { font-size: 14px; letter-spacing: 0.06em; }
