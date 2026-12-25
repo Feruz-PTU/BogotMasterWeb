@@ -1,4 +1,4 @@
-Licorice root is sold in many cuts, and the choice comes down to two questions: which form your process takes, and, for slices and tablets, which grade, meaning the diameter of the root the pieces are cut from. This chapter goes through both, with the sizes from our specifications. All our root is wild *Glycyrrhiza glabra* from Khorezm, Uzbekistan, and every form is specified at no less than 4 % glycyrrhizic acid, except the extraction grade at 3.5 %.
+Licorice root is sold in many cuts, and the choice comes down to two questions: which form your process takes, and, for slices and tablets, which grade, meaning the diameter of the root the pieces are cut from. This chapter goes through both, with the sizes from our specifications. All our root is wild *Glycyrrhiza glabra* from Khorezm, Uzbekistan, and every form is specified at no less than 4 % glycyrrhizic acid, with two exceptions: the extraction grade, at 3.5 %, and the [glabridin root](/products/glabridin-root), which is specified by its glabridin.
 
 ## Start from your process {#process}
 
@@ -39,7 +39,7 @@ Every slice is cut 3–5 mm thick and dried in the shade in the open air, becaus
 
 **Tablets** are cut straight across the root, at 90°, into round discs 3–5 mm thick. That is the cheaper cut, and the usual one for extraction; but in boiling water a tablet can fall apart into fibres, where a slice holds together. Grades A and L and sizes 1.2 (12 mm) and 1.2–1.6 (12–16 mm) are sorted on sieves with round holes; Tablet Mix is not sorted.
 
-**Granules, crushed root, root fibre and powder** are made from washed, dried root pieces, mostly the offcuts and tablets, and sieved to remove the dust. They are not made from the thin extraction-grade root unless your specification allows it. Choose by particle size: peeled granules 3–6 mm, root fibre 2–4 mm, crushed root 2–3 mm, powder under 1 mm.
+**Granules, crushed root, root fibre and powder** are made from dried root pieces, mostly the offcuts and tablets, and sieved to remove the dust. The root is washed first; for peeled granules it is peeled instead. They are not made from the thin extraction-grade root unless your specification allows it. Choose by particle size: peeled granules 3–6 mm, root fibre 2–4 mm, crushed root 2–3 mm, powder under 1 mm.
 
 ## Peeled or unpeeled {#peeled}
 

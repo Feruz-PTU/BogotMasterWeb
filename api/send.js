@@ -143,7 +143,7 @@ export function businessHtml(d) {
 
 // ─── The auto-reply to the buyer ────────────────────────────────────────────
 //
-// Signed by the sales representative, with the reference, a copy of the
+// Signed by the sales manager, with the reference, a copy of the
 // request and the next steps. It speaks as "we", like the site (sales rep,
 // 25 Oct 2026). It goes to whatever address was typed into the
 // form, so it repeats only the structured request: never the free-text
@@ -182,7 +182,7 @@ const AUTO_REPLY = {
         replyNote: 'Reply to this email to add details or files.',
         regards: 'Best regards,',
         name: 'Feruz',
-        role: 'Sales Representative, Bogot Master',
+        role: 'Sales Manager, Bogot Master',
         footer: 'You received this email because a request was sent with this address on bogotmaster.org.',
     },
     ru: {
@@ -525,7 +525,7 @@ export default async function handler(req, res) {
         });
         if (error) throw new Error(error.message || 'Resend error');
 
-        // 2) Auto-reply to the customer, from the sales representative by name;
+        // 2) Auto-reply to the customer, from the sales manager by name;
         //    a reply to it goes to the sales inbox. Failure here must not fail
         //    the request: the success screen then just leaves out "a copy is
         //    on its way".

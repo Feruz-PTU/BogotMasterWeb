@@ -94,7 +94,7 @@ For your own storage, keep the root at or below 25 °C, in a cool, dry place awa
 
 ## 9. Fumigation and dispatch {#dispatch}
 
-Every load is fumigated with phosphine (aluminium phosphide) once it is loaded, before it leaves, and a fumigation certificate travels with it. The root is never irradiated or sulphured.
+Every load is fumigated once it is loaded, before it leaves, and a fumigation certificate travels with it. The root is never irradiated or sulphured.
 
 Loads leave by truck from our site, or by rail from Urgench railway station: 11 t in a 20 ft container, or 22 t in a 40 ft container or a tent truck. Routes, Incoterms and documents are on the [shipping page](/logistics).
 

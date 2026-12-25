@@ -180,7 +180,7 @@ export const PAGES = [
             en: 'The documents with each load of licorice root from Uzbekistan: invoice, packing list, phytosanitary, origin and fumigation certificates, and what to check.',
             ru: 'Документы к каждой партии корня солодки из Узбекистана: инвойс, упаковочный лист, фитосанитарный сертификат, сертификат происхождения и что проверить.',
         },
-        updated: '2026-10-24',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -257,7 +257,7 @@ export const PAGES = [
             en: 'Short definitions of 60 terms in licorice root trade: the plant and its chemistry, quality tests, Incoterms, payment, documents and product forms.',
             ru: 'Краткие определения 60 терминов торговли корнем солодки: растение и химия, анализы качества, Incoterms, оплата, документы и формы продукции.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.5,
     },
     {
@@ -418,7 +418,7 @@ export const PAGES = [
             en: 'Licorice root for tobacco manufacturers: the US and EU rules on characterising flavours and ingredient reporting, our documents and the forms we supply.',
             ru: 'Корень солодки для табачной отрасли: правила США и ЕС о характерных ароматах и отчётности по ингредиентам, наши документы и формы поставки.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.5,
     },
     {
@@ -444,7 +444,7 @@ export const PAGES = [
             en: 'Answers to buyers’ questions about our licorice root: forms and grades, samples, prices, payment, Incoterms, documents, HS codes and lead times.',
             ru: 'Ответы на вопросы покупателей о корне солодки: формы и фракции, образцы, цены, оплата, Incoterms, документы, коды ТН ВЭД и сроки.',
         },
-        updated: '2026-10-24',
+        updated: '2026-12-25',
         priority: 0.7,
     },
     {
@@ -503,7 +503,7 @@ export const PAGES = [
             en: [{ name: 'Bogot district', alternateName: ['Bogʻot district', 'Bagat district'] }, 'Khorezm Region', 'Uzbekistan'],
             ru: [{ name: 'Боготский район', alternateName: ['Багатский район'] }, 'Хорезмская область', 'Узбекистан'],
         },
-        updated: '2026-10-25',
+        updated: '2026-12-25',
         priority: 0.6,
     },
 ];

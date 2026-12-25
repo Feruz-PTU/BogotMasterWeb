@@ -262,7 +262,7 @@ export const SEED_TRANSLATIONS = {
         process_3_title: 'Образцы и документы',
         process_3_desc: 'По запросу на любую экспортную партию выдаётся сертификат анализа (COA) аккредитованной лаборатории. Предоставляем бесплатные образцы весом 100–200 г каждой позиции для предварительных испытаний. Контрольный образец каждой отгрузки хранится в течение одного года.',
         process_4_title: 'Упаковка и отгрузка',
-        process_4_desc: 'Упаковываем продукцию в полипропиленовые мешки по 20–30 кг. По запросу доступна упаковка с логотипом заказчика. Перед отправкой проводится фумигация фосфином. Подготавливаем необходимый комплект экспортных документов для международных поставок.',
+        process_4_desc: 'Упаковываем продукцию в полипропиленовые мешки по 20–30 кг. По запросу доступна упаковка с логотипом заказчика. Перед отправкой проводится фумигация. Подготавливаем необходимый комплект экспортных документов для международных поставок.',
         // About Extra
         about_extra_stat_tons: 'Тонн в год, мощность',
         about_extra_stat_staff: 'Сотрудников',
@@ -387,7 +387,7 @@ export const SEED_TRANSLATIONS = {
         // Contact
         contact_title: 'Contacts',
         contact_cta_title: 'Questions about a product or an order?',
-        contact_cta_text: 'Write to us and our sales representative will reply.',
+        contact_cta_text: 'Write to us and our sales manager will reply.',
         contact_cta_btn: 'Write to us',
         contact_address: 'Address',
         address_line_1: '220204, Bogot district,',
@@ -431,7 +431,7 @@ export const SEED_TRANSLATIONS = {
         process_3_title: 'Quality & Samples',
         process_3_desc: 'A Certificate of Analysis from an accredited laboratory is available for any export shipment on request. Request free samples of 100–200 g per grade for testing in your own laboratory. We retain shipment samples for one year.',
         process_4_title: 'Packing & Shipping',
-        process_4_desc: 'We pack licorice in 20–30 kg PP bags, with custom-printed packaging available on request. Shipments are fumigated with phosphine before dispatch, with export documentation prepared for international delivery.',
+        process_4_desc: 'We pack licorice in 20–30 kg PP bags, with custom-printed packaging available on request. Shipments are fumigated before dispatch, with export documentation prepared for international delivery.',
         // About Extra
         about_extra_stat_tons: 'Tons a year, capacity',
         about_extra_stat_staff: 'Employees',

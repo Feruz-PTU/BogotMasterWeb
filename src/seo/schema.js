@@ -14,6 +14,7 @@
 import { CONTACT_INFO, COMPANY_INFO } from '../config';
 import { LIVE_LANGUAGES, localizedPath } from '../i18n/languages';
 import { validPrice } from '../utils/productPrice';
+import { groupOf } from '../utils/productGroups';
 
 export const SITE_URL = 'https://bogotmaster.org';
 
@@ -275,9 +276,18 @@ function productNode({ product, canonical, t }) {
         name: product.title,
         description: product.description || undefined,
         image: product.image_scale ? [abs(product.image), abs(product.image_scale)] : abs(product.image),
-        category: 'Licorice root',
-        brand: { '@type': 'Brand', '@id': ID.brand, name: COMPANY_INFO.name },
-        manufacturer: { '@id': ID.org },
+        // The extract is the partner's product, supplied through us: it is
+        // neither our brand nor made by us.
+        ...(groupOf(product) === 'extract'
+            ? {
+                category: 'Licorice extract',
+                manufacturer: { '@type': 'Organization', name: 'Licorice Extract LLC' },
+            }
+            : {
+                category: 'Licorice root',
+                brand: { '@type': 'Brand', '@id': ID.brand, name: COMPANY_INFO.name },
+                manufacturer: { '@id': ID.org },
+            }),
         // No inLanguage: Product does not have it (the validator warns); the
         // page's WebPage node carries the language.
     };

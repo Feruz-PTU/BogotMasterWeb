@@ -171,8 +171,8 @@ export const FALLBACK_STRINGS = {
         rf_products_remove: 'Remove {product}',
         rf_quantity: 'Quantity',
         rf_quantity_hint:
-            'Our minimum order is 1 t. A full truck or 40 ft container holds 22 t. Not sure yet? Leave the quantity blank.',
-        rf_quantity_soft: 'Below our 1 t minimum order; we will still reply.',
+            'Our minimum order is 1 t under FCA; under other delivery terms it is a full load. A full truck or 40 ft container holds 22 t, a 20 ft container 11 t. Not sure yet? Leave the quantity blank.',
+        rf_quantity_soft: 'Below our minimum order of 1 t under FCA; we will still reply.',
         rf_annual: 'Expected annual volume',
         rf_annual_hint: 'Tells us whether to plan loads on a schedule.',
         rf_application: 'What will you use it for?',
@@ -273,18 +273,18 @@ export const FALLBACK_STRINGS = {
         quote_added_toast: '{product} is in your quote list.',
         quote_sent_note: 'Sent as request {ref}. The list stays here until you clear it.',
         request_intro:
-            'A price quote, a free sample, a spec sheet or any other question: choose what you need, and our sales representative will reply within 24 hours.',
+            'A price quote, a free sample, a spec sheet or any other question: choose what you need, and our sales manager will reply within 24 hours.',
 
         // Content pages (src/content/pages): the date line, a hub's list of
         // its pages, and the question box at the end of every page.
         content_updated: 'Updated',
         content_children_title: 'In this section',
         content_cta_title: 'Questions about this?',
-        content_cta_text: 'Write to us and our sales representative will answer within 24 hours.',
+        content_cta_text: 'Write to us and our sales manager will answer within 24 hours.',
         content_cta_btn: 'Ask a question',
         // The same box on a page that asks for a quote (registry requestType: 'quote').
         content_cta_quote_title: 'Ready for a quotation?',
-        content_cta_quote_text: 'Send the product, the quantity and the destination. Our sales representative replies within 24 hours with a quotation valid for 14 days.',
+        content_cta_quote_text: 'Send the product, the quantity and the destination. Our sales manager replies within 24 hours with a quotation valid for 14 days.',
         content_cta_quote_btn: 'Request a price quote',
         glossary_term_link: 'Link to this term',
 
@@ -307,7 +307,7 @@ export const FALLBACK_STRINGS = {
         // {n} is the number of answers shown; one form per plural case.
         faq_results_one: '{n} answer',
         faq_results_other: '{n} answers',
-        faq_no_results: 'No answer matches “{q}”. Ask us: our sales representative replies within 24 hours.',
+        faq_no_results: 'No answer matches “{q}”. Ask us: our sales manager replies within 24 hours.',
         faq_no_results_group: 'No answers in this group yet.',
         faq_ask_btn: 'Ask this question',
         faq_read_more: 'Read more:',
@@ -323,7 +323,7 @@ export const FALLBACK_STRINGS = {
 
         // The named sales contact and the legal details (owner, 22–23 Oct 2026).
         sales_contact_title: 'Your contact',
-        sales_contact_name: 'Feruz, Sales Representative',
+        sales_contact_name: 'Feruz, Sales Manager',
         sales_contact_languages: 'English, Russian, Uzbek',
         sales_contact_hours: 'Replies 07:00–24:00 (UTC+5), every day',
         legal_name_label: 'Legal name',
@@ -575,8 +575,8 @@ export const FALLBACK_STRINGS = {
         rf_products_remove: 'Убрать: {product}',
         rf_quantity: 'Количество',
         rf_quantity_hint:
-            'Минимальный заказ — 1 т. Фура или 40-футовый контейнер — 22 т. Пока не знаете — оставьте количество пустым.',
-        rf_quantity_soft: 'Меньше минимального заказа в 1 т; мы всё равно ответим.',
+            'Минимальный заказ — 1 т на условиях FCA; на других условиях — полная загрузка. Фура или 40-футовый контейнер — 22 т, 20-футовый контейнер — 11 т. Пока не знаете — оставьте количество пустым.',
+        rf_quantity_soft: 'Меньше минимального заказа (1 т на условиях FCA); мы всё равно ответим.',
         rf_annual: 'Ожидаемый объём в год',
         rf_annual_hint: 'Показывает, нужно ли планировать отгрузки по графику.',
         rf_application: 'Для чего вы будете использовать?',

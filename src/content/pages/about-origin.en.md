@@ -32,7 +32,7 @@ Studies elsewhere report less glycyrrhizin in cultivated root than in wild root 
 
 Wild licorice in Uzbekistan is dug under a permit. Ours is issued by the National Committee of the Republic of Uzbekistan for Ecology and Climate Change. The country's rules on permits for using wild plants give raw licorice root its own code, 1211 90 860 8 (see [import rules and HS codes](/buyers-guide/import-and-hs-codes#national-lines)).
 
-At export, each load travels with a phytosanitary certificate and a certificate of origin on GSP Form A, with origin criterion "P": wholly obtained in Uzbekistan. The other documents are listed on the [shipping page](/logistics#documents).
+At export, each load travels with a phytosanitary certificate and a certificate of origin: GSP Form A, with origin criterion "P" (wholly obtained in Uzbekistan), or form ST-1 for buyers in CIS countries. The other documents are listed on the [shipping page](/logistics#documents).
 
 ## What is not known {#not-known}
 

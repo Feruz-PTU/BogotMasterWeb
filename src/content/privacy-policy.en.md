@@ -8,7 +8,7 @@
 
 The controller responsible for processing personal data through bogotmaster.org is:
 
-- **Full registered legal name:** “BOG OT MASTER” Family Enterprise
+- **Full registered legal name:** “BOG\`OT MASTER” Family Enterprise
 - **Registered address:** 220204, Bogot district, Khorezm region, Republic of Uzbekistan.
 - **Privacy contact:** [info@bogotmaster.org](mailto:info@bogotmaster.org)
 - **Website:** [https://bogotmaster.org](https://bogotmaster.org)

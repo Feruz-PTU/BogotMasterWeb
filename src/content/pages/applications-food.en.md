@@ -84,7 +84,7 @@ Food buyers often ask for a food-safety certificate, such as HACCP, ISO 22000 or
 - **Specification:** on each product page.
 - **Shipping documents:** the phytosanitary certificate, the certificate of origin, the fumigation certificate and the rest; see [shipping and documents](/logistics#documents).
 
-Every load is fumigated with phosphine (aluminium phosphide) before shipping; the root is never irradiated or sulphured. The machines we use for licorice process only licorice.
+Every load is fumigated before shipping; the root is never irradiated or sulphured. The machines we use for licorice process only licorice.
 
 For a quote or a sample, use the button below.
 

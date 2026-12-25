@@ -61,7 +61,7 @@ Each product page lists its own steps. In outline:
 - **Cutting:** sticks and fingers are cut by hand. Slices and tablets are cut by machine, after steaming, so the root cuts cleanly and keeps its colour.
 - **Drying:** in the open air, slices in the shade; in a dryer in cold or wet weather.
 - **Cleaning and sorting:** sticks and fingers turn in a drum sieve, where the pieces rub each other clean; cut root goes over sieves that remove the dust; slices A to C1 are sorted by hand.
-- **Fumigation:** every load, with phosphine (aluminium phosphide), before shipping. The root is never irradiated or sulphured.
+- **Fumigation:** every load, before shipping. The root is never irradiated or sulphured.
 
 ## What goes in a supplier file {#supplier-file}
 
