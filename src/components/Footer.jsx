@@ -7,6 +7,7 @@ import { telHref, mailtoHref } from '../utils/links';
 import { CONTACT_INFO } from '../config';
 import { footerGroups } from '../content/navigation';
 import { LOGO } from '../utils/siteImages';
+import { BUILD_YEAR } from '../utils/buildYear';
 
 const Footer = () => {
     const { t, language } = useLanguage();
@@ -90,7 +91,7 @@ const Footer = () => {
                         src={LOGO.src}
                     />
                 </LocalLink>
-                <p>&copy; {new Date().getFullYear()} Bogot Master. {t('footer_rights')}</p>
+                <p>&copy; {BUILD_YEAR} Bogot Master. {t('footer_rights')}</p>
                 <p className="footer-legal">
                     {t('legal_name_label')}: {CONTACT_INFO.legal_name} ({t('legal_form_note')}) · {t('inn_label')}: {CONTACT_INFO.inn_display}
                 </p>

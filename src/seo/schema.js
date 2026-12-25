@@ -20,9 +20,11 @@ export const SITE_URL = 'https://bogotmaster.org';
 /** Stated in the About copy: "established in 2014" / "основанная в 2014 году". */
 export const FOUNDING_YEAR = 2014;
 
-/** Calculated, never hardcoded — the old "10+" was frozen and is now wrong. */
-export const yearsInBusiness = (now = new Date()) =>
-    now.getFullYear() - FOUNDING_YEAR;
+/**
+ * Calculated, never hardcoded — the old "10+" was frozen and is now wrong.
+ * Pass BUILD_YEAR (utils/buildYear.js), never the browser's year.
+ */
+export const yearsInBusiness = (year) => year - FOUNDING_YEAR;
 
 const ID = {
     org: `${SITE_URL}/#organization`,
