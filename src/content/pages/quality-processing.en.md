@@ -88,7 +88,7 @@ Each bag is filled and weighed on a scale. A load has one lot number, the same o
 
 **Checked at this step:** the weight of each bag, and the lot number.
 
-For your own storage, keep the root at or below 25 °C, in a cool, dry place away from sunlight. Shelf life is 36 months from the production date.
+For your own storage, keep the root at or below 25 °C, in a cool, dry place away from sunlight. Shelf life is 36 months from the production date; for powder, 24 months.
 
 {{photos-processing-packing}}
 

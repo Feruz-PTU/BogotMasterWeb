@@ -61,7 +61,7 @@ These are not part of our standard certificate of analysis. Name the ones your s
 
 ## Storage and shelf life {#shelf-life}
 
-Our root keeps for 36 months from the production date when stored at or below 25 °C, in a cool, dry place away from sunlight. A COA may give an expiry date or a retest date: after a retest date, the material can still be used if it is tested again and passes.
+Our root keeps for 36 months from the production date (powder for 24 months) when stored at or below 25 °C, in a cool, dry place away from sunlight. A COA may give an expiry date or a retest date: after a retest date, the material can still be used if it is tested again and passes.
 
 ## Reading a certificate of analysis {#coa}
 
