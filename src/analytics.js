@@ -36,9 +36,9 @@ export const EVENTS = {
     FORM_ERROR: 'form_error',
     FORM_SUBMIT_SAMPLE: 'form_submit_sample',
     FORM_SUBMIT_DOCS: 'form_submit_docs',
-    // For the spec sheet and COA PDFs, once they exist (99 track A):
-    // track(EVENTS.SPEC_DOWNLOAD) on the download link's click.
+    // The specification sheet's link on a product page (utils/specSheets.js).
     SPEC_DOWNLOAD: 'spec_download',
+    // For a COA PDF, once one exists.
     COA_DOWNLOAD: 'coa_download',
 };
 

@@ -320,6 +320,7 @@ export const FALLBACK_STRINGS = {
         // Under the free-sample box: "More about samples: FAQ · How ordering works".
         // Beside the specification heading on licorice root product pages.
         spec_guide_link: 'How to read this specification →',
+        spec_sheet_link: 'Specification sheet (PDF)',
 
         // The named sales contact and the legal details (owner, 22–23 Oct 2026).
         sales_contact_title: 'Your contact',
@@ -727,6 +728,7 @@ export const FALLBACK_STRINGS = {
         faq_cta_title: 'Не нашли свой вопрос?',
         contact_faq_link: 'Частые вопросы →',
         spec_guide_link: 'Как читать эту спецификацию →',
+        spec_sheet_link: 'Спецификация (PDF)',
 
         sales_contact_title: 'Ваш контакт',
         sales_contact_name: 'Феруз, менеджер по продажам',

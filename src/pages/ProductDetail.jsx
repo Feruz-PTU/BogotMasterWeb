@@ -22,6 +22,8 @@ import {
 } from '../seo/productMeta';
 import { isLicoriceRoot } from '../utils/productKind';
 import { exportCode } from '../utils/exportCode';
+import { specSheet } from '../utils/specSheets';
+import { track, EVENTS } from '../analytics';
 import { applicationLinks } from '../utils/productApplications';
 import { cutSizeLabel, pageFacts } from '../utils/productFacts';
 import './ProductDetail.css';
@@ -80,6 +82,7 @@ const ProductDetail = () => {
     const uzCode = licorice ? exportCode(product) : null;
     const facts = pageFacts(product, t, licorice);
     const applications = applicationLinks(product);
+    const sheet = specSheet(product.slug, language);
     // Processing is stored as steps separated by ";" and shown as a numbered list.
     const processingSteps = String(specs.processing || '')
         .split(';')
@@ -238,9 +241,22 @@ const ProductDetail = () => {
                             <h2>{t('specifications')}</h2>
                             {/* Licorice root only: the chapter explains root specifications. */}
                             {licorice && (
-                                <LocalLink to="/buyers-guide/reading-a-specification" className="pd-specs-guide">
-                                    {t('spec_guide_link')}
-                                </LocalLink>
+                                <div className="pd-specs-links">
+                                    {sheet && (
+                                        <a
+                                            href={sheet}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="pd-specs-guide"
+                                            onClick={() => track(EVENTS.SPEC_DOWNLOAD)}
+                                        >
+                                            {t('spec_sheet_link')}
+                                        </a>
+                                    )}
+                                    <LocalLink to="/buyers-guide/reading-a-specification" className="pd-specs-guide">
+                                        {t('spec_guide_link')}
+                                    </LocalLink>
+                                </div>
                             )}
                         </div>
                         <div className="pd-specs-grid">

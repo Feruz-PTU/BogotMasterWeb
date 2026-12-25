@@ -300,6 +300,12 @@
     margin-bottom: 32px;
 }
 
+.pd-specs-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
 .pd-specs-guide {
     font-size: 0.95rem;
     font-weight: 600;
