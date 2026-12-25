@@ -61,12 +61,12 @@ Each product page lists its own steps. In outline:
 - **Cutting:** sticks and fingers are cut by hand. Slices and tablets are cut by machine, after steaming, so the root cuts cleanly and keeps its colour.
 - **Drying:** in the open air, slices in the shade; in a dryer in cold or wet weather.
 - **Cleaning and sorting:** sticks and fingers turn in a drum sieve, where the pieces rub each other clean; cut root goes over sieves that remove the dust; slices A to C1 are sorted by hand.
-- **Fumigation:** every load, with phosphine (aluminium phosphide), before shipping. The root is never irradiated.
+- **Fumigation:** every load, with phosphine (aluminium phosphide), before shipping. The root is never irradiated or sulphured.
 
 ## What goes in a supplier file {#supplier-file}
 
 - **Specification:** for each grade, on its product page: identity, physical data, processing steps, quality and microbiology limits, storage and shelf life.
-- **Certificate of analysis:** on request, for any export load, from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose: glycyrrhizic acid, ash and moisture always, and any other tests you ask for.
+- **Certificate of analysis:** on request, for any export load, from an ISO/IEC 17025-accredited laboratory in Uzbekistan that you can choose: glycyrrhizic acid, ash and moisture always, and any other tests you ask for. For grades cut from root 1 cm or more in diameter, and for crushed root, granules and powder, the certificate can cover Ph. Eur. monograph 0277 in full, on request. This does not include the industrial and extraction grades.
 - **Free samples:** 100–200 g of each grade, for companies, with free EMS shipping (usually 1–2 weeks), or by DHL or FedEx on your own account.
 - **Origin and species:** wild *G. glabra*, harvested across Khorezm, Uzbekistan, all year round except a few days of extreme cold, under the national harvest permit.
 - **Processing:** the steps [above](#handling), and in full on each product page.

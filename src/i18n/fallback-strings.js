@@ -137,7 +137,7 @@ export const FALLBACK_STRINGS = {
         terms_payment_label: 'Payment',
         terms_payment: 'T/T, L/C or D/P, in USD, EUR, UZS, CNY, GBP, CHF or RUB',
         terms_lead_time_label: 'Lead time',
-        terms_lead_time: 'About 30 days for a 22 t load',
+        terms_lead_time: 'About 30 days for a 22 t load, from the advance payment or the opening of the L/C',
         terms_hs_label: 'HS code',
         terms_hs: '1211.90',
         // The product's own code in Uzbekistan (utils/exportCode.js); the * after
@@ -200,7 +200,7 @@ export const FALLBACK_STRINGS = {
         rf_incoterms_hint: 'Not sure? We will suggest the best option.',
         rf_incoterms_unsure: 'Not sure',
         rf_needed: 'When do you need it?',
-        rf_needed_hint: 'A standard 22 t load takes about 30 days.',
+        rf_needed_hint: 'A standard 22 t load takes about 30 days from the advance payment or the opening of the L/C.',
         rf_needed_1m: 'Under 1 month',
         rf_needed_3m: '1–3 months',
         rf_needed_6m: '3–6 months',
@@ -243,7 +243,7 @@ export const FALLBACK_STRINGS = {
         rf_next_title: 'What happens next',
         rf_next_reply: 'We reply within 24 hours.',
         rf_next_quote:
-            'Your quotation states the Incoterm and named place, how long the price is valid (7 days), payment terms (T/T, L/C or D/P), lead time and packing.',
+            'Your quotation states the Incoterm and named place, how long the price is valid (14 days), payment terms (T/T, L/C or D/P), lead time and packing.',
         rf_next_sample_offer:
             'Want to test first? Free samples, 100–200 g per grade, are sent free by EMS after 3 business days of preparation.',
         rf_next_sample_ship:
@@ -284,7 +284,7 @@ export const FALLBACK_STRINGS = {
         content_cta_btn: 'Ask a question',
         // The same box on a page that asks for a quote (registry requestType: 'quote').
         content_cta_quote_title: 'Ready for a quotation?',
-        content_cta_quote_text: 'Send the product, the quantity and the destination. Our sales representative replies within 24 hours with a quotation valid for 7 days.',
+        content_cta_quote_text: 'Send the product, the quantity and the destination. Our sales representative replies within 24 hours with a quotation valid for 14 days.',
         content_cta_quote_btn: 'Request a price quote',
         glossary_term_link: 'Link to this term',
 
@@ -548,7 +548,7 @@ export const FALLBACK_STRINGS = {
         terms_payment_label: 'Оплата',
         terms_payment: 'T/T, аккредитив (L/C) или D/P; USD, EUR, UZS, CNY, GBP, CHF, RUB',
         terms_lead_time_label: 'Срок выполнения заказа',
-        terms_lead_time: 'Около 30 дней для партии 22 т',
+        terms_lead_time: 'Около 30 дней для партии 22 т с момента поступления аванса или открытия аккредитива',
         terms_hs_label: 'Код ТН ВЭД',
         terms_hs: '1211 90 860 1 (ТН ВЭД ЕАЭС); 1211.90 (HS)',
         terms_hs_export: 'в узбекской экспортной декларации',
@@ -604,7 +604,7 @@ export const FALLBACK_STRINGS = {
         rf_incoterms_hint: 'Не уверены? Мы предложим вариант.',
         rf_incoterms_unsure: 'Пока не знаю',
         rf_needed: 'Когда нужна поставка?',
-        rf_needed_hint: 'Стандартная партия 22 т — около 30 дней.',
+        rf_needed_hint: 'Подготовка стандартной партии 22 т занимает около 30 дней с момента поступления аванса или открытия аккредитива.',
         rf_needed_1m: 'Менее 1 месяца',
         rf_needed_3m: '1–3 месяца',
         rf_needed_6m: '3–6 месяцев',
@@ -645,7 +645,7 @@ export const FALLBACK_STRINGS = {
         rf_next_title: 'Что дальше',
         rf_next_reply: 'Мы ответим в течение 24 часов.',
         rf_next_quote:
-            'В коммерческом предложении будут базис поставки Incoterms с названным местом, срок действия цены (7 дней), условия оплаты (T/T, аккредитив или D/P), срок поставки и упаковка.',
+            'В коммерческом предложении будут базис поставки Incoterms с названным местом, срок действия цены (14 дней), условия оплаты (T/T, аккредитив или D/P), срок поставки и упаковка.',
         rf_next_sample_offer:
             'Хотите сначала проверить качество? Бесплатные образцы, 100–200 г каждой позиции, отправляем бесплатно почтой EMS через 3 рабочих дня подготовки.',
         rf_next_sample_ship:
@@ -681,7 +681,7 @@ export const FALLBACK_STRINGS = {
         content_cta_text: 'Напишите нам, и наш менеджер по продажам ответит в течение 24 часов.',
         content_cta_btn: 'Задать вопрос',
         content_cta_quote_title: 'Готовы запросить предложение?',
-        content_cta_quote_text: 'Пришлите продукт, количество и место назначения. Менеджер по продажам ответит в течение 24 часов коммерческим предложением, действующим 7 дней.',
+        content_cta_quote_text: 'Пришлите продукт, количество и место назначения. Менеджер по продажам ответит в течение 24 часов коммерческим предложением, действующим 14 дней.',
         content_cta_quote_btn: 'Запросить коммерческое предложение',
         glossary_term_link: 'Ссылка на этот термин',
 

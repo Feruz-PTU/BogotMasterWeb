@@ -174,7 +174,7 @@ const AUTO_REPLY = {
         reply: (via) => (via ? `We reply within 24 hours, ${via} as you asked.` : 'We reply within 24 hours.'),
         via: { WhatsApp: 'on WhatsApp', Email: 'by email', Telegram: 'on Telegram', 'Phone call': 'by phone' },
         steps: {
-            quote: 'Your quotation states the Incoterm and named place, how long the price is valid (7 days), payment terms (T/T, L/C or D/P), lead time and packing.',
+            quote: 'Your quotation states the Incoterm and named place, how long the price is valid (14 days), payment terms (T/T, L/C or D/P), lead time and packing.',
             sampleOffer: 'Want to test first? Free samples, 100–200 g per grade, are sent free by EMS after 3 business days of preparation.',
             sampleShip: 'Your free sample is sent by EMS at our cost after 3 business days of preparation; delivery usually takes 1–2 weeks. Need it faster? We ship by DHL or FedEx on your own account.',
             docs: 'We send the specification and the documents you asked for.',
@@ -207,7 +207,7 @@ const AUTO_REPLY = {
         reply: (via) => (via ? `Мы ответим в течение 24 часов — ${via}, как вы просили.` : 'Мы ответим в течение 24 часов.'),
         via: { WhatsApp: 'в WhatsApp', Email: 'по электронной почте', Telegram: 'в Telegram', 'Phone call': 'по телефону' },
         steps: {
-            quote: 'В коммерческом предложении будут базис поставки Incoterms с названным местом, срок действия цены (7 дней), условия оплаты (T/T, аккредитив или D/P), срок поставки и упаковка.',
+            quote: 'В коммерческом предложении будут базис поставки Incoterms с названным местом, срок действия цены (14 дней), условия оплаты (T/T, аккредитив или D/P), срок поставки и упаковка.',
             sampleOffer: 'Хотите сначала проверить качество? Бесплатные образцы, 100–200 г каждой позиции, отправляем бесплатно почтой EMS через 3 рабочих дня подготовки.',
             sampleShip: 'Бесплатный образец отправим почтой EMS за наш счёт через 3 рабочих дня подготовки; доставка обычно занимает 1–2 недели. Нужно быстрее? Отправим DHL или FedEx через ваш аккаунт.',
             docs: 'Мы пришлём спецификацию и запрошенные документы.',

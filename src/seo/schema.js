@@ -70,7 +70,8 @@ function organizationNode(t) {
             postalCode: '220204',
             addressCountry: 'UZ',
         },
-        // The only market claim the project actually makes is "worldwide".
+        // The markets named in the About copy (Germany, South Korea) are examples,
+        // not a limit, so the area served stays "worldwide".
         areaServed: 'Worldwide',
         knowsLanguage: LIVE_LANGUAGES.map((l) => l.htmlLang),
         // The sales rep answers both numbers and the sales email, in English,

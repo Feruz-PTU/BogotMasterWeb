@@ -16,6 +16,8 @@ Root for slices, tablets and the industrial grade is washed by machine. Granules
 
 Sticks and fingers are usually not washed. If you ask for it, they are washed as sticks, before they are cut. Peeled products need no washing, because the dirt comes off with the bark. The extraction grade is not washed.
 
+{{photos-processing-washing}}
+
 ## 3. Peeling {#peeling}
 
 For [peeled sticks](/products/peeled-sticks), [peeled fingers](/products/fingers-peeled-mix) and peeled granules, the bark is removed by hand or by machine. The peeling machine works the way a wire-stripping machine does on a cable.
@@ -43,10 +45,10 @@ The sizes below are those in each product's specification:
 |---|---|---|
 | [Slices](/products/slice-a), every grade | Machine, at a shallow angle | 3–5 mm thick |
 | [Tablets](/products#tablets) | Machine, at 90° | 3–5 mm thick |
-| [Peeled granules](/products/peeled-granules) | Machine | On request |
+| [Peeled granules](/products/peeled-granules) | Machine | 3–6 mm |
 | [Crushed](/products/crushed) | Machine | 2–3 mm |
 | [Root fibre](/products/chips) | Machine | 2–4 mm |
-| [Powder](/products/powder) | Mill | 1 mm or less |
+| [Powder](/products/powder) | Mill | Under 1 mm |
 | [Fingers](/products/fingers) | By hand | 5–8 cm long |
 | [Sticks](/products/selected-sticks) and peeled sticks | By hand | 45–55 cm long |
 | [Standard sticks](/products/standard-sticks) | By hand | To your order |
@@ -78,8 +80,6 @@ On overcast summer days the root goes into air-circulation dryers, without heat.
 
 **Checked at this step:** size, by hand or by the sieve's holes; metal, by the magnet; and foreign matter, by hand picking and sieving. The specification allows at most 1 % foreign matter.
 
-{{photos-processing-sorting}}
-
 ## 8. Packing and lot numbers {#packing}
 
 Our standard packing is polypropylene (PP) bags of 20, 21, 25 or 30 kg. Packing is also made to order, at your cost: paper bags, inner liners, pallets, bags printed with your logo or any other packing you specify. Sticks, about 50 cm long, can be pressed into bales of about 120 kg; fingers always travel in bags. Extraction-grade root can be pressed uncut into cubes of about 110 kg, so a truck carries more of it.
@@ -94,7 +94,7 @@ For your own storage, keep the root at or below 25 °C, in a cool, dry place awa
 
 ## 9. Fumigation and dispatch {#dispatch}
 
-Every load is fumigated with phosphine (aluminium phosphide) once it is loaded, before it leaves, and a fumigation certificate travels with it. The root is never irradiated.
+Every load is fumigated with phosphine (aluminium phosphide) once it is loaded, before it leaves, and a fumigation certificate travels with it. The root is never irradiated or sulphured.
 
 Loads leave by truck from our site, or by rail from Urgench railway station: 11 t in a 20 ft container, or 22 t in a 40 ft container or a tent truck. Routes, Incoterms and documents are on the [shipping page](/logistics).
 
@@ -107,6 +107,8 @@ Buyers also test loads against their own specifications. Before you order, you c
 ## What the process does not include {#not-included}
 
 - **No step to reduce microbes.** Steaming is for the cut and the colour, and the root is neither sterilised nor irradiated. If your specification sets microbiology limits, name them, and the laboratory tests the load.
+- **No sulphur.** The root is never sulphured.
+- **No other plants on our licorice machines.** They process only licorice.
 - **No claim about glycyrrhizic acid.** We do not claim that any step raises or preserves it. The figure for a load is on its certificate of analysis, which you can request; content tends to follow root diameter and harvest season, so lots richer in glycyrrhizic acid can be selected on request.
 - **No food-safety certificate.** We hold no HACCP, ISO 22000 or FSSC 22000 certificate. The check is on the root itself: the certificate of analysis, your own tests, samples and visits.
 

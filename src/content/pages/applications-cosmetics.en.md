@@ -68,7 +68,7 @@ If you make glycyrrhizic acid, glycyrrhetinic acid or their salts from our root,
 
 ## Forms we supply {#forms}
 
-- **[Powder](/products/powder):** milled from washed, dried root, 1 mm or less.
+- **[Powder](/products/powder):** milled from washed, dried root, under 1 mm.
 - **Cut root for extraction:** [peeled granules](/products/peeled-granules), [crushed root](/products/crushed) (2–3 mm) and tablets ([L](/products/tablets-l) and [1.2–1.6](/products/tablet-1.2-1.6)). The feedstock grades are on the [extraction page](/applications/extraction).
 - **[Licorice extract](/products/extract):** made by our extraction partner, "Licorice Extract" LLC, not by us. It is a raw material for further purification, into glycyrrhizic acid and the root's other components, not an extract for direct use in a cosmetic formula. Ask us for its specification.
 

@@ -75,7 +75,7 @@ The World Health Organization publishes a model COA for quality control laborato
 
 When one arrives, check that its lot number is the one on the invoice, the packing list and the bags (see the [checklist before payment](/buyers-guide/shipping-documents#checklist)); that its limits are your specification's; that it gives numbers, not only "complies"; and who did the testing.
 
-For any of our export loads, a certificate of analysis is available on request from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture; name any other tests your specification requires, such as microbiology, heavy metals or pesticide residues, in your enquiry. We keep a sample of each shipment for one year.
+For any of our export loads, a certificate of analysis is available on request from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture; name any other tests your specification requires, such as microbiology, heavy metals or pesticide residues, in your enquiry. For grades cut from root 1 cm or more in diameter, and for crushed root, granules and powder, the certificate can cover Ph. Eur. monograph 0277 in full, on request. This does not include the industrial and extraction grades. We keep a sample of each shipment for one year.
 
 ## Sources {#sources}
 

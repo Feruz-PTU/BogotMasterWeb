@@ -16,10 +16,10 @@ These are the usual choices, not rules: any form can be ordered for any use. The
 |---|---|---|
 | [Slices](/products#slices) | At a shallow angle, by machine | 3–5 mm thick |
 | [Tablets](/products#tablets) | Straight across the root, by machine | 3–5 mm thick |
-| [Peeled granules](/products/peeled-granules) | Cut small by machine, then sieved | On request |
+| [Peeled granules](/products/peeled-granules) | Cut small by machine, then sieved | 3–6 mm |
 | [Crushed root](/products/crushed) | Crushed by machine | 2–3 mm |
 | [Root fibre](/products/chips) | Short strands from crushing tablet-cut root | 2–4 mm |
-| [Powder](/products/powder) | Milled | 1 mm or less |
+| [Powder](/products/powder) | Milled | Under 1 mm |
 | [Fingers](/products/fingers) | By hand | 5–8 cm long |
 | [Sticks](/products/selected-sticks) | By hand | 45–55 cm long |
 | [Industrial grade](/products/industrial-grade) | Machine-cut pieces | Under 5 cm long, from root 5–20 mm across |
@@ -39,7 +39,7 @@ Every slice is cut 3–5 mm thick and dried in the shade in the open air, becaus
 
 **Tablets** are cut straight across the root, at 90°, into round discs 3–5 mm thick. That is the cheaper cut, and the usual one for extraction; but in boiling water a tablet can fall apart into fibres, where a slice holds together. Grades A and L and sizes 1.2 (12 mm) and 1.2–1.6 (12–16 mm) are sorted on sieves with round holes; Tablet Mix is not sorted.
 
-**Granules, crushed root, root fibre and powder** are made from washed, dried root pieces, mostly the offcuts and tablets, and sieved to remove the dust. They are not made from the thin extraction-grade root unless your specification allows it. Choose by particle size: granules 3–4 mm, root fibre 2–4 mm, crushed root 2–3 mm, powder 1 mm or less.
+**Granules, crushed root, root fibre and powder** are made from washed, dried root pieces, mostly the offcuts and tablets, and sieved to remove the dust. They are not made from the thin extraction-grade root unless your specification allows it. Choose by particle size: peeled granules 3–6 mm, root fibre 2–4 mm, crushed root 2–3 mm, powder under 1 mm.
 
 ## Peeled or unpeeled {#peeled}
 

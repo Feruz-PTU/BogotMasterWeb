@@ -53,7 +53,7 @@ Root is dense, so weight, not space, sets the load. A 40 ft container could take
 
 ## Lead time and transit {#timing}
 
-Preparing a 22 t load takes about 30 days from the order. Transit then depends on the destination and the route: most shipments take about 20 days or more, because routes from a doubly landlocked country are long and seldom direct. Ask about the route to your destination when you request a quote. Freight is quoted per order; we do not publish freight costs.
+Preparing a 22 t load takes about 30 days from the day your advance payment arrives or your letter of credit is opened; under other payment terms, the contract sets the start. Transit then depends on the destination and the route: most shipments take about 20 days or more, because routes from a doubly landlocked country are long and seldom direct. Ask about the route to your destination when you request a quote. Freight is quoted per order; we do not publish freight costs.
 
 ## Payment {#payment}
 

@@ -73,7 +73,7 @@ export const PAGES = [
             en: 'How licorice root ships from Khorezm, Uzbekistan: the Incoterms we quote, packing, loads per container or truck, routes and shipping documents.',
             ru: 'Как мы отправляем корень солодки из Хорезма: условия Incoterms, упаковка, загрузка контейнера и фуры, маршруты и отгрузочные документы.',
         },
-        updated: '2026-10-25',
+        updated: '2026-12-25',
         priority: 0.7,
     },
     {
@@ -128,7 +128,7 @@ export const PAGES = [
             en: 'Which licorice root form suits your process, slice and tablet grades by root diameter in mm, peeled or unpeeled, and when to order a custom cut.',
             ru: 'Какая форма корня солодки подойдёт вашему производству: фракции слайсов и таблеток по диаметру, очищенный корень и нарезка под заказ.',
         },
-        updated: '2026-12-22',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -155,7 +155,7 @@ export const PAGES = [
             en: 'What each line of a licorice root specification means: glycyrrhizic acid, moisture, ash, foreign matter, microbiology, contaminants and the COA.',
             ru: 'Что означает каждая строка спецификации на корень солодки: глицирризиновая кислота, влажность, зола, примеси, микробиология, загрязнители и COA.',
         },
-        updated: '2026-12-13',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -185,7 +185,7 @@ export const PAGES = [
     },
     {
         // Chapter 4 (Appendix B §B3, Appendix A §A3; folder 19). Quotes are
-        // valid 7 days (sales rep, 24 Oct 2026). No claims section: the owner
+        // valid 14 days (sales rep, 25 Dec 2026). No claims section: the owner
         // has no claims procedure yet.
         id: 'buyers-guide-samples-and-ordering',
         path: '/buyers-guide/samples-and-ordering',
@@ -208,7 +208,7 @@ export const PAGES = [
             en: 'How to buy licorice root from us: free samples, what to put in an enquiry, what a quotation contains, payment terms and the steps from order to dispatch.',
             ru: 'Как купить у нас корень солодки: бесплатные образцы, что указать в запросе, что в коммерческом предложении, оплата и путь от заказа до отгрузки.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -308,7 +308,7 @@ export const PAGES = [
             en: 'Liquorice root as a herbal substance: Ph. Eur. 0277, the EMA monograph, the Russian pharmacopoeia and the documents pharma buyers ask for.',
             ru: 'Корень солодки как лекарственное растительное сырьё: Ph. Eur. 0277, монография EMA, ФС.2.5.0040.15 и документы для фармацевтических закупок.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -336,7 +336,7 @@ export const PAGES = [
             en: 'Licorice root for sweets, drinks and tea: the forms, EU labelling and ochratoxin A limits, US limits and the documents food buyers ask for.',
             ru: 'Корень солодки для кондитерских изделий, напитков и чая: формы поставки, маркировка и охратоксин A в ЕС, нормы США, документы.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -362,7 +362,7 @@ export const PAGES = [
             en: "Licorice root as feedstock for extract makers: industrial and extraction grades, cut root, what to specify, yearly supply and our partner's extract.",
             ru: 'Корень солодки как сырьё для производителей экстрактов: промышленный и экстракционный сорта, резаный корень, спецификация, годовые поставки.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -389,7 +389,7 @@ export const PAGES = [
             en: 'Licorice root for cosmetics makers: INCI names checked in CosIng, the EU Cosmetics Regulation, and the specification and test data we can supply.',
             ru: 'Корень солодки для производителей косметики: названия INCI по базе CosIng, Регламент ЕС о косметике, спецификация и данные испытаний, которые мы передаём.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {
@@ -472,7 +472,7 @@ export const PAGES = [
             en: 'Each step from dug root to packed bag: washing, peeling, steaming, cutting, drying, sorting and packing, and the checks we make along the way.',
             ru: 'Все этапы от выкопанного корня до упакованного мешка: мойка, очистка, пропаривание, нарезка, сушка, сортировка, упаковка и проверки по ходу.',
         },
-        updated: '2026-12-23',
+        updated: '2026-12-25',
         priority: 0.6,
     },
     {

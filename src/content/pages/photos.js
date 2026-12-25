@@ -29,6 +29,9 @@ export const PAGE_PHOTOS = {
     'processing-receiving': [
         { src: `${GALLERY}image-1792247908450.webp` }, // raw root stored under cover
     ],
+    'processing-washing': [
+        { src: `${GALLERY}image-1792247910745.webp`, date: '2023-08-19' }, // the root washing machine (owner, 25 Dec 2026)
+    ],
     'processing-steaming': [
         { src: `${GALLERY}image-1792247909843.webp`, date: '2023-08-19' }, // the steaming tank, sticks beside it
     ],
@@ -40,9 +43,6 @@ export const PAGE_PHOTOS = {
     'processing-drying': [
         { src: `${GALLERY}image-1792247911231.webp`, date: '2023-08-19' }, // cut root drying in the open air
         { src: `${GALLERY}image-1792247913989.webp`, date: '2026-03-21' }, // checking dried cut root
-    ],
-    'processing-sorting': [
-        { src: `${GALLERY}image-1792247910745.webp`, date: '2023-08-19' }, // rotating drum sieve cleaning sticks
     ],
     'processing-packing': [
         { src: `${GALLERY}image-1792247907910.webp` }, // bagging and weighing cut root

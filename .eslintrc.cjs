@@ -9,7 +9,7 @@ module.exports = {
     ],
     // dist-ssr is the generated server bundle; linting build output reports
     // errors in third-party code that cannot be fixed here.
-    ignorePatterns: ['dist', 'dist-ssr', 'node_modules', '.eslintrc.cjs', '*.config.js'],
+    ignorePatterns: ['_dev', 'dist', 'dist-ssr', 'node_modules', '.eslintrc.cjs', '*.config.js'],
     parserOptions: { ecmaVersion: 'latest', sourceType: 'module', ecmaFeatures: { jsx: true } },
     settings: { react: { version: '18.2' } },
     plugins: ['react-refresh'],

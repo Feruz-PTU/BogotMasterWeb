@@ -80,8 +80,8 @@ export const SEED_PRODUCTS = [
         id: 8, slug: 'powder', order: 8, featured: true, group: 'granules',
         image: '/images-new/product-8.jpg',
         title_ru: 'Порошок', title_en: 'Powder',
-        desc_ru: 'Порошок до 1 мм из мытых высушенных кусочков корня.',
-        desc_en: 'Powder, up to 1 mm, milled from washed, dried root pieces.',
+        desc_ru: 'Порошок менее 1 мм из мытых высушенных кусочков корня.',
+        desc_en: 'Powder, under 1 mm, milled from washed, dried root pieces.',
     },
     {
         id: 9, slug: 'slice-a', order: 9, featured: false, group: 'slices',
@@ -181,7 +181,7 @@ export const SEED_TRANSLATIONS = {
         quote_success: 'Спасибо! Запрос отправлен. Мы свяжемся с вами в ближайшее время.',
         // About
         about_title: 'О компании',
-        about_p1: 'Bogot Master — семейное предприятие, основанное в 2014 году в Боготском районе Хорезмской области. Мы заготавливаем дикорастущий корень солодки, перерабатываем его и экспортируем оптом.',
+        about_p1: 'Bogot Master — семейное предприятие, основанное в 2014 году в Боготском районе Хорезмской области. Мы заготавливаем дикорастущий корень солодки, перерабатываем его и экспортируем оптом. Среди наших рынков — Германия и Южная Корея.',
         about_p2: 'Мы поставляем корень в виде палочек, слайсов, таблеток, гранул и порошка. К каждой партии прилагаются экспортная декларация, коммерческий инвойс, фитосанитарный сертификат, упаковочный лист, сертификат происхождения и сертификат фумигации.',
         about_p3: 'Мощности по заготовке и переработке — более 500 тонн корня в год. Круглый год здесь работает не менее 20 человек: заготовка, переработка, контроль качества, упаковка и логистика. При высоком спросе команда вырастает более чем до 50 человек, для них арендуются дополнительные площади.',
         about_p4: 'Корень заготавливается в дикой природе по разрешению Национального комитета Республики Узбекистан по экологии и изменению климата. Форма, фракция и упаковка делаются под заказ покупателя. Мы готовы работать по годовым графикам поставок.',
@@ -350,7 +350,7 @@ export const SEED_TRANSLATIONS = {
         quote_success: 'Thank you! Your request has been sent. We will contact you shortly.',
         // About
         about_title: 'About the company',
-        about_p1: 'Bogot Master is a family enterprise founded in 2014 in Bogot district, Khorezm region. We harvest wild licorice root, process it and export it in bulk.',
+        about_p1: 'Bogot Master is a family enterprise founded in 2014 in Bogot district, Khorezm region. We harvest wild licorice root, process it and export it in bulk. Our markets include Germany and South Korea.',
         about_p2: 'We supply the root as sticks, slices, tablets, granules and powder. Every load ships with an export declaration, commercial invoice, phytosanitary certificate, packing list, certificate of origin and fumigation certificate.',
         about_p3: 'Our harvesting and processing capacity is over 500 tons of root a year. At least 20 people work here all year: harvesting, processing, quality checks, packing and logistics. When demand is high the team grows to more than 50, and we rent extra premises for them.',
         about_p4: 'The root is harvested wild, under a permit from the National Committee of the Republic of Uzbekistan for Ecology and Climate Change. Form, size fraction and packaging are made to the buyer\'s order, and we are ready to work to yearly supply schedules.',
