@@ -12,7 +12,7 @@ export const cutSizeLabel = (product) =>
 
 // Short enough for half a phone screen: "about 16–20 mm" → "≈ 16–20 mm",
 // "10 mm and over" → "from 10 mm".
-const shorten = (text) => text
+export const shorten = (text) => text
     .replace(/^(about|около)\s+/i, '≈ ')
     .replace(/^(.+?)\s+and over$/i, 'from $1')
     .replace(/^(.+?)\s+и более$/i, 'от $1');

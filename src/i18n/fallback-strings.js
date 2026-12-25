@@ -339,6 +339,18 @@ export const FALLBACK_STRINGS = {
 
         seo_suffix_licorice: 'Bulk Licorice Root Supplier | Bogot Master',
         seo_suffix_generic: 'Bulk Supply from Uzbekistan | Bogot Master',
+        // Titles and descriptions for Google (seo/productMeta.js).
+        // {size} is the root diameter, or the cut size in seo_title_<slug>
+        // (one product's own title).
+        seo_title_slices: 'Licorice Root Slices {size} (Slice {code}) | Bogot Master',
+        seo_title_tablets: 'Licorice Root Tablets {size} ({code}) | Bogot Master',
+        seo_title_crushed: 'Crushed Licorice Root {size} in Bulk | Bogot Master',
+        seo_title_extract: 'Licorice Extract in Bulk, Powder & Liquid | Bogot Master',
+        seo_desc_slices: 'Dried licorice root slices, {size} across, {thickness} thick.',
+        seo_desc_tablets: 'Dried licorice root tablets, {size} across, {thickness} thick.',
+        seo_desc_quality: 'Glycyrrhizic acid {acid}+, moisture max {moisture}.',
+        seo_desc_priced: '{price}, minimum 1 t, free samples.',
+        seo_desc_unpriced: 'Minimum order 1 t FCA, free samples.',
         // Leads a licorice root product's meta description when its own
         // description does not name licorice (seo/productMeta.js).
         seo_meta_licorice_lead: 'Licorice (liquorice) root',
@@ -731,6 +743,15 @@ export const FALLBACK_STRINGS = {
 
         seo_suffix_licorice: 'Оптовый поставщик корня солодки | Bogot Master',
         seo_suffix_generic: 'Оптовые поставки из Узбекистана | Bogot Master',
+        seo_title_slices: 'Корень солодки резаный, слайсы {code} {size} | Bogot Master',
+        seo_title_tablets: 'Корень солодки, таблетки {size} ({code}) | Bogot Master',
+        seo_title_crushed: 'Измельчённый корень солодки {size} оптом | Bogot Master',
+        seo_title_extract: 'Экстракт солодки оптом, порошок и жидкий | Bogot Master',
+        seo_desc_slices: 'Слайсы корня солодки {size}, толщина {thickness}.',
+        seo_desc_tablets: 'Таблетки корня солодки {size}, толщина {thickness}.',
+        seo_desc_quality: 'Глицирризиновая кислота от {acid}, влажность до {moisture}.',
+        seo_desc_priced: '{price}, от 1 т, образцы бесплатно.',
+        seo_desc_unpriced: 'Заказ от 1 т (FCA), образцы бесплатно.',
         seo_meta_licorice_lead: 'Корень солодки',
 
         a11y_close: 'Закрыть',
