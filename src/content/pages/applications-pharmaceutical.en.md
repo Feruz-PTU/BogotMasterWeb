@@ -28,7 +28,7 @@ Liquiritiae radix is the pharmacopoeial name of liquorice root. The table compar
 
 The figures differ partly because each standard sets its own methods and basis: the Russian monograph measures glycyrrhizic acid by UV absorbance on absolutely dry material; the European one measures it by liquid chromatography and states its minimum on the dried drug. A lot that meets one standard is not automatically tested to another, so name the standard you buy to in your enquiry. The Russian figures are from the monograph's 2015 text. The European figures are from a printed edition of monograph 0277; the 01/2012 text quoted by the EMA names the marker 18β-glycyrrhizic acid. Check the edition in force for your registration.
 
-Glycyrrhizic acid content tends to follow root diameter and harvest season. If your specification sets a higher minimum, such as the Russian monograph's 6 %, say so in your enquiry: lots richer in glycyrrhizic acid can be selected.
+Our root grades are specified at not less than 4 % glycyrrhizic acid, in line with the European minimum; the extraction grade, at not less than 3.5 %, is feedstock for extraction.
 
 If you buy to the United States Pharmacopeia, send its monograph with your enquiry; we do not quote it here.
 

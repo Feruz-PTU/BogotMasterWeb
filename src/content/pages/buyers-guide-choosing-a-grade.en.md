@@ -33,7 +33,7 @@ A slice's grade is the diameter of the root it is cut from, so it sets the size 
 
 {{grade-table}}
 
-Every slice is cut 3–5 mm thick and dried in the shade in the open air, because the sun slowly fades its colour. Glycyrrhizic acid tends to follow root diameter and harvest season: if your specification sets a minimum above 4 %, say so in your enquiry, and lots richer in it can be selected.
+Every slice is cut 3–5 mm thick and dried in the shade in the open air, because the sun slowly fades its colour.
 
 ## Tablets, granules, crushed root and powder {#tablets}
 
@@ -56,4 +56,4 @@ At 3.5 %, the extraction grade is below the European Pharmacopoeia's minimum of 
 
 ## When to order a custom cut {#custom}
 
-Order a [custom cut](/products/custom-order) when none of the forms above fits: another thickness or length, a narrower diameter range, peeled root in a form we do not list, a higher minimum of glycyrrhizic acid, or your own packing, including bags printed with your logo. Send your specification with the quantity, and we tell you what we can supply. To compare grades before you decide, ask for [free samples](/buyers-guide/samples-and-ordering#samples): 100–200 g of each grade, for companies.
+Order a [custom cut](/products/custom-order) when none of the forms above fits: another thickness or length, a narrower diameter range, peeled root in a form we do not list, or your own packing, including bags printed with your logo. Send your specification with the quantity, and we tell you what we can supply. To compare grades before you decide, ask for [free samples](/buyers-guide/samples-and-ordering#samples): 100–200 g of each grade, for companies.

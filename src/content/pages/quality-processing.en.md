@@ -109,7 +109,7 @@ Buyers also test loads against their own specifications. Before you order, you c
 - **No step to reduce microbes.** Steaming is for the cut and the colour, and the root is neither sterilised nor irradiated. If your specification sets microbiology limits, name them, and the laboratory tests the load.
 - **No sulphur.** The root is never sulphured.
 - **No other plants on our licorice machines.** They process only licorice.
-- **No claim about glycyrrhizic acid.** We do not claim that any step raises or preserves it. The figure for a load is on its certificate of analysis, which you can request; content tends to follow root diameter and harvest season, so lots richer in glycyrrhizic acid can be selected on request.
+- **No claim about glycyrrhizic acid.** We do not claim that any step raises or preserves it. The figure for a load is on its certificate of analysis, which you can request.
 - **No food-safety certificate.** We hold no HACCP, ISO 22000 or FSSC 22000 certificate. The check is on the root itself: the certificate of analysis, your own tests, samples and visits.
 
 ## Which steps each product goes through {#by-product}
