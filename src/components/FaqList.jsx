@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
-import Markdown, { InlineMarkdown } from './Markdown';
+import { Link } from 'react-router-dom';
+import Markdown, { InlineMarkdown, isPage } from './Markdown';
 import { useLanguage } from '../context/LanguageContext';
 import { useContent } from '../context/ContentContext';
 import { useRequest } from '../context/RequestContext';
@@ -207,12 +208,16 @@ const FaqList = ({ items }) => {
                                             {item.links.map((link, n) => (
                                                 <span key={link.to}>
                                                     {n > 0 && ' · '}
-                                                    <a
-                                                        href={linkHref(link.to)}
-                                                        {...(link.to.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                                                    >
-                                                        {linkLabel(link)}
-                                                    </a>
+                                                    {isPage(linkHref(link.to)) ? (
+                                                        <Link to={linkHref(link.to)}>{linkLabel(link)}</Link>
+                                                    ) : (
+                                                        <a
+                                                            href={linkHref(link.to)}
+                                                            {...(link.to.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                                                        >
+                                                            {linkLabel(link)}
+                                                        </a>
+                                                    )}
                                                 </span>
                                             ))}
                                         </p>

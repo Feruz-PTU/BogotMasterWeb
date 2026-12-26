@@ -2,6 +2,7 @@ import { supabase } from './config';
 
 export { SEED_PRODUCTS, SEED_SETTINGS, SEED_TRANSLATIONS } from '../data/seed';
 import { SEED_PRODUCTS, SEED_SETTINGS, SEED_TRANSLATIONS } from '../data/seed';
+import { SOURCE_FIELDS } from '../utils/visitSource';
 
 // All dynamic content lives in Postgres (Supabase). Tables store the original
 // Firestore-style documents inside a `data` jsonb column, so the rest of the app
@@ -255,7 +256,7 @@ export async function trackPageView(path) {
  * Allowed event names are enforced again by a CHECK constraint in the
  * database (supabase/phase2-migration.sql).
  */
-export async function recordEvent({ name, path, lang, referrer_host, detail }) {
+export async function recordEvent({ name, path, lang, referrer_host, detail, ...tags }) {
     const row = {
         name: String(name).slice(0, 40),
         path: path ? String(path).slice(0, 200) : null,
@@ -265,7 +266,14 @@ export async function recordEvent({ name, path, lang, referrer_host, detail }) {
     // Only sent when there is one: the column exists once
     // supabase/phase3-events.sql has been run.
     if (detail) row.detail = String(detail).slice(0, 120);
-    const { error } = await supabase.from('events').insert(row);
+    const tagged = { ...row };
+    for (const f of SOURCE_FIELDS) if (tags[f]) tagged[f] = String(tags[f]).slice(0, 40);
+    let { error } = await supabase.from('events').insert(tagged);
+    // Before supabase/phase5-visit-source.sql there are no tag columns: the
+    // event is then saved without its tags rather than lost.
+    if (error?.code === 'PGRST204' && /utm_/.test(error.message || '')) {
+        ({ error } = await supabase.from('events').insert(row));
+    }
     if (error) throw error;
 }
 
@@ -291,13 +299,17 @@ export async function fetchEventSummary(days = 30) {
             .select(columns)
             .gte('created_at', since)
             .order('created_at', { ascending: false }));
-    try {
-        return await pages('name, path, lang, referrer_host, detail, created_at');
-    } catch (error) {
-        // Before phase3-events.sql there is no `detail` column.
-        if (['PGRST204', '42703'].includes(error?.code)) return pages('name, path, lang, referrer_host, created_at');
-        throw error;
+    // Newest columns first: before phase5-visit-source.sql there are no tag
+    // columns, before phase3-events.sql no `detail` column.
+    const basic = 'name, path, lang, referrer_host, created_at';
+    for (const columns of [`${basic}, detail, ${SOURCE_FIELDS.join(', ')}`, `${basic}, detail`]) {
+        try {
+            return await pages(columns);
+        } catch (error) {
+            if (!['PGRST204', '42703'].includes(error?.code)) throw error;
+        }
     }
+    return pages(basic);
 }
 
 /** Product-page views (/products/<slug>, any language), for leads per 100 views. */

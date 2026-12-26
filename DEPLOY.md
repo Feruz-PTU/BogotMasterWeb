@@ -93,6 +93,26 @@ and a verified sending domain.
 
 > Free tier: 3,000 emails/month, 100/day — plenty for a contact form.
 
+### Telegram alert per lead (optional)
+
+1. In Telegram, `@BotFather` → `/newbot` → copy the token. Open the new bot and
+   press **Start**.
+2. In your own browser open `https://api.telegram.org/bot<token>/getUpdates` and
+   copy the number at `"chat":{"id":…`.
+3. Vercel → Settings → Environment Variables (Production): `TELEGRAM_BOT_TOKEN`
+   and `TELEGRAM_CHAT_ID`, then **Redeploy**.
+
+The alert carries the reference, product, quantity and country only. It also says
+when a lead's email failed. Without the two variables nothing is sent.
+
+### Weekly backup
+
+`node scripts/backup.mjs` saves the tables and uploaded photos to
+`BogotMaster-backups` in the user's home folder (or `BM_BACKUP_DIR`), using the
+admin login in `.env`. The files hold buyers' data: keep them out of any public
+place. `node scripts/restore-test.mjs` tries a restore into `restore_test`
+(`supabase/phase5-visit-source.sql`). Run it weekly with Windows Task Scheduler.
+
 ---
 
 ## 4. Fill the content (~1 min)

@@ -1,4 +1,5 @@
 import { Fragment } from 'react';
+import { Link } from 'react-router-dom';
 import { CONTACT_INFO } from '../config';
 import './Markdown.css';
 
@@ -62,6 +63,14 @@ const splitRow = (line) =>
 /** Links that leave the site open in a new tab; mailto: and our own do not. */
 const isExternal = (href) =>
     /^https?:\/\//i.test(href) && !href.startsWith(CONTACT_INFO.website);
+
+/**
+ * A page of this site that the router can open without a reload, so what the
+ * visit knows in memory (utils/visitSource.js) is kept. Files (a dot in the
+ * path), links to an anchor (the browser does the jump) and other hosts are
+ * left to the browser.
+ */
+export const isPage = (href) => /^\/(?!\/)[^.#]*$/.test(href);
 
 /** "Free carrier (FCA)" -> "free-carrier-fca"; Cyrillic letters are kept. */
 const slugify = (text) =>
@@ -174,6 +183,10 @@ function renderInline(text, keyPrefix) {
                     <a key={key} href={href} target="_blank" rel="noopener noreferrer">
                         {label}
                     </a>
+                ) : isPage(href) ? (
+                    <Link key={key} to={href}>
+                        {label}
+                    </Link>
                 ) : (
                     <a key={key} href={href}>
                         {label}

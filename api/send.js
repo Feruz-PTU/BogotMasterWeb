@@ -7,6 +7,7 @@
 //                        the auto-reply's Reply-To, so a buyer's reply lands here
 //   CONTACT_FROM_EMAIL — verified sender on the Resend domain
 //                        (e.g. "Bogot Master <noreply@bogotmaster.org>")
+// Optional: TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID (api/_alert.js).
 
 import { Resend } from 'resend';
 // Plain data modules shared with the site, so the emails use the same
@@ -16,6 +17,7 @@ import { FALLBACK_STRINGS } from '../src/i18n/fallback-strings.js';
 import { APPLICATIONS, STANDARDS, NEEDED_BY, CHANNELS } from '../src/utils/requestOptions.js';
 import { INCOTERMS_ANY, INCOTERMS_SEA, QUANTITY_UNITS, incotermLabel } from '../src/i18n/incoterms.js';
 import { CONTACT_INFO } from '../src/config.js';
+import { alertText, sendAlert } from './_alert.js';
 
 // Quotes are escaped too. Nothing currently places user text inside an HTML
 // attribute, so this is not a live hole — but if a future edit ever does, an
@@ -446,12 +448,6 @@ export default async function handler(req, res) {
         return res.status(429).json({ success: false, message: 'Too many requests' });
     }
 
-    const { RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL } = process.env;
-    if (!RESEND_API_KEY || !CONTACT_TO_EMAIL || !CONTACT_FROM_EMAIL) {
-        console.error('[send] Missing email env vars');
-        return res.status(500).json({ success: false, message: 'Email not configured' });
-    }
-
     const body = req.body || {};
     // The browser's reference, which the saved lead already carries; a missing
     // or malformed one is replaced (that lead then has none to match).
@@ -510,11 +506,21 @@ export default async function handler(req, res) {
             : [],
     };
 
-    const resend = new Resend(RESEND_API_KEY);
+    // Every path below also sends the Telegram alert (api/_alert.js), which
+    // does not depend on Resend and never throws.
+    const typeLabel = TYPE_LABELS[d.type];
+    const { RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL } = process.env;
+    if (!RESEND_API_KEY || !CONTACT_TO_EMAIL || !CONTACT_FROM_EMAIL) {
+        console.error('[send] Missing email env vars');
+        await sendAlert(alertText(d, { typeLabel, failure: 'email is not configured' }));
+        return res.status(500).json({ success: false, message: 'Email not configured' });
+    }
+
     // English is the site's default language now, so it is the fallback.
     const language = body.language === 'ru' ? 'ru' : 'en';
 
     try {
+        const resend = new Resend(RESEND_API_KEY);
         // 1) Notify the business. reply_to = customer, so a reply goes straight back.
         const { error } = await resend.emails.send({
             from: CONTACT_FROM_EMAIL,
@@ -544,9 +550,11 @@ export default async function handler(req, res) {
             console.warn('[send] auto-reply failed:', e.message);
         }
 
+        await sendAlert(alertText(d, { typeLabel, autoReplyFailed: !confirmation }));
         return res.status(200).json({ success: true, reference, confirmation });
     } catch (err) {
         console.error('[send] failed:', err.message);
+        await sendAlert(alertText(d, { typeLabel, failure: String(err.message || 'unknown') }));
         return res.status(502).json({ success: false, message: 'Failed to send email' });
     }
 }

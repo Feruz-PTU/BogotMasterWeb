@@ -14,6 +14,7 @@
 // `confirmation` is true once the server reports the auto-reply as sent.
 
 import { makeReference } from '../utils/leadReference';
+import { SOURCE_FIELDS } from '../utils/visitSource';
 
 async function postSend(payload) {
     const res = await fetch('/api/send', {
@@ -57,6 +58,8 @@ const context = (formData) => ({
     page_url: formData.page_url || null,
     language: formData.language || null,
     referrer_host: formData.referrer_host || null,
+    // The link's campaign tags, only when it had any.
+    ...Object.fromEntries(SOURCE_FIELDS.filter((f) => formData[f]).map((f) => [f, formData[f]])),
 });
 
 /** Anti-bot signals, forwarded so the server can re-check them. */
@@ -68,14 +71,14 @@ const guard = (formData) => ({
 /** The contact page's short form (Contact.jsx). */
 export const sendContactEmail = async (formData, language = 'en') => {
     const reference = makeReference();
-    record({
+    record(fitForDatabase({
         type: 'contact',
         reference,
         name: formData.name,
         email: formData.email,
         message: formData.message,
         ...context(formData),
-    });
+    }));
 
     return postSend({
         type: 'contact',
@@ -111,7 +114,7 @@ function fitForDatabase(row) {
  * and the page context. The lead is saved first, so a failed email never loses it.
  */
 export const sendRequest = async (request, language = 'en') => {
-    const { bm_hp, elapsed_ms, page_url, referrer_host, ...fields } = request;
+    const { bm_hp, elapsed_ms, page_url, referrer_host, utm_source, utm_medium, utm_campaign, ...fields } = request;
     const reference = makeReference();
     // Only filled fields are stored and sent.
     const filled = Object.fromEntries(
@@ -124,7 +127,7 @@ export const sendRequest = async (request, language = 'en') => {
         ...filled,
         reference,
         ...(product ? { product } : {}),
-        ...context({ page_url, language, referrer_host }),
+        ...context({ page_url, language, referrer_host, utm_source, utm_medium, utm_campaign }),
     }));
 
     return postSend({

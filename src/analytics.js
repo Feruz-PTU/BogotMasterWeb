@@ -2,13 +2,15 @@
  * Cookieless, first-party analytics.
  *
  * Deliberately NOT Google Analytics / Plausible / Yandex Metrica:
- *  - no cookies and no localStorage, so no consent banner is required;
+ *  - no cookies, and nothing stored in a visitor's browser, so no consent
+ *    banner is required;
  *  - no third-party script, so nothing is shared with another company;
  *  - no new paid account.
  *
  * What is recorded per event: the event name (from a fixed list), the page
- * path, the language, and the REFERRER HOST ONLY (e.g. "google.com", never
- * the full referring URL). No visitor identifier of any kind is stored, so
+ * path, the language, the REFERRER HOST ONLY (e.g. "google.com", never the
+ * full referring URL) and the link's campaign tags, if it had any
+ * (utils/visitSource.js). No visitor identifier of any kind is stored, so
  * events cannot be joined into a profile of one person. The trade-off is
  * honest: you get "which page produced enquiries", not unique-visitor counts.
  *
@@ -17,6 +19,7 @@
  */
 
 import { parsePathname } from './i18n/languages';
+import { visitSource, isOwnVisit } from './utils/visitSource';
 
 export const EVENTS = {
     PAGE_VIEW: 'page_view',
@@ -48,6 +51,15 @@ const ALLOWED = new Set(Object.values(EVENTS));
 // check constraint (an event name not yet allowed) or an unknown column (the
 // `detail` column before phase3-events.sql). Only that event is lost.
 const REFUSED_ONLY = new Set(['23514', 'PGRST204', '42703']);
+
+/** True after a full page load from one of the site's own pages. */
+function internalReferrer() {
+    try {
+        return new URL(document.referrer).hostname === window.location.hostname;
+    } catch {
+        return false;
+    }
+}
 
 /** Only the host, so we never store a full referring URL. */
 function referrerHost() {
@@ -90,14 +102,27 @@ function whenIdle(fn) {
  */
 let disabled = false;
 
+// The first page view of a page load that did not come from one of the site's
+// own pages is marked 'landing', so the Stats tab can count arrivals apart from
+// pages looked at.
+let arrived = false;
+
 /**
  * Records one event. `extra.detail` is a short label (form_error: the names of
  * the fields with errors, never what was typed).
  */
 export function track(name, extra = {}) {
     if (typeof window === 'undefined') return;
-    if (disabled) return;
+    if (disabled || isOwnVisit()) return;
     if (!ALLOWED.has(name)) return;
+
+    // Read now, not when the browser is idle: the address may have changed.
+    const path = window.location.pathname.slice(0, 200);
+    const lang = pageLanguage();
+    if (name === EVENTS.PAGE_VIEW && !arrived) {
+        arrived = true;
+        if (!internalReferrer()) extra = { detail: 'landing', ...extra };
+    }
 
     whenIdle(async () => {
         if (disabled) return;
@@ -105,9 +130,10 @@ export function track(name, extra = {}) {
             const { recordEvent } = await import('./supabase/data');
             await recordEvent({
                 name,
-                path: window.location.pathname.slice(0, 200),
-                lang: pageLanguage(),
+                path,
+                lang,
                 referrer_host: referrerHost(),
+                ...visitSource(),
                 ...extra,
             });
         } catch (err) {
@@ -126,5 +152,6 @@ export function leadContext(language) {
         page_url: window.location.pathname.slice(0, 200),
         language: language || pageLanguage(),
         referrer_host: referrerHost(),
+        ...visitSource(),
     };
 }

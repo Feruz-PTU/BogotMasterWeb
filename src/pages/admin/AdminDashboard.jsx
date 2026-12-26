@@ -28,6 +28,7 @@ import { resolveFamilies, familyChanges } from '../../utils/productFamily';
 import { PRODUCT_GROUPS, groupOf } from '../../utils/productGroups';
 import { readPrice, datedPrice } from '../../utils/productPrice';
 import { localToday } from '../../utils/dates';
+import { sourceLabel, isOwnVisit } from '../../utils/visitSource';
 import './Admin.css';
 
 // Visitor actions recorded in the `events` table (src/analytics.js), in the
@@ -78,6 +79,13 @@ const replyHref = (inq) => {
         : `Your request ${inq.reference} | Bogot Master`;
     return `mailto:${inq.email}?subject=${encodeURIComponent(`Re: ${subject}`)}`;
 };
+
+// Where a visit came from: the link's tags, else the referring site. For an
+// event or a lead alike.
+const sourceOf = (row) =>
+    sourceLabel(row)
+    || (typeof row.referrer_host === 'string' ? row.referrer_host.toLowerCase().replace(/^www\./, '') : '')
+    || 'Direct, or not known';
 
 // The trade and request details a lead may carry, as [label, field].
 const INQUIRY_DETAILS = [
@@ -1418,12 +1426,29 @@ const AdminDashboard = () => {
             contacts++;
             const page = e.path || '—';
             pages[page] = (pages[page] || 0) + 1;
-            const source = e.referrer_host || 'Direct, or not known';
+            const source = sourceOf(e);
             sources[source] = (sources[source] || 0) + 1;
         }
         const top = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 10);
         return { counts, contacts, pages: top(pages), sources: top(sources), errorFields: top(errorFields) };
     }, [events]);
+
+    // Arrivals, page views and leads of the last 30 days by source.
+    const sourceRows = useMemo(() => {
+        const rows = new Map();
+        const row = (key) => rows.get(key) || rows.set(key, { key, visits: 0, views: 0, leads: 0 }).get(key);
+        for (const e of events) {
+            if (e.name !== 'page_view') continue;
+            const r = row(sourceOf(e));
+            r.views++;
+            if (e.detail === 'landing') r.visits++;
+        }
+        const since = Date.now() - 30 * 86400000;
+        for (const l of inquiries) if (inqDate(l)?.getTime() >= since) row(sourceOf(l)).leads++;
+        return [...rows.values()]
+            .sort((a, b) => b.leads - a.leads || b.visits - a.visits || b.views - a.views)
+            .slice(0, 20);
+    }, [events, inquiries]);
 
     const totalViews = useMemo(() => {
         const sum = Object.values(stats.paths || {}).reduce((s, v) => s + v, 0);
@@ -2635,6 +2660,9 @@ const AdminDashboard = () => {
                                                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                                                     <span>{inqDate(selectedInquiry)?.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) || '—'}</span>
                                                 </div>
+                                                <div className="admin-inq-meta-row">
+                                                    <span>Source: {sourceOf(selectedInquiry)}{selectedInquiry.page_url ? ` · sent from ${selectedInquiry.page_url}` : ''}</span>
+                                                </div>
                                             </div>
 
                                             <div className={`admin-inq-read-status ${selectedInquiry.read ? 'read' : 'unread'}`}>
@@ -2882,6 +2910,7 @@ const AdminDashboard = () => {
                                                                 <tr className="admin-trow-detail">
                                                                     <td colSpan={statusEnabled ? 7 : 6}>
                                                                         <div className="admin-inquiry-detail">
+                                                                            <p><strong>Source:</strong> {sourceOf(inq)}</p>
                                                                             {inq.phone && <p><strong>Phone:</strong> {inq.phone}</p>}
                                                                             {inq.company && <p><strong>Company:</strong> {inq.company}</p>}
                                                                             {inq.quantity && <p><strong>Quantity:</strong> {inq.quantity}</p>}
@@ -2982,6 +3011,40 @@ const AdminDashboard = () => {
                                 </div>
                             </div>
 
+                            {/* Arrivals and leads by link tag or referring site */}
+                            <div className="admin-card admin-card-full">
+                                <div className="admin-card-head">
+                                    <h3>Visits and Leads by Source</h3>
+                                    <span className="admin-card-meta">last 30 days</span>
+                                </div>
+                                {sourceRows.length === 0 ? (
+                                    <p className="admin-card-empty">Nothing recorded yet.</p>
+                                ) : (
+                                    <table className="admin-pv-table">
+                                        <thead>
+                                            <tr><th>Source</th><th>Visits</th><th>Page views</th><th>Leads</th></tr>
+                                        </thead>
+                                        <tbody>
+                                            {sourceRows.map((r) => (
+                                                <tr key={r.key}>
+                                                    <td className="admin-pv-title">{r.key}</td>
+                                                    <td className="admin-pv-views">{r.visits.toLocaleString()}</td>
+                                                    <td className="admin-pv-views">{r.views.toLocaleString()}</td>
+                                                    <td className="admin-pv-views">{r.leads.toLocaleString()}</td>
+                                                </tr>
+                                            ))}
+                                        </tbody>
+                                    </table>
+                                )}
+                                <p className="admin-card-meta" style={{ marginTop: 12 }}>
+                                    Add <code>?ref=name</code> (or <code>?utm_source=name</code>) to a link to see it under that name. Name a list or a listing, never a person.
+                                    A visit is one arrival on the site, counted from the day this table went live.{' '}
+                                    {isOwnVisit()
+                                        ? <>This browser is left out of the figures (<a href="/?me=0">count it again</a>).</>
+                                        : <>This browser is counted (<a href="/?me=1">leave it out</a>).</>}
+                                </p>
+                            </div>
+
                             {/* Visitor actions (the events table, last 30 days) */}
                             <div className="admin-dash-grid admin-card-full">
                                 <div className="admin-card admin-card-wide">
@@ -3011,7 +3074,7 @@ const AdminDashboard = () => {
                                 </div>
                                 {[
                                     ['Pages Where Visitors Got in Touch', 'Page', eventStats.pages, true],
-                                    ['Where Those Visitors Came From', 'Referring site', eventStats.sources, false],
+                                    ['Where Those Visitors Came From', 'Source', eventStats.sources, false],
                                     ['Request Form: Fields That Stopped a Send', 'Field', eventStats.errorFields, true],
                                 ].map(([title, column, rows, mono]) => (
                                     <div className="admin-card" key={title}>
