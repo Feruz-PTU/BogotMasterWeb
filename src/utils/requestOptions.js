@@ -81,6 +81,18 @@ export const CHANNELS = [
     { value: 'Phone call', key: 'rf_channel_phone', needsPhone: true },
 ];
 
+/** "How did you find us?": optional, on every request type. */
+export const FOUND_VIA = [
+    { value: 'Search engine', key: 'rf_found_search' },
+    { value: 'AI assistant', key: 'rf_found_ai' },
+    { value: 'Marketplace or directory', key: 'rf_found_listing' },
+    { value: 'Our email', key: 'rf_found_email' },
+    { value: 'Recommendation', key: 'rf_found_referral' },
+    { value: 'Social media', key: 'rf_found_social' },
+    { value: 'Trade fair or event', key: 'rf_found_fair' },
+    { value: 'Other', key: 'rf_found_other' },
+];
+
 /** "22" -> 22, "1,5" -> 1.5; anything else -> NaN. */
 export const parseAmount = (value) => {
     const v = String(value || '').trim().replace(',', '.');

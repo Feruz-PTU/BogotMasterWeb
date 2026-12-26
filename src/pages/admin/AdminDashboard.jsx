@@ -99,6 +99,7 @@ const INQUIRY_DETAILS = [
     ['Standard', 'standard'],
     ['Sample address', 'sample_address'],
     ['DHL/FedEx account', 'fedex_account'],
+    ['Found us via', 'found_via'],
 ];
 
 const TRANSLATION_GROUPS = [

@@ -134,6 +134,7 @@ export function businessHtml(d) {
         ${row('Needed by', d.timeline)}
         ${row('Sample address', d.sample_address)}
         ${row('DHL/FedEx account', d.fedex_account)}
+        ${row('Found us via', d.found_via)}
       </table>
       ${itemsRows}
       ${d.message ? `
@@ -498,6 +499,7 @@ export default async function handler(req, res) {
         preferred_channel: clamp(body.preferred_channel, 16),
         sample_address: clampText(body.sample_address, 300),
         fedex_account: clamp(body.fedex_account, 40),
+        found_via: clamp(body.found_via, 40),
         items: Array.isArray(body.items)
             ? body.items.slice(0, 20).map(i => ({
                 title: clamp(i?.title, 200),

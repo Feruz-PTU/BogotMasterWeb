@@ -21,6 +21,7 @@ import {
     STANDARDS,
     NEEDED_BY,
     CHANNELS,
+    FOUND_VIA,
     findRequestType,
     isValidAmount,
     belowMinimum,
@@ -46,6 +47,7 @@ const EMPTY = {
     sample_address: '',
     fedex: '',
     message: '',
+    found_via: '',
 };
 
 /**
@@ -242,6 +244,7 @@ const RequestForm = ({ initialType = 'quote', initialProducts = [], initialMessa
             sample_address: shows('sample_address') ? text(form.sample_address) : '',
             fedex_account: shows('fedex') ? text(form.fedex) : '',
             message: text(form.message),
+            found_via: form.found_via,
         };
     };
 
@@ -768,6 +771,8 @@ const RequestForm = ({ initialType = 'quote', initialProducts = [], initialMessa
                 />
                 <span className="form-hint" id={fieldId('message-hint')}>{t('rf_message_hint')}</span>
             </div>
+
+            {select('found_via', <>{t('rf_found')} {optionalMark}</>, FOUND_VIA)}
 
             {status === 'error' && (
                 <div className="rf-send-error" role="alert">
