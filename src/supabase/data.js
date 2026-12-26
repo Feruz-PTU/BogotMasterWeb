@@ -181,10 +181,7 @@ export async function isDatabaseSeeded() {
 
 // ─── Inquiries ───────────────────────────────────────────────────────────────
 
-export async function saveInquiry(data) {
-    const { error } = await supabase.from('inquiries').insert({ data });
-    if (error) throw error;
-}
+// A visitor's lead is saved by services/emailService.js, without the SDK.
 
 // A lead's status (folder 25) lives in its own columns, added by
 // supabase/phase4-lead-status.sql, never in `data`, which visitors write.

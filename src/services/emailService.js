@@ -2,11 +2,11 @@
 // Resend API key server-side). This module records the lead in Supabase and
 // forwards the form data to that endpoint.
 //
-// NOTE: `saveInquiry` is now imported DYNAMICALLY. It used to be a static
-// import, which pulled src/supabase/* — and therefore the whole Supabase SDK,
-// roughly 110-140 KB — into the eagerly-loaded homepage bundle, defeating the
-// dynamic imports the contexts were careful to use. The SDK is only needed at
-// the moment someone actually submits a form.
+// NOTE: the lead is saved with a plain request, not through src/supabase/*.
+// A static import would pull the whole Supabase SDK into the main bundle; a
+// dynamic one loads a file whose name changes with every build, so a visitor
+// who had the page open during a deploy got a 404 and the lead was lost from
+// the database without a word (found with a test lead, 26 Dec 2026).
 //
 // Every send has one reference (utils/leadReference.js), made here before both
 // calls, so the saved lead, both emails and the success screen carry the same
@@ -43,13 +43,28 @@ async function postSend(payload) {
     };
 }
 
-async function record(row) {
+async function record(row, retry = true) {
     try {
-        const { saveInquiry } = await import('../supabase/data');
-        await saveInquiry(row);
+        const res = await fetch(`${import.meta.env.VITE_SUPABASE_URL}/rest/v1/inquiries`, {
+            method: 'POST',
+            headers: {
+                apikey: import.meta.env.VITE_SUPABASE_ANON_KEY,
+                'Content-Type': 'application/json',
+                Prefer: 'return=minimal',
+            },
+            body: JSON.stringify({ data: row }),
+            // Lets the save finish if the visitor closes the page.
+            keepalive: true,
+        });
+        // A refusal (4xx) would be refused again; a server fault may pass.
+        if (res.status < 500) return;
     } catch {
-        // A failed save must never block the email, and the error object can
-        // echo the submitted lead back into the console, so it is swallowed.
+        // No connection. A failed save must never block the email, and the
+        // error can echo the lead into the console, so it is swallowed.
+    }
+    if (retry) {
+        await new Promise((done) => setTimeout(done, 1500));
+        await record(row, false);
     }
 }
 
