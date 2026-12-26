@@ -347,6 +347,30 @@ export const FALLBACK_STRINGS = {
         a11y_new_tab: '(opens in a new tab)',
         company_docs_note: 'The two tax certificates carry a QR code for checking that they are genuine.',
 
+        // Papers a buyer can ask for (SupplierPapers.jsx).
+        papers_title: 'Papers you can ask for',
+        papers_intro: 'For your supplier file. The three registration documents above can be downloaded now.',
+        papers_group_load: 'With every load',
+        papers_load_1: 'Export declaration, commercial invoice and packing list',
+        papers_load_2: 'Phytosanitary certificate',
+        papers_load_3: 'Certificate of origin: Form A, or ST-1 for buyers in CIS countries',
+        papers_load_4: 'Fumigation certificate',
+        papers_group_request: 'On request',
+        papers_request_1: 'Certificate of analysis from an accredited laboratory you choose',
+        papers_request_2: 'Signed statements: no sulphur, only licorice on our licorice machines, no child or forced labour, wild origin from Khorezm',
+        papers_request_3: 'Our answers to your supplier questionnaire',
+        papers_request_4: 'A copy of the sales contract',
+        papers_group_contract: 'When the contract is signed',
+        papers_contract_1: 'The harvest permit',
+        papers_sample_coa: 'Sample certificate of analysis (PDF)',
+        papers_docs_link: 'What each shipping document is',
+        papers_signer: 'Contracts and statements are signed by our Director, Raximov Baxrom Madyarovich.',
+
+        // The box under an article (ArticlePage.jsx).
+        article_next_title: 'Buying licorice root?',
+        article_next_text: 'Tell us the product, the quantity and the destination. We reply within 24 hours.',
+        article_next_products: 'See our products',
+
         seo_suffix_licorice: 'Bulk Licorice Root Supplier | Bogot Master',
         seo_suffix_generic: 'Bulk Supply from Uzbekistan | Bogot Master',
         // Titles and descriptions for Google (seo/productMeta.js).
@@ -760,6 +784,30 @@ export const FALLBACK_STRINGS = {
         doc_lang_uz: 'PDF, на узбекском',
         a11y_new_tab: '(откроется в новой вкладке)',
         company_docs_note: 'На обоих налоговых свидетельствах есть QR-код для проверки их подлинности.',
+
+        // Papers a buyer can ask for (SupplierPapers.jsx).
+        papers_title: 'Какие документы можно запросить',
+        papers_intro: 'Для вашего досье поставщика. Три регистрационных документа выше можно скачать сразу.',
+        papers_group_load: 'С каждой партией',
+        papers_load_1: 'Экспортная декларация, коммерческий инвойс и упаковочный лист',
+        papers_load_2: 'Фитосанитарный сертификат',
+        papers_load_3: 'Сертификат происхождения: форма А или СТ-1 для покупателей из стран СНГ',
+        papers_load_4: 'Сертификат фумигации',
+        papers_group_request: 'По запросу',
+        papers_request_1: 'Сертификат анализа аккредитованной лаборатории по вашему выбору',
+        papers_request_2: 'Подписанные заявления: без обработки серой, на наших машинах для солодки только солодка, без детского и принудительного труда, дикорастущее сырьё из Хорезма',
+        papers_request_3: 'Наши ответы на вашу анкету поставщика',
+        papers_request_4: 'Копия контракта купли-продажи',
+        papers_group_contract: 'При подписании контракта',
+        papers_contract_1: 'Разрешение на заготовку',
+        papers_sample_coa: 'Образец сертификата анализа (PDF)',
+        papers_docs_link: 'Что означает каждый отгрузочный документ',
+        papers_signer: 'Контракты и заявления подписывает наш директор Рахимов Бахром Мадярович.',
+
+        // The box under an article (ArticlePage.jsx).
+        article_next_title: 'Покупаете корень солодки?',
+        article_next_text: 'Напишите продукт, количество и место назначения. Мы отвечаем в течение 24 часов.',
+        article_next_products: 'Наша продукция',
 
         seo_suffix_licorice: 'Оптовый поставщик корня солодки | Bogot Master',
         seo_suffix_generic: 'Оптовые поставки из Узбекистана | Bogot Master',

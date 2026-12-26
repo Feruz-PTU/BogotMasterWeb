@@ -5,16 +5,19 @@ import MarkdownBody from '../components/MarkdownBody';
 import LocalLink, { useLocalPath } from '../components/LocalLink';
 import NotFound from './NotFound';
 import { useLanguage } from '../context/LanguageContext';
+import { useRequest } from '../context/RequestContext';
 import { findArticle, articleLanguages } from '../content/articles';
 import * as articleBodies from '../content/articles/bodies';
 import { getLanguage, localizedPath } from '../i18n/languages';
 import { formatDate } from '../utils/dates';
+import './ContentPage.css';
 import './ArticlePage.css';
 
 const ArticlePage = () => {
     const { slug } = useParams();
     const { t, language } = useLanguage();
     const localPath = useLocalPath();
+    const { openRequest } = useRequest();
 
     const article = findArticle(slug);
     const version = article?.languages[language];
@@ -94,6 +97,18 @@ const ArticlePage = () => {
                         className="article-body"
                         loadingText={t('article_loading')}
                     />
+
+                    {/* The next step (folder 42.3): the same box the guide pages end with. */}
+                    <aside className="content-cta">
+                        <h2>{t('article_next_title')}</h2>
+                        <p>{t('article_next_text')}</p>
+                        <button type="button" className="content-cta-btn" onClick={() => openRequest({ type: 'quote' })}>
+                            {t('content_cta_quote_btn')}
+                        </button>
+                        <p>
+                            <LocalLink to="/products">{t('article_next_products')} →</LocalLink>
+                        </p>
+                    </aside>
 
                     <footer className="article-footer">
                         <LocalLink to="/articles" className="btn-article-back">

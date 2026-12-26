@@ -180,7 +180,7 @@ export const PAGES = [
             en: 'The documents with each load of licorice root from Uzbekistan: invoice, packing list, phytosanitary, origin and fumigation certificates, and what to check.',
             ru: 'Документы к каждой партии корня солодки из Узбекистана: инвойс, упаковочный лист, фитосанитарный сертификат, сертификат происхождения и что проверить.',
         },
-        updated: '2026-12-25',
+        updated: '2026-12-26',
         priority: 0.6,
     },
     {
@@ -210,6 +210,58 @@ export const PAGES = [
         },
         updated: '2026-12-25',
         priority: 0.6,
+    },
+    {
+        // Terms of enquiry and quotation (folder 43.1). No claims procedure and
+        // no advance percentage: the owner publishes neither.
+        id: 'buyers-guide-quotation-terms',
+        path: '/buyers-guide/quotation-terms',
+        parent: 'buyers-guide',
+        section: 'guide',
+        schemaType: 'WebPage',
+        languages: ['en', 'ru'],
+        requestType: 'quote',
+        title: {
+            en: 'Licorice Root Quotation Terms | Bogot Master',
+            ru: 'Условия предложения на корень солодки | Bogot Master',
+        },
+        h1: {
+            en: 'Terms of enquiry and quotation',
+            ru: 'Условия запроса и коммерческого предложения',
+        },
+        navTitle: { en: 'Quotation terms', ru: 'Условия предложения' },
+        meta: {
+            en: 'How long our licorice root quotation is valid, how free samples work, who signs the sales contract and what the contract for each order settles.',
+            ru: 'Сколько действует наше предложение на корень солодки, как отправляются образцы, кто подписывает контракт и что в нём определяется.',
+        },
+        updated: '2026-12-26',
+        priority: 0.5,
+    },
+    {
+        // South Korea (folder 43.4). Claims no Korean approval or registration,
+        // and no reply in Korean.
+        id: 'buyers-guide-south-korea',
+        path: '/buyers-guide/south-korea',
+        parent: 'buyers-guide',
+        section: 'guide',
+        schemaType: 'WebPage',
+        languages: ['en', 'ru'],
+        requestType: 'quote',
+        title: {
+            en: 'Licorice Root Slices for South Korea | Bogot Master',
+            ru: 'Слайсы солодки для Южной Кореи | Bogot Master',
+        },
+        h1: {
+            en: 'Licorice root for buyers in South Korea',
+            ru: 'Корень солодки для покупателей из Южной Кореи',
+        },
+        navTitle: { en: 'South Korea', ru: 'Южная Корея' },
+        meta: {
+            en: 'Slice grades for cooking, the rail and sea route to Korea, the HS code and duty, documents and free samples of licorice root from Uzbekistan.',
+            ru: 'Фракции слайсов для кулинарии, маршрут в Корею по железной дороге и морем, код и пошлина, документы и бесплатные образцы корня солодки.',
+        },
+        updated: '2026-12-26',
+        priority: 0.5,
     },
     {
         // Chapter 5 (Appendix B §B3). Sources are listed on the page.

@@ -2,6 +2,7 @@ import Layout from '../components/Layout';
 import SEO from '../components/SEO';
 import About from '../components/About';
 import Certificates from '../components/Certificates';
+import SupplierPapers from '../components/SupplierPapers';
 import HomeCTA from '../components/HomeCTA';
 import { useLanguage } from '../context/LanguageContext';
 import { useReveal } from '../hooks/useReveal';
@@ -64,6 +65,7 @@ const AboutPage = () => {
 
                 {/* The legal name and INN under the documents, as on the contact page. */}
                 <div className="reveal"><Certificates withLegal /></div>
+                <div className="reveal"><SupplierPapers /></div>
 
                 <HomeCTA />
             </div>

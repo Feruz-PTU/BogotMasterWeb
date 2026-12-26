@@ -1,0 +1,88 @@
+.supplier-papers {
+    padding: 0 5% 60px;
+}
+
+.supplier-papers-card {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px;
+    background: white;
+    border-radius: 40px;
+}
+
+.supplier-papers-card h2 {
+    margin: 0 0 10px;
+    font-size: 1.6rem;
+    color: #2b2b2b;
+    text-align: center;
+}
+
+.supplier-papers-intro,
+.supplier-papers-signer {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #555;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.supplier-papers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin: 32px 0;
+}
+
+.supplier-papers-grid h3 {
+    margin: 0 0 12px;
+    font-size: 1rem;
+    color: var(--color-primary);
+}
+
+.supplier-papers-grid ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.supplier-papers-grid li {
+    margin-bottom: 6px;
+}
+
+.supplier-papers-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 32px;
+    margin: 0 0 20px;
+}
+
+.supplier-papers-links a {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .supplier-papers-card {
+        padding: 30px 18px;
+        border-radius: 20px;
+    }
+
+    .supplier-papers-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .supplier-papers-card h2 {
+        font-size: 22px;
+    }
+
+    .supplier-papers-intro,
+    .supplier-papers-signer,
+    .supplier-papers-grid ul,
+    .supplier-papers-links {
+        font-size: 15px;
+    }
+}

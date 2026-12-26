@@ -47,7 +47,7 @@ Every load is fumigated before it leaves, and the load travels with a certificat
 
 ## Certificate of analysis {#certificate-of-analysis}
 
-For any export load, a certificate of analysis (COA) is available on request from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture; name the laboratory, and any other tests your specification requires, in your enquiry. We keep a sample of each shipment for one year. For what each line of a COA means, see [Reading a specification](/buyers-guide/reading-a-specification#coa).
+For any export load, a certificate of analysis (COA) is available on request from an ISO/IEC 17025-accredited laboratory in Uzbekistan, and you can choose the laboratory. It always covers glycyrrhizic acid, ash and moisture; name the laboratory, and any other tests your specification requires, in your enquiry. We keep a sample of each shipment for one year. For what each line of a COA means, see [Reading a specification](/buyers-guide/reading-a-specification#coa). [This sample](/specs/bogot-master-sample-coa-en.pdf) shows what to expect.
 
 **Check:** the lot number and the product are the ones on the invoice and the packing list, and the laboratory and the tests are the ones agreed.
 
